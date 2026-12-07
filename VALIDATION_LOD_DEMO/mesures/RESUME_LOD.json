@@ -1,0 +1,1237 @@
+{
+ "jacaranda_tree|PC_2K": {
+  "pas_sans_pixel": 0,
+  "disparitions_soudaines": 0,
+  "saut_max_approche_pct": 24.3,
+  "saut_max_eloignement_pct": 24.3,
+  "saut_max_a_distance_m": 411.13,
+  "pas_mesurables_(>=24px)": 59,
+  "diff_statique_max_pct": 0.0,
+  "transitions": {
+   "LOD1->LOD0": {
+    "configuree_m": 73.3,
+    "mesuree_m": 79.0,
+    "primitives_loin": 25885,
+    "primitives_pres": 899845
+   },
+   "LOD2->LOD1": {
+    "configuree_m": 195.4,
+    "mesuree_m": 210.6,
+    "primitives_loin": 21247,
+    "primitives_pres": 80363
+   }
+  },
+  "ecart_max_aller_retour_pct": 0.0,
+  "rotation_retour_ecart_aire_pct": 0.01,
+  "orbite_proche_aire_min_max": [
+   6425,
+   7957
+  ],
+  "orbite_moyenne_aire_min_max": [
+   523,
+   608
+  ],
+  "transparence_non_opaque": 0,
+  "textures_px": 2048,
+  "gltf_par_lod": [
+   "jacaranda_tree_T0.gltf",
+   "jacaranda_tree_T1.gltf",
+   "jacaranda_tree_T2.gltf"
+  ],
+  "triangles_par_lod": [
+   997830,
+   182111,
+   56585
+  ],
+  "bascule_profil": {
+   "aire_apres": 1104,
+   "aire_avant": 3250,
+   "arbre_present_apres": true,
+   "echelle_conservee": true,
+   "position_conservee": true,
+   "ratio_aire": 0.34,
+   "remplaces": 1,
+   "rotation_conservee": true,
+   "textures_px_apres": 512,
+   "vers": "PC_LIGHT"
+  },
+  "captures": [
+   "jacaranda_tree_PC_2K_T0_avant.jpg",
+   "jacaranda_tree_PC_2K_T0_pendant.jpg",
+   "jacaranda_tree_PC_2K_T0_apres.jpg",
+   "jacaranda_tree_PC_2K_T1_avant.jpg",
+   "jacaranda_tree_PC_2K_T1_pendant.jpg",
+   "jacaranda_tree_PC_2K_T1_apres.jpg"
+  ]
+ },
+ "pachira_aquatica_01|PC_2K": {
+  "pas_sans_pixel": 0,
+  "disparitions_soudaines": 0,
+  "saut_max_approche_pct": 137.6,
+  "saut_max_eloignement_pct": 137.6,
+  "saut_max_a_distance_m": 1.83,
+  "pas_mesurables_(>=24px)": 56,
+  "diff_statique_max_pct": 0.0,
+  "transitions": {
+   "LOD1->LOD0": {
+    "configuree_m": 20.6,
+    "mesuree_m": 24.7,
+    "primitives_loin": 7419,
+    "primitives_pres": 31590
+   },
+   "LOD2->LOD1": {
+    "configuree_m": 55.0,
+    "mesuree_m": 58.8,
+    "primitives_loin": 7419,
+    "primitives_pres": 13942
+   }
+  },
+  "ecart_max_aller_retour_pct": 0.0,
+  "rotation_retour_ecart_aire_pct": 0.01,
+  "orbite_proche_aire_min_max": [
+   7090,
+   55154
+  ],
+  "orbite_moyenne_aire_min_max": [
+   76,
+   91
+  ],
+  "transparence_non_opaque": 0,
+  "textures_px": 2048,
+  "gltf_par_lod": [
+   "pachira_aquatica_01_T0.gltf",
+   "pachira_aquatica_01_T1.gltf",
+   "pachira_aquatica_01_T2.gltf"
+  ],
+  "triangles_par_lod": [
+   76914,
+   38484,
+   20559
+  ],
+  "bascule_profil": {
+   "aire_apres": 219,
+   "aire_avant": 272,
+   "arbre_present_apres": true,
+   "echelle_conservee": true,
+   "position_conservee": true,
+   "ratio_aire": 0.805,
+   "remplaces": 1,
+   "rotation_conservee": true,
+   "textures_px_apres": 1024,
+   "vers": "ANDROID_1K"
+  },
+  "captures": [
+   "pachira_aquatica_01_PC_2K_T0_avant.jpg",
+   "pachira_aquatica_01_PC_2K_T0_pendant.jpg",
+   "pachira_aquatica_01_PC_2K_T0_apres.jpg",
+   "pachira_aquatica_01_PC_2K_T1_avant.jpg",
+   "pachira_aquatica_01_PC_2K_T1_pendant.jpg",
+   "pachira_aquatica_01_PC_2K_T1_apres.jpg"
+  ]
+ },
+ "searsia_burchellii|PC_2K": {
+  "pas_sans_pixel": 0,
+  "disparitions_soudaines": 0,
+  "saut_max_approche_pct": 6.5,
+  "saut_max_eloignement_pct": 6.5,
+  "saut_max_a_distance_m": 8.33,
+  "pas_mesurables_(>=24px)": 58,
+  "diff_statique_max_pct": 0.0,
+  "transitions": {
+   "LOD1->LOD0": {
+    "configuree_m": 25.1,
+    "mesuree_m": 28.3,
+    "primitives_loin": 59797,
+    "primitives_pres": 147916
+   },
+   "LOD2->LOD1": {
+    "configuree_m": 66.9,
+    "mesuree_m": 73.7,
+    "primitives_loin": 11036,
+    "primitives_pres": 59797
+   }
+  },
+  "ecart_max_aller_retour_pct": 0.0,
+  "rotation_retour_ecart_aire_pct": 0.0,
+  "orbite_proche_aire_min_max": [
+   11611,
+   15850
+  ],
+  "orbite_moyenne_aire_min_max": [
+   598,
+   822
+  ],
+  "transparence_non_opaque": 0,
+  "textures_px": 2048,
+  "gltf_par_lod": [
+   "searsia_burchellii_T0.gltf",
+   "searsia_burchellii_T1.gltf",
+   "searsia_burchellii_T2.gltf"
+  ],
+  "triangles_par_lod": [
+   147916,
+   59797,
+   25230
+  ],
+  "bascule_profil": {
+   "aire_apres": 2184,
+   "aire_avant": 2282,
+   "arbre_present_apres": true,
+   "echelle_conservee": true,
+   "position_conservee": true,
+   "ratio_aire": 0.957,
+   "remplaces": 1,
+   "rotation_conservee": true,
+   "textures_px_apres": 1024,
+   "vers": "ANDROID_1K"
+  },
+  "captures": [
+   "searsia_burchellii_PC_2K_T0_avant.jpg",
+   "searsia_burchellii_PC_2K_T0_pendant.jpg",
+   "searsia_burchellii_PC_2K_T0_apres.jpg",
+   "searsia_burchellii_PC_2K_T1_avant.jpg",
+   "searsia_burchellii_PC_2K_T1_pendant.jpg",
+   "searsia_burchellii_PC_2K_T1_apres.jpg"
+  ]
+ },
+ "searsia_lucida|PC_2K": {
+  "pas_sans_pixel": 0,
+  "disparitions_soudaines": 0,
+  "saut_max_approche_pct": 6.2,
+  "saut_max_eloignement_pct": 6.2,
+  "saut_max_a_distance_m": 3.07,
+  "pas_mesurables_(>=24px)": 58,
+  "diff_statique_max_pct": 0.0,
+  "transitions": {
+   "LOD1->LOD0": {
+    "configuree_m": 14.3,
+    "mesuree_m": 16.4,
+    "primitives_loin": 20426,
+    "primitives_pres": 119904
+   },
+   "LOD2->LOD1": {
+    "configuree_m": 40.0,
+    "mesuree_m": 44.0,
+    "primitives_loin": 9986,
+    "primitives_pres": 20426
+   }
+  },
+  "ecart_max_aller_retour_pct": 0.0,
+  "rotation_retour_ecart_aire_pct": 0.0,
+  "orbite_proche_aire_min_max": [
+   19622,
+   27885
+  ],
+  "orbite_moyenne_aire_min_max": [
+   506,
+   672
+  ],
+  "transparence_non_opaque": 0,
+  "textures_px": 2048,
+  "gltf_par_lod": [
+   "searsia_lucida_T0.gltf",
+   "searsia_lucida_T1.gltf",
+   "searsia_lucida_T2.gltf"
+  ],
+  "triangles_par_lod": [
+   119904,
+   50096,
+   20321
+  ],
+  "bascule_profil": {
+   "aire_apres": 1101,
+   "aire_avant": 2044,
+   "arbre_present_apres": true,
+   "echelle_conservee": true,
+   "position_conservee": true,
+   "ratio_aire": 0.539,
+   "remplaces": 1,
+   "rotation_conservee": true,
+   "textures_px_apres": 1024,
+   "vers": "ANDROID_1K"
+  },
+  "captures": [
+   "searsia_lucida_PC_2K_T0_avant.jpg",
+   "searsia_lucida_PC_2K_T0_pendant.jpg",
+   "searsia_lucida_PC_2K_T0_apres.jpg",
+   "searsia_lucida_PC_2K_T1_avant.jpg",
+   "searsia_lucida_PC_2K_T1_pendant.jpg",
+   "searsia_lucida_PC_2K_T1_apres.jpg"
+  ]
+ },
+ "shrub_01|PC_2K": {
+  "pas_sans_pixel": 0,
+  "disparitions_soudaines": 0,
+  "saut_max_approche_pct": 17.9,
+  "saut_max_eloignement_pct": 17.9,
+  "saut_max_a_distance_m": 1.91,
+  "pas_mesurables_(>=24px)": 44,
+  "diff_statique_max_pct": 0.0,
+  "transitions": {
+   "LOD1->LOD0": {
+    "configuree_m": 12.0,
+    "mesuree_m": 7.0,
+    "primitives_loin": 1721,
+    "primitives_pres": 26072
+   },
+   "LOD2->LOD1": {
+    "configuree_m": 40.0,
+    "mesuree_m": 43.1,
+    "primitives_loin": 1633,
+    "primitives_pres": 3897
+   }
+  },
+  "ecart_max_aller_retour_pct": 0.0,
+  "rotation_retour_ecart_aire_pct": 0.0,
+  "orbite_proche_aire_min_max": [
+   1304,
+   2171
+  ],
+  "orbite_moyenne_aire_min_max": [
+   22,
+   31
+  ],
+  "transparence_non_opaque": 3,
+  "textures_px": 2048,
+  "gltf_par_lod": [
+   "shrub_01_T0.gltf",
+   "shrub_01_T1.gltf",
+   "shrub_01_T2.gltf"
+  ],
+  "triangles_par_lod": [
+   52146,
+   19843,
+   9599
+  ],
+  "bascule_profil": {
+   "aire_apres": 56,
+   "aire_avant": 69,
+   "arbre_present_apres": true,
+   "echelle_conservee": true,
+   "position_conservee": true,
+   "ratio_aire": 0.812,
+   "remplaces": 1,
+   "rotation_conservee": true,
+   "textures_px_apres": 1024,
+   "vers": "ANDROID_1K"
+  },
+  "captures": [
+   "shrub_01_PC_2K_T0_avant.jpg",
+   "shrub_01_PC_2K_T0_pendant.jpg",
+   "shrub_01_PC_2K_T0_apres.jpg",
+   "shrub_01_PC_2K_T1_avant.jpg",
+   "shrub_01_PC_2K_T1_pendant.jpg",
+   "shrub_01_PC_2K_T1_apres.jpg"
+  ]
+ },
+ "shrub_02|PC_2K": {
+  "pas_sans_pixel": 0,
+  "disparitions_soudaines": 0,
+  "saut_max_approche_pct": 44.8,
+  "saut_max_eloignement_pct": 44.8,
+  "saut_max_a_distance_m": 102.03,
+  "pas_mesurables_(>=24px)": 53,
+  "diff_statique_max_pct": 0.0,
+  "transitions": {
+   "LOD1->LOD0": {
+    "configuree_m": 19.7,
+    "mesuree_m": 22.5,
+    "primitives_loin": 6650,
+    "primitives_pres": 13624
+   },
+   "LOD2->LOD1": {
+    "configuree_m": 52.6,
+    "mesuree_m": 57.9,
+    "primitives_loin": 3500,
+    "primitives_pres": 6650
+   }
+  },
+  "ecart_max_aller_retour_pct": 0.0,
+  "rotation_retour_ecart_aire_pct": 0.0,
+  "orbite_proche_aire_min_max": [
+   4367,
+   7906
+  ],
+  "orbite_moyenne_aire_min_max": [
+   47,
+   58
+  ],
+  "transparence_non_opaque": 6,
+  "textures_px": 2048,
+  "gltf_par_lod": [
+   "shrub_02_T0.gltf",
+   "shrub_02_T1.gltf",
+   "shrub_02_T2.gltf"
+  ],
+  "triangles_par_lod": [
+   27254,
+   13302,
+   7000
+  ],
+  "bascule_profil": {
+   "aire_apres": 180,
+   "aire_avant": 208,
+   "arbre_present_apres": true,
+   "echelle_conservee": true,
+   "position_conservee": true,
+   "ratio_aire": 0.865,
+   "remplaces": 1,
+   "rotation_conservee": true,
+   "textures_px_apres": 1024,
+   "vers": "ANDROID_1K"
+  },
+  "captures": [
+   "shrub_02_PC_2K_T0_avant.jpg",
+   "shrub_02_PC_2K_T0_pendant.jpg",
+   "shrub_02_PC_2K_T0_apres.jpg",
+   "shrub_02_PC_2K_T1_avant.jpg",
+   "shrub_02_PC_2K_T1_pendant.jpg",
+   "shrub_02_PC_2K_T1_apres.jpg"
+  ]
+ },
+ "shrub_04|PC_2K": {
+  "pas_sans_pixel": 0,
+  "disparitions_soudaines": 0,
+  "saut_max_approche_pct": 7.1,
+  "saut_max_eloignement_pct": 7.1,
+  "saut_max_a_distance_m": 7.34,
+  "pas_mesurables_(>=24px)": 30,
+  "diff_statique_max_pct": 0.0,
+  "transitions": {
+   "LOD1->LOD0": {
+    "configuree_m": 12.0,
+    "mesuree_m": 12.7,
+    "primitives_loin": 6133,
+    "primitives_pres": 13663
+   },
+   "LOD2->LOD1": {
+    "configuree_m": 40.0,
+    "mesuree_m": 44.1,
+    "primitives_loin": 2639,
+    "primitives_pres": 6133
+   }
+  },
+  "ecart_max_aller_retour_pct": 0.0,
+  "rotation_retour_ecart_aire_pct": 0.02,
+  "orbite_proche_aire_min_max": [
+   3095,
+   4682
+  ],
+  "orbite_moyenne_aire_min_max": [
+   3,
+   7
+  ],
+  "transparence_non_opaque": 3,
+  "textures_px": 2048,
+  "gltf_par_lod": [
+   "shrub_04_T0.gltf",
+   "shrub_04_T1.gltf",
+   "shrub_04_T2.gltf"
+  ],
+  "triangles_par_lod": [
+   27327,
+   12267,
+   5279
+  ],
+  "bascule_profil": {
+   "aire_apres": 17,
+   "aire_avant": 18,
+   "arbre_present_apres": true,
+   "echelle_conservee": true,
+   "position_conservee": true,
+   "ratio_aire": 0.944,
+   "remplaces": 1,
+   "rotation_conservee": true,
+   "textures_px_apres": 1024,
+   "vers": "ANDROID_1K"
+  },
+  "captures": [
+   "shrub_04_PC_2K_T0_avant.jpg",
+   "shrub_04_PC_2K_T0_pendant.jpg",
+   "shrub_04_PC_2K_T0_apres.jpg",
+   "shrub_04_PC_2K_T1_avant.jpg",
+   "shrub_04_PC_2K_T1_pendant.jpg",
+   "shrub_04_PC_2K_T1_apres.jpg"
+  ]
+ },
+ "pachira_aquatica_01|ANDROID_1K": {
+  "pas_sans_pixel": 0,
+  "disparitions_soudaines": 0,
+  "saut_max_approche_pct": 137.6,
+  "saut_max_eloignement_pct": 137.6,
+  "saut_max_a_distance_m": 1.83,
+  "pas_mesurables_(>=24px)": 55,
+  "diff_statique_max_pct": 0.0,
+  "transitions": {
+   "LOD1->LOD0": {
+    "configuree_m": 20.6,
+    "mesuree_m": 21.4,
+    "primitives_loin": 3265,
+    "primitives_pres": 31590
+   },
+   "LOD2->LOD1": {
+    "configuree_m": 55.0,
+    "mesuree_m": 58.8,
+    "primitives_loin": 2656,
+    "primitives_pres": 8373
+   }
+  },
+  "ecart_max_aller_retour_pct": 0.0,
+  "rotation_retour_ecart_aire_pct": 0.01,
+  "orbite_proche_aire_min_max": [
+   7090,
+   55154
+  ],
+  "orbite_moyenne_aire_min_max": [
+   41,
+   51
+  ],
+  "transparence_non_opaque": 0,
+  "textures_px": 1024,
+  "gltf_par_lod": [
+   "pachira_aquatica_01_T0.gltf",
+   "pachira_aquatica_01_T2.gltf",
+   "pachira_aquatica_01_T3.gltf"
+  ],
+  "triangles_par_lod": [
+   76914,
+   20559,
+   8967
+  ],
+  "bascule_profil": {
+   "aire_apres": 272,
+   "aire_avant": 219,
+   "arbre_present_apres": true,
+   "echelle_conservee": true,
+   "position_conservee": true,
+   "ratio_aire": 1.242,
+   "remplaces": 1,
+   "rotation_conservee": true,
+   "textures_px_apres": 1024,
+   "vers": "PC_1K"
+  },
+  "captures": [
+   "pachira_aquatica_01_ANDROID_1K_T0_avant.jpg",
+   "pachira_aquatica_01_ANDROID_1K_T0_pendant.jpg",
+   "pachira_aquatica_01_ANDROID_1K_T0_apres.jpg",
+   "pachira_aquatica_01_ANDROID_1K_T1_avant.jpg",
+   "pachira_aquatica_01_ANDROID_1K_T1_pendant.jpg",
+   "pachira_aquatica_01_ANDROID_1K_T1_apres.jpg"
+  ]
+ },
+ "searsia_burchellii|ANDROID_1K": {
+  "pas_sans_pixel": 0,
+  "disparitions_soudaines": 0,
+  "saut_max_approche_pct": 13.9,
+  "saut_max_eloignement_pct": 13.9,
+  "saut_max_a_distance_m": 72.21,
+  "pas_mesurables_(>=24px)": 56,
+  "diff_statique_max_pct": 0.0,
+  "transitions": {
+   "LOD1->LOD0": {
+    "configuree_m": 25.1,
+    "mesuree_m": 27.9,
+    "primitives_loin": 9340,
+    "primitives_pres": 59797
+   },
+   "LOD2->LOD1": {
+    "configuree_m": 66.9,
+    "mesuree_m": 72.2,
+    "primitives_loin": 3453,
+    "primitives_pres": 25230
+   }
+  },
+  "ecart_max_aller_retour_pct": 0.0,
+  "rotation_retour_ecart_aire_pct": 0.0,
+  "orbite_proche_aire_min_max": [
+   5073,
+   7830
+  ],
+  "orbite_moyenne_aire_min_max": [
+   537,
+   732
+  ],
+  "transparence_non_opaque": 0,
+  "textures_px": 1024,
+  "gltf_par_lod": [
+   "searsia_burchellii_T1.gltf",
+   "searsia_burchellii_T2.gltf",
+   "searsia_burchellii_T3.gltf"
+  ],
+  "triangles_par_lod": [
+   59797,
+   25230,
+   9340
+  ],
+  "bascule_profil": {
+   "aire_apres": 2282,
+   "aire_avant": 2184,
+   "arbre_present_apres": true,
+   "echelle_conservee": true,
+   "position_conservee": true,
+   "ratio_aire": 1.045,
+   "remplaces": 1,
+   "rotation_conservee": true,
+   "textures_px_apres": 1024,
+   "vers": "PC_1K"
+  },
+  "captures": [
+   "searsia_burchellii_ANDROID_1K_T0_avant.jpg",
+   "searsia_burchellii_ANDROID_1K_T0_pendant.jpg",
+   "searsia_burchellii_ANDROID_1K_T0_apres.jpg",
+   "searsia_burchellii_ANDROID_1K_T1_avant.jpg",
+   "searsia_burchellii_ANDROID_1K_T1_pendant.jpg",
+   "searsia_burchellii_ANDROID_1K_T1_apres.jpg"
+  ]
+ },
+ "searsia_lucida|ANDROID_1K": {
+  "pas_sans_pixel": 0,
+  "disparitions_soudaines": 0,
+  "saut_max_approche_pct": 12.2,
+  "saut_max_eloignement_pct": 12.2,
+  "saut_max_a_distance_m": 42.77,
+  "pas_mesurables_(>=24px)": 58,
+  "diff_statique_max_pct": 0.0,
+  "transitions": {
+   "LOD1->LOD0": {
+    "configuree_m": 14.3,
+    "mesuree_m": 15.6,
+    "primitives_loin": 9986,
+    "primitives_pres": 50096
+   },
+   "LOD2->LOD1": {
+    "configuree_m": 40.0,
+    "mesuree_m": 42.8,
+    "primitives_loin": 2392,
+    "primitives_pres": 9986
+   }
+  },
+  "ecart_max_aller_retour_pct": 0.0,
+  "rotation_retour_ecart_aire_pct": 0.0,
+  "orbite_proche_aire_min_max": [
+   4825,
+   7161
+  ],
+  "orbite_moyenne_aire_min_max": [
+   342,
+   444
+  ],
+  "transparence_non_opaque": 0,
+  "textures_px": 1024,
+  "gltf_par_lod": [
+   "searsia_lucida_T1.gltf",
+   "searsia_lucida_T2.gltf",
+   "searsia_lucida_T3.gltf"
+  ],
+  "triangles_par_lod": [
+   50096,
+   20321,
+   7432
+  ],
+  "bascule_profil": {
+   "aire_apres": 2044,
+   "aire_avant": 1101,
+   "arbre_present_apres": true,
+   "echelle_conservee": true,
+   "position_conservee": true,
+   "ratio_aire": 1.856,
+   "remplaces": 1,
+   "rotation_conservee": true,
+   "textures_px_apres": 1024,
+   "vers": "PC_1K"
+  },
+  "captures": [
+   "searsia_lucida_ANDROID_1K_T0_avant.jpg",
+   "searsia_lucida_ANDROID_1K_T0_pendant.jpg",
+   "searsia_lucida_ANDROID_1K_T0_apres.jpg",
+   "searsia_lucida_ANDROID_1K_T1_avant.jpg",
+   "searsia_lucida_ANDROID_1K_T1_pendant.jpg",
+   "searsia_lucida_ANDROID_1K_T1_apres.jpg"
+  ]
+ },
+ "shrub_01|ANDROID_1K": {
+  "pas_sans_pixel": 0,
+  "disparitions_soudaines": 0,
+  "saut_max_approche_pct": 38.7,
+  "saut_max_eloignement_pct": 38.7,
+  "saut_max_a_distance_m": 13.43,
+  "pas_mesurables_(>=24px)": 42,
+  "diff_statique_max_pct": 0.0,
+  "transitions": {
+   "LOD1->LOD0": {
+    "configuree_m": 12.0,
+    "mesuree_m": 13.4,
+    "primitives_loin": 1633,
+    "primitives_pres": 9921
+   },
+   "LOD2->LOD1": {
+    "configuree_m": 40.0,
+    "mesuree_m": 43.1,
+    "primitives_loin": 763,
+    "primitives_pres": 1633
+   }
+  },
+  "ecart_max_aller_retour_pct": 0.0,
+  "rotation_retour_ecart_aire_pct": 0.0,
+  "orbite_proche_aire_min_max": [
+   1239,
+   1983
+  ],
+  "orbite_moyenne_aire_min_max": [
+   15,
+   24
+  ],
+  "transparence_non_opaque": 3,
+  "textures_px": 1024,
+  "gltf_par_lod": [
+   "shrub_01_T1.gltf",
+   "shrub_01_T2.gltf",
+   "shrub_01_T3.gltf"
+  ],
+  "triangles_par_lod": [
+   19843,
+   9599,
+   3069
+  ],
+  "bascule_profil": {
+   "aire_apres": 69,
+   "aire_avant": 56,
+   "arbre_present_apres": true,
+   "echelle_conservee": true,
+   "position_conservee": true,
+   "ratio_aire": 1.232,
+   "remplaces": 1,
+   "rotation_conservee": true,
+   "textures_px_apres": 1024,
+   "vers": "PC_1K"
+  },
+  "captures": [
+   "shrub_01_ANDROID_1K_T0_avant.jpg",
+   "shrub_01_ANDROID_1K_T0_pendant.jpg",
+   "shrub_01_ANDROID_1K_T0_apres.jpg",
+   "shrub_01_ANDROID_1K_T1_avant.jpg",
+   "shrub_01_ANDROID_1K_T1_pendant.jpg",
+   "shrub_01_ANDROID_1K_T1_apres.jpg"
+  ]
+ },
+ "shrub_02|ANDROID_1K": {
+  "pas_sans_pixel": 0,
+  "disparitions_soudaines": 0,
+  "saut_max_approche_pct": 38.5,
+  "saut_max_eloignement_pct": 38.5,
+  "saut_max_a_distance_m": 61.66,
+  "pas_mesurables_(>=24px)": 51,
+  "diff_statique_max_pct": 0.0,
+  "transitions": {
+   "LOD1->LOD0": {
+    "configuree_m": 19.7,
+    "mesuree_m": 22.5,
+    "primitives_loin": 3500,
+    "primitives_pres": 13624
+   },
+   "LOD2->LOD1": {
+    "configuree_m": 52.6,
+    "mesuree_m": 57.9,
+    "primitives_loin": 1130,
+    "primitives_pres": 3500
+   }
+  },
+  "ecart_max_aller_retour_pct": 0.0,
+  "rotation_retour_ecart_aire_pct": 0.0,
+  "orbite_proche_aire_min_max": [
+   4367,
+   7906
+  ],
+  "orbite_moyenne_aire_min_max": [
+   21,
+   31
+  ],
+  "transparence_non_opaque": 6,
+  "textures_px": 1024,
+  "gltf_par_lod": [
+   "shrub_02_T0.gltf",
+   "shrub_02_T2.gltf",
+   "shrub_02_T3.gltf"
+  ],
+  "triangles_par_lod": [
+   27254,
+   7000,
+   2262
+  ],
+  "bascule_profil": {
+   "aire_apres": 208,
+   "aire_avant": 180,
+   "arbre_present_apres": true,
+   "echelle_conservee": true,
+   "position_conservee": true,
+   "ratio_aire": 1.156,
+   "remplaces": 1,
+   "rotation_conservee": true,
+   "textures_px_apres": 1024,
+   "vers": "PC_1K"
+  },
+  "captures": [
+   "shrub_02_ANDROID_1K_T0_avant.jpg",
+   "shrub_02_ANDROID_1K_T0_pendant.jpg",
+   "shrub_02_ANDROID_1K_T0_apres.jpg",
+   "shrub_02_ANDROID_1K_T1_avant.jpg",
+   "shrub_02_ANDROID_1K_T1_pendant.jpg",
+   "shrub_02_ANDROID_1K_T1_apres.jpg"
+  ]
+ },
+ "shrub_04|ANDROID_1K": {
+  "pas_sans_pixel": 0,
+  "disparitions_soudaines": 0,
+  "saut_max_approche_pct": 7.1,
+  "saut_max_eloignement_pct": 7.1,
+  "saut_max_a_distance_m": 7.86,
+  "pas_mesurables_(>=24px)": 30,
+  "diff_statique_max_pct": 0.0,
+  "transitions": {
+   "LOD1->LOD0": {
+    "configuree_m": 12.0,
+    "mesuree_m": 12.7,
+    "primitives_loin": 2639,
+    "primitives_pres": 6133
+   },
+   "LOD2->LOD1": {
+    "configuree_m": 40.0,
+    "mesuree_m": 44.1,
+    "primitives_loin": 763,
+    "primitives_pres": 2639
+   }
+  },
+  "ecart_max_aller_retour_pct": 0.0,
+  "rotation_retour_ecart_aire_pct": 0.0,
+  "orbite_proche_aire_min_max": [
+   2981,
+   4506
+  ],
+  "orbite_moyenne_aire_min_max": [
+   4,
+   7
+  ],
+  "transparence_non_opaque": 3,
+  "textures_px": 1024,
+  "gltf_par_lod": [
+   "shrub_04_T1.gltf",
+   "shrub_04_T2.gltf",
+   "shrub_04_T3.gltf"
+  ],
+  "triangles_par_lod": [
+   12267,
+   5279,
+   1529
+  ],
+  "bascule_profil": {
+   "aire_apres": 18,
+   "aire_avant": 17,
+   "arbre_present_apres": true,
+   "echelle_conservee": true,
+   "position_conservee": true,
+   "ratio_aire": 1.059,
+   "remplaces": 1,
+   "rotation_conservee": true,
+   "textures_px_apres": 1024,
+   "vers": "PC_1K"
+  },
+  "captures": [
+   "shrub_04_ANDROID_1K_T0_avant.jpg",
+   "shrub_04_ANDROID_1K_T0_pendant.jpg",
+   "shrub_04_ANDROID_1K_T0_apres.jpg",
+   "shrub_04_ANDROID_1K_T1_avant.jpg",
+   "shrub_04_ANDROID_1K_T1_pendant.jpg",
+   "shrub_04_ANDROID_1K_T1_apres.jpg"
+  ]
+ },
+ "pachira_aquatica_01|ANDROID_LIGHT": {
+  "pas_sans_pixel": 0,
+  "disparitions_soudaines": 0,
+  "saut_max_approche_pct": 135.7,
+  "saut_max_eloignement_pct": 135.7,
+  "saut_max_a_distance_m": 1.82,
+  "pas_mesurables_(>=24px)": 59,
+  "diff_statique_max_pct": 0.0,
+  "transitions": {
+   "LOD1->LOD0": {
+    "configuree_m": 14.4,
+    "mesuree_m": 15.2,
+    "primitives_loin": 3265,
+    "primitives_pres": 33406
+   },
+   "LOD2->LOD1": {
+    "configuree_m": 34.4,
+    "mesuree_m": 37.3,
+    "primitives_loin": 3265,
+    "primitives_pres": 8373
+   }
+  },
+  "ecart_max_aller_retour_pct": 0.0,
+  "rotation_retour_ecart_aire_pct": 0.01,
+  "orbite_proche_aire_min_max": [
+   7090,
+   55154
+  ],
+  "orbite_moyenne_aire_min_max": [
+   102,
+   132
+  ],
+  "transparence_non_opaque": 0,
+  "textures_px": 512,
+  "gltf_par_lod": [
+   "pachira_aquatica_01_T0.gltf",
+   "pachira_aquatica_01_T2.gltf",
+   "pachira_aquatica_01_T3.gltf"
+  ],
+  "triangles_par_lod": [
+   76914,
+   20559,
+   8967
+  ],
+  "bascule_profil": {
+   "aire_apres": 826,
+   "aire_avant": 651,
+   "arbre_present_apres": true,
+   "echelle_conservee": true,
+   "position_conservee": true,
+   "ratio_aire": 1.269,
+   "remplaces": 1,
+   "rotation_conservee": true,
+   "textures_px_apres": 1024,
+   "vers": "PC_1K"
+  },
+  "captures": [
+   "pachira_aquatica_01_ANDROID_LIGHT_T0_avant.jpg",
+   "pachira_aquatica_01_ANDROID_LIGHT_T0_pendant.jpg",
+   "pachira_aquatica_01_ANDROID_LIGHT_T0_apres.jpg",
+   "pachira_aquatica_01_ANDROID_LIGHT_T1_avant.jpg",
+   "pachira_aquatica_01_ANDROID_LIGHT_T1_pendant.jpg",
+   "pachira_aquatica_01_ANDROID_LIGHT_T1_apres.jpg"
+  ]
+ },
+ "searsia_burchellii|ANDROID_LIGHT": {
+  "pas_sans_pixel": 0,
+  "disparitions_soudaines": 0,
+  "saut_max_approche_pct": 18.1,
+  "saut_max_eloignement_pct": 18.1,
+  "saut_max_a_distance_m": 45.17,
+  "pas_mesurables_(>=24px)": 59,
+  "diff_statique_max_pct": 0.0,
+  "transitions": {
+   "LOD1->LOD0": {
+    "configuree_m": 17.6,
+    "mesuree_m": 19.7,
+    "primitives_loin": 9340,
+    "primitives_pres": 59797
+   },
+   "LOD2->LOD1": {
+    "configuree_m": 41.8,
+    "mesuree_m": 45.2,
+    "primitives_loin": 9340,
+    "primitives_pres": 25230
+   }
+  },
+  "ecart_max_aller_retour_pct": 0.0,
+  "rotation_retour_ecart_aire_pct": 0.0,
+  "orbite_proche_aire_min_max": [
+   5073,
+   7830
+  ],
+  "orbite_moyenne_aire_min_max": [
+   1232,
+   1756
+  ],
+  "transparence_non_opaque": 0,
+  "textures_px": 512,
+  "gltf_par_lod": [
+   "searsia_burchellii_T1.gltf",
+   "searsia_burchellii_T2.gltf",
+   "searsia_burchellii_T3.gltf"
+  ],
+  "triangles_par_lod": [
+   59797,
+   25230,
+   9340
+  ],
+  "bascule_profil": {
+   "aire_apres": 5144,
+   "aire_avant": 5196,
+   "arbre_present_apres": true,
+   "echelle_conservee": true,
+   "position_conservee": true,
+   "ratio_aire": 0.99,
+   "remplaces": 1,
+   "rotation_conservee": true,
+   "textures_px_apres": 1024,
+   "vers": "PC_1K"
+  },
+  "captures": [
+   "searsia_burchellii_ANDROID_LIGHT_T0_avant.jpg",
+   "searsia_burchellii_ANDROID_LIGHT_T0_pendant.jpg",
+   "searsia_burchellii_ANDROID_LIGHT_T0_apres.jpg",
+   "searsia_burchellii_ANDROID_LIGHT_T1_avant.jpg",
+   "searsia_burchellii_ANDROID_LIGHT_T1_pendant.jpg",
+   "searsia_burchellii_ANDROID_LIGHT_T1_apres.jpg"
+  ]
+ },
+ "searsia_lucida|ANDROID_LIGHT": {
+  "pas_sans_pixel": 0,
+  "disparitions_soudaines": 0,
+  "saut_max_approche_pct": 15.3,
+  "saut_max_eloignement_pct": 15.3,
+  "saut_max_a_distance_m": 35.37,
+  "pas_mesurables_(>=24px)": 59,
+  "diff_statique_max_pct": 0.0,
+  "transitions": {
+   "LOD1->LOD0": {
+    "configuree_m": 10.0,
+    "mesuree_m": 11.1,
+    "primitives_loin": 7432,
+    "primitives_pres": 50096
+   },
+   "LOD2->LOD1": {
+    "configuree_m": 25.0,
+    "mesuree_m": 27.8,
+    "primitives_loin": 2392,
+    "primitives_pres": 20321
+   }
+  },
+  "ecart_max_aller_retour_pct": 0.0,
+  "rotation_retour_ecart_aire_pct": 0.0,
+  "orbite_proche_aire_min_max": [
+   4825,
+   7161
+  ],
+  "orbite_moyenne_aire_min_max": [
+   811,
+   1085
+  ],
+  "transparence_non_opaque": 0,
+  "textures_px": 512,
+  "gltf_par_lod": [
+   "searsia_lucida_T1.gltf",
+   "searsia_lucida_T2.gltf",
+   "searsia_lucida_T3.gltf"
+  ],
+  "triangles_par_lod": [
+   50096,
+   20321,
+   7432
+  ],
+  "bascule_profil": {
+   "aire_apres": 4786,
+   "aire_avant": 4830,
+   "arbre_present_apres": true,
+   "echelle_conservee": true,
+   "position_conservee": true,
+   "ratio_aire": 0.991,
+   "remplaces": 1,
+   "rotation_conservee": true,
+   "textures_px_apres": 1024,
+   "vers": "PC_1K"
+  },
+  "captures": [
+   "searsia_lucida_ANDROID_LIGHT_T0_avant.jpg",
+   "searsia_lucida_ANDROID_LIGHT_T0_pendant.jpg",
+   "searsia_lucida_ANDROID_LIGHT_T0_apres.jpg",
+   "searsia_lucida_ANDROID_LIGHT_T1_avant.jpg",
+   "searsia_lucida_ANDROID_LIGHT_T1_pendant.jpg",
+   "searsia_lucida_ANDROID_LIGHT_T1_apres.jpg"
+  ]
+ },
+ "shrub_01|ANDROID_LIGHT": {
+  "pas_sans_pixel": 0,
+  "disparitions_soudaines": 0,
+  "saut_max_approche_pct": 35.7,
+  "saut_max_eloignement_pct": 35.7,
+  "saut_max_a_distance_m": 8.92,
+  "pas_mesurables_(>=24px)": 46,
+  "diff_statique_max_pct": 0.0,
+  "transitions": {
+   "LOD1->LOD0": {
+    "configuree_m": 8.0,
+    "mesuree_m": 8.9,
+    "primitives_loin": 3166,
+    "primitives_pres": 9921
+   },
+   "LOD2->LOD1": {
+    "configuree_m": 25.0,
+    "mesuree_m": 27.8,
+    "primitives_loin": 763,
+    "primitives_pres": 4799
+   }
+  },
+  "ecart_max_aller_retour_pct": 0.0,
+  "rotation_retour_ecart_aire_pct": 0.0,
+  "orbite_proche_aire_min_max": [
+   1239,
+   1983
+  ],
+  "orbite_moyenne_aire_min_max": [
+   38,
+   60
+  ],
+  "transparence_non_opaque": 3,
+  "textures_px": 512,
+  "gltf_par_lod": [
+   "shrub_01_T1.gltf",
+   "shrub_01_T2.gltf",
+   "shrub_01_T3.gltf"
+  ],
+  "triangles_par_lod": [
+   19843,
+   9599,
+   3069
+  ],
+  "bascule_profil": {
+   "aire_apres": 203,
+   "aire_avant": 131,
+   "arbre_present_apres": true,
+   "echelle_conservee": true,
+   "position_conservee": true,
+   "ratio_aire": 1.55,
+   "remplaces": 1,
+   "rotation_conservee": true,
+   "textures_px_apres": 1024,
+   "vers": "PC_1K"
+  },
+  "captures": [
+   "shrub_01_ANDROID_LIGHT_T0_avant.jpg",
+   "shrub_01_ANDROID_LIGHT_T0_pendant.jpg",
+   "shrub_01_ANDROID_LIGHT_T0_apres.jpg",
+   "shrub_01_ANDROID_LIGHT_T1_avant.jpg",
+   "shrub_01_ANDROID_LIGHT_T1_pendant.jpg",
+   "shrub_01_ANDROID_LIGHT_T1_apres.jpg"
+  ]
+ },
+ "shrub_02|ANDROID_LIGHT": {
+  "pas_sans_pixel": 0,
+  "disparitions_soudaines": 0,
+  "saut_max_approche_pct": 33.0,
+  "saut_max_eloignement_pct": 33.0,
+  "saut_max_a_distance_m": 68.51,
+  "pas_mesurables_(>=24px)": 55,
+  "diff_statique_max_pct": 0.0,
+  "transitions": {
+   "LOD1->LOD0": {
+    "configuree_m": 13.8,
+    "mesuree_m": 15.5,
+    "primitives_loin": 1130,
+    "primitives_pres": 13624
+   },
+   "LOD2->LOD1": {
+    "configuree_m": 32.9,
+    "mesuree_m": 35.4,
+    "primitives_loin": 1130,
+    "primitives_pres": 3500
+   }
+  },
+  "ecart_max_aller_retour_pct": 0.0,
+  "rotation_retour_ecart_aire_pct": 0.0,
+  "orbite_proche_aire_min_max": [
+   4367,
+   7906
+  ],
+  "orbite_moyenne_aire_min_max": [
+   58,
+   75
+  ],
+  "transparence_non_opaque": 6,
+  "textures_px": 512,
+  "gltf_par_lod": [
+   "shrub_02_T0.gltf",
+   "shrub_02_T2.gltf",
+   "shrub_02_T3.gltf"
+  ],
+  "triangles_par_lod": [
+   27254,
+   7000,
+   2262
+  ],
+  "bascule_profil": {
+   "aire_apres": 582,
+   "aire_avant": 552,
+   "arbre_present_apres": true,
+   "echelle_conservee": true,
+   "position_conservee": true,
+   "ratio_aire": 1.054,
+   "remplaces": 1,
+   "rotation_conservee": true,
+   "textures_px_apres": 1024,
+   "vers": "PC_1K"
+  },
+  "captures": [
+   "shrub_02_ANDROID_LIGHT_T0_avant.jpg",
+   "shrub_02_ANDROID_LIGHT_T0_pendant.jpg",
+   "shrub_02_ANDROID_LIGHT_T0_apres.jpg",
+   "shrub_02_ANDROID_LIGHT_T1_avant.jpg",
+   "shrub_02_ANDROID_LIGHT_T1_pendant.jpg",
+   "shrub_02_ANDROID_LIGHT_T1_apres.jpg"
+  ]
+ },
+ "shrub_04|ANDROID_LIGHT": {
+  "pas_sans_pixel": 0,
+  "disparitions_soudaines": 0,
+  "saut_max_approche_pct": 6.4,
+  "saut_max_eloignement_pct": 6.4,
+  "saut_max_a_distance_m": 6.9,
+  "pas_mesurables_(>=24px)": 34,
+  "diff_statique_max_pct": 0.0,
+  "transitions": {
+   "LOD1->LOD0": {
+    "configuree_m": 8.0,
+    "mesuree_m": 8.8,
+    "primitives_loin": 2639,
+    "primitives_pres": 6133
+   },
+   "LOD2->LOD1": {
+    "configuree_m": 25.0,
+    "mesuree_m": 26.4,
+    "primitives_loin": 763,
+    "primitives_pres": 2639
+   }
+  },
+  "ecart_max_aller_retour_pct": 0.0,
+  "rotation_retour_ecart_aire_pct": 0.0,
+  "orbite_proche_aire_min_max": [
+   2981,
+   4506
+  ],
+  "orbite_moyenne_aire_min_max": [
+   12,
+   18
+  ],
+  "transparence_non_opaque": 3,
+  "textures_px": 512,
+  "gltf_par_lod": [
+   "shrub_04_T1.gltf",
+   "shrub_04_T2.gltf",
+   "shrub_04_T3.gltf"
+  ],
+  "triangles_par_lod": [
+   12267,
+   5279,
+   1529
+  ],
+  "bascule_profil": {
+   "aire_apres": 37,
+   "aire_avant": 39,
+   "arbre_present_apres": true,
+   "echelle_conservee": true,
+   "position_conservee": true,
+   "ratio_aire": 0.949,
+   "remplaces": 1,
+   "rotation_conservee": true,
+   "textures_px_apres": 1024,
+   "vers": "PC_1K"
+  },
+  "captures": [
+   "shrub_04_ANDROID_LIGHT_T0_avant.jpg",
+   "shrub_04_ANDROID_LIGHT_T0_pendant.jpg",
+   "shrub_04_ANDROID_LIGHT_T0_apres.jpg",
+   "shrub_04_ANDROID_LIGHT_T1_avant.jpg",
+   "shrub_04_ANDROID_LIGHT_T1_pendant.jpg",
+   "shrub_04_ANDROID_LIGHT_T1_apres.jpg"
+  ]
+ }
+}

@@ -1,0 +1,212 @@
+[
+  {
+    "arbres": 91,
+    "exclus": [],
+    "hud": "PROFIL ACTIF : PC_2K (manuel)   plateforme : PC   qualite : Élevé\ndistance LOD x1.00   ombres : oui   arbres : 91   FPS (indicatif) : 1\narbres par LOD (estime) : LOD0 9 | LOD1 17 | LOD2 65 | LOD3 0\nplus proche : jacaranda_tree  d=10.6 m  LOD0  (jacaranda_tree_T0.gltf, 997830 triangles)\n",
+    "par_espece": {
+      "jacaranda_tree": 13,
+      "pachira_aquatica_01": 13,
+      "searsia_burchellii": 13,
+      "searsia_lucida": 13,
+      "shrub_01": 13,
+      "shrub_02": 13,
+      "shrub_04": 13
+    },
+    "profil": "PC_2K",
+    "tous_au_profil": true,
+    "vue": "proche"
+  },
+  {
+    "arbres": 91,
+    "exclus": [],
+    "hud": "PROFIL ACTIF : PC_2K (manuel)   plateforme : PC   qualite : Élevé\ndistance LOD x1.00   ombres : oui   arbres : 91   FPS (indicatif) : 1\narbres par LOD (estime) : LOD0 3 | LOD1 20 | LOD2 68 | LOD3 0\nplus proche : searsia_burchellii  d=38.6 m  LOD1  (searsia_burchellii_T1.gltf, 59797 triangles)\n",
+    "par_espece": {
+      "jacaranda_tree": 13,
+      "pachira_aquatica_01": 13,
+      "searsia_burchellii": 13,
+      "searsia_lucida": 13,
+      "shrub_01": 13,
+      "shrub_02": 13,
+      "shrub_04": 13
+    },
+    "profil": "PC_2K",
+    "tous_au_profil": true,
+    "vue": "groupe"
+  },
+  {
+    "arbres": 91,
+    "exclus": [],
+    "hud": "PROFIL ACTIF : PC_2K (manuel)   plateforme : PC   qualite : Élevé\ndistance LOD x1.00   ombres : oui   arbres : 91   FPS (indicatif) : 1\narbres par LOD (estime) : LOD0 0 | LOD1 5 | LOD2 86 | LOD3 0\nplus proche : searsia_burchellii  d=150.5 m  LOD2  (searsia_burchellii_T2.gltf, 25230 triangles)\n",
+    "par_espece": {
+      "jacaranda_tree": 13,
+      "pachira_aquatica_01": 13,
+      "searsia_burchellii": 13,
+      "searsia_lucida": 13,
+      "shrub_01": 13,
+      "shrub_02": 13,
+      "shrub_04": 13
+    },
+    "profil": "PC_2K",
+    "tous_au_profil": true,
+    "vue": "eloignee"
+  },
+  {
+    "arbres": 78,
+    "exclus": [
+      "jacaranda_tree"
+    ],
+    "hud": "PROFIL ACTIF : ANDROID_1K (manuel)   plateforme : ANDROID   qualite : Élevé\ndistance LOD x1.00   ombres : oui   arbres : 78   FPS (indicatif) : 3\narbres par LOD (estime) : LOD0 0 | LOD1 12 | LOD2 66 | LOD3 0\nplus proche : searsia_burchellii  d=37.8 m  LOD1  (searsia_burchellii_T2.gltf, 25230 triangles)\nEXCLU de ce profil : jacaranda_tree\n",
+    "par_espece": {
+      "pachira_aquatica_01": 13,
+      "searsia_burchellii": 13,
+      "searsia_lucida": 13,
+      "shrub_01": 13,
+      "shrub_02": 13,
+      "shrub_04": 13
+    },
+    "profil": "ANDROID_1K",
+    "tous_au_profil": true,
+    "vue": "proche"
+  },
+  {
+    "arbres": 78,
+    "exclus": [
+      "jacaranda_tree"
+    ],
+    "hud": "PROFIL ACTIF : ANDROID_1K (manuel)   plateforme : ANDROID   qualite : Élevé\ndistance LOD x1.00   ombres : oui   arbres : 78   FPS (indicatif) : 2\narbres par LOD (estime) : LOD0 0 | LOD1 10 | LOD2 68 | LOD3 0\nplus proche : searsia_burchellii  d=38.6 m  LOD1  (searsia_burchellii_T2.gltf, 25230 triangles)\nEXCLU de ce profil : jacaranda_tree\n",
+    "par_espece": {
+      "pachira_aquatica_01": 13,
+      "searsia_burchellii": 13,
+      "searsia_lucida": 13,
+      "shrub_01": 13,
+      "shrub_02": 13,
+      "shrub_04": 13
+    },
+    "profil": "ANDROID_1K",
+    "tous_au_profil": true,
+    "vue": "groupe"
+  },
+  {
+    "arbres": 78,
+    "exclus": [
+      "jacaranda_tree"
+    ],
+    "hud": "PROFIL ACTIF : ANDROID_1K (manuel)   plateforme : ANDROID   qualite : Élevé\ndistance LOD x1.00   ombres : oui   arbres : 78   FPS (indicatif) : 4\narbres par LOD (estime) : LOD0 0 | LOD1 0 | LOD2 78 | LOD3 0\nplus proche : searsia_burchellii  d=150.5 m  LOD2  (searsia_burchellii_T3.gltf, 9340 triangles)\nEXCLU de ce profil : jacaranda_tree\n",
+    "par_espece": {
+      "pachira_aquatica_01": 13,
+      "searsia_burchellii": 13,
+      "searsia_lucida": 13,
+      "shrub_01": 13,
+      "shrub_02": 13,
+      "shrub_04": 13
+    },
+    "profil": "ANDROID_1K",
+    "tous_au_profil": true,
+    "vue": "eloignee"
+  },
+  {
+    "arbres": 78,
+    "exclus": [
+      "jacaranda_tree"
+    ],
+    "hud": "PROFIL ACTIF : ANDROID_LIGHT (manuel)   plateforme : ANDROID   qualite : Élevé\ndistance LOD x1.00   ombres : oui   arbres : 78   FPS (indicatif) : 4\narbres par LOD (estime) : LOD0 0 | LOD1 2 | LOD2 76 | LOD3 0\nplus proche : searsia_burchellii  d=37.8 m  LOD1  (searsia_burchellii_T2.gltf, 25230 triangles)\nEXCLU de ce profil : jacaranda_tree\n",
+    "par_espece": {
+      "pachira_aquatica_01": 13,
+      "searsia_burchellii": 13,
+      "searsia_lucida": 13,
+      "shrub_01": 13,
+      "shrub_02": 13,
+      "shrub_04": 13
+    },
+    "profil": "ANDROID_LIGHT",
+    "tous_au_profil": true,
+    "vue": "proche"
+  },
+  {
+    "arbres": 78,
+    "exclus": [
+      "jacaranda_tree"
+    ],
+    "hud": "PROFIL ACTIF : ANDROID_LIGHT (manuel)   plateforme : ANDROID   qualite : Élevé\ndistance LOD x1.00   ombres : oui   arbres : 78   FPS (indicatif) : 5\narbres par LOD (estime) : LOD0 0 | LOD1 1 | LOD2 77 | LOD3 0\nplus proche : searsia_burchellii  d=38.6 m  LOD1  (searsia_burchellii_T2.gltf, 25230 triangles)\nEXCLU de ce profil : jacaranda_tree\n",
+    "par_espece": {
+      "pachira_aquatica_01": 13,
+      "searsia_burchellii": 13,
+      "searsia_lucida": 13,
+      "shrub_01": 13,
+      "shrub_02": 13,
+      "shrub_04": 13
+    },
+    "profil": "ANDROID_LIGHT",
+    "tous_au_profil": true,
+    "vue": "groupe"
+  },
+  {
+    "arbres": 78,
+    "exclus": [
+      "jacaranda_tree"
+    ],
+    "hud": "PROFIL ACTIF : ANDROID_LIGHT (manuel)   plateforme : ANDROID   qualite : Élevé\ndistance LOD x1.00   ombres : oui   arbres : 78   FPS (indicatif) : 5\narbres par LOD (estime) : LOD0 0 | LOD1 0 | LOD2 78 | LOD3 0\nplus proche : searsia_burchellii  d=150.5 m  LOD2  (searsia_burchellii_T3.gltf, 9340 triangles)\nEXCLU de ce profil : jacaranda_tree\n",
+    "par_espece": {
+      "pachira_aquatica_01": 13,
+      "searsia_burchellii": 13,
+      "searsia_lucida": 13,
+      "shrub_01": 13,
+      "shrub_02": 13,
+      "shrub_04": 13
+    },
+    "profil": "ANDROID_LIGHT",
+    "tous_au_profil": true,
+    "vue": "eloignee"
+  },
+  {
+    "arbres": 91,
+    "exclus": [],
+    "hud": "PROFIL ACTIF : PC_2K (manuel)   plateforme : PC   qualite : Élevé\ndistance LOD x1.00   ombres : oui   arbres : 91   FPS (indicatif) : 1\narbres par LOD (estime) : LOD0 9 | LOD1 17 | LOD2 65 | LOD3 0\nplus proche : jacaranda_tree  d=10.6 m  LOD0  (jacaranda_tree_T0.gltf, 997830 triangles)\n",
+    "par_espece": {
+      "jacaranda_tree": 13,
+      "pachira_aquatica_01": 13,
+      "searsia_burchellii": 13,
+      "searsia_lucida": 13,
+      "shrub_01": 13,
+      "shrub_02": 13,
+      "shrub_04": 13
+    },
+    "profil": "PC_2K",
+    "tous_au_profil": true,
+    "vue": "proche"
+  },
+  {
+    "arbres": 91,
+    "exclus": [],
+    "hud": "PROFIL ACTIF : PC_2K (manuel)   plateforme : PC   qualite : Élevé\ndistance LOD x1.00   ombres : oui   arbres : 91   FPS (indicatif) : 1\narbres par LOD (estime) : LOD0 3 | LOD1 20 | LOD2 68 | LOD3 0\nplus proche : searsia_burchellii  d=38.6 m  LOD1  (searsia_burchellii_T1.gltf, 59797 triangles)\n",
+    "par_espece": {
+      "jacaranda_tree": 13,
+      "pachira_aquatica_01": 13,
+      "searsia_burchellii": 13,
+      "searsia_lucida": 13,
+      "shrub_01": 13,
+      "shrub_02": 13,
+      "shrub_04": 13
+    },
+    "profil": "PC_2K",
+    "tous_au_profil": true,
+    "vue": "groupe"
+  },
+  {
+    "arbres": 91,
+    "exclus": [],
+    "hud": "PROFIL ACTIF : PC_2K (manuel)   plateforme : PC   qualite : Élevé\ndistance LOD x1.00   ombres : oui   arbres : 91   FPS (indicatif) : 2\narbres par LOD (estime) : LOD0 0 | LOD1 5 | LOD2 86 | LOD3 0\nplus proche : searsia_burchellii  d=150.5 m  LOD2  (searsia_burchellii_T2.gltf, 25230 triangles)\n",
+    "par_espece": {
+      "jacaranda_tree": 13,
+      "pachira_aquatica_01": 13,
+      "searsia_burchellii": 13,
+      "searsia_lucida": 13,
+      "shrub_01": 13,
+      "shrub_02": 13,
+      "shrub_04": 13
+    },
+    "profil": "PC_2K",
+    "tous_au_profil": true,
+    "vue": "eloignee"
+  }
+]
