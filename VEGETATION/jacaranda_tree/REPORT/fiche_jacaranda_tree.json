@@ -1,0 +1,354 @@
+{
+ "arbre": "jacaranda_tree",
+ "decision_finale": "ACCEPTÉ PC UNIQUEMENT",
+ "facteur_principal": "Triangles de feuillage : 2,40 M sur 3,86 M (62 %), 116 084 petites feuilles de ~21 triangles",
+ "facteur_secondaire": "Triangles de bois : 1,46 M (dont 1,23 M de petites branches), puis textures 2K (150 Mo non compressés mesurés)",
+ "corrections": "Feuilles simplifiées une à une (21 → ~10 triangles) au lieu d'être agrandies ; plafond d'agrandissement 1,5× en proche ; T0 porté à 1 M triangles ; fond noir de l'atlas corrigé.",
+ "problemes_restants": "Au LOD3 la profondeur tombe à 17,4 m contre 19,2 m (-9 %). Android 2K/1K : LOD0 de 182 k triangles et silhouette de face à 0,52 de PC 2K, non validable sans appareil ; un seul jacaranda PC 2K proche = 3,7 M primitives avec ombres.",
+ "diagnostic_initial": {
+  "triangles": 3863832,
+  "sommets": 3680496,
+  "meshes": 1,
+  "primitives_surfaces": 3,
+  "materiaux": 3,
+  "modes_alpha": [
+   "BLEND",
+   "OPAQUE"
+  ],
+  "triangles_par_classe": {
+   "feuillage": 2402434,
+   "brindilles": 0,
+   "bois_tronc": 1461398
+  },
+  "triangles_en_materiau_alpha": 2402434,
+  "aire_feuillage_m2": 2448.5,
+  "nb_textures": 9,
+  "textures": {
+   "jacaranda_tree_branches_nor_gl_1k.jpg": [
+    1024,
+    1024
+   ],
+   "jacaranda_tree_branches_diff_1k.jpg": [
+    1024,
+    1024
+   ],
+   "jacaranda_tree_branches_arm_1k.jpg": [
+    1024,
+    1024
+   ],
+   "jacaranda_tree_trunk_nor_gl_1k.jpg": [
+    1024,
+    1024
+   ],
+   "jacaranda_tree_trunk_diff_1k.jpg": [
+    1024,
+    1024
+   ],
+   "jacaranda_tree_trunk_arm_1k.jpg": [
+    1024,
+    1024
+   ],
+   "jacaranda_tree_leaves_nor_gl_1k.jpg": [
+    1024,
+    1024
+   ],
+   "jacaranda_tree_leaves_diff_1k.jpg": [
+    1024,
+    1024
+   ],
+   "jacaranda_tree_leaves_arm_1k.jpg": [
+    1024,
+    1024
+   ]
+  },
+  "memoire_textures_MB_non_compressee": 50.2,
+  "memoire_textures_MB_compressee_8bpp": 12.6,
+  "memoire_geometrie_MB_estimee": 164.1,
+  "surfaces_projetant_ombres": 3,
+  "draw_calls_estimes_sans_LOD": 3
+ },
+ "versions": [
+  {
+   "arbre": "jacaranda_tree",
+   "version": "PC_2K",
+   "plateforme": "PC",
+   "profil": "2K",
+   "textures": "2K",
+   "paliers_LOD": "T0+T1+T2",
+   "triangles_par_LOD": [
+    997830,
+    182111,
+    56585
+   ],
+   "materiaux_apres_fusion": 3,
+   "scene": "VEGETATION/jacaranda_tree/PC_2K/jacaranda_tree_PC_2K.tscn",
+   "gltf": [
+    "VEGETATION/jacaranda_tree/PC_2K/jacaranda_tree_T0.gltf",
+    "VEGETATION/jacaranda_tree/PC_2K/jacaranda_tree_T1.gltf",
+    "VEGETATION/jacaranda_tree/PC_2K/jacaranda_tree_T2.gltf"
+   ],
+   "dependances": [
+    "VEGETATION/jacaranda_tree/SHARED/geo/jacaranda_tree_T0.bin",
+    "VEGETATION/jacaranda_tree/SHARED/geo/jacaranda_tree_T1.bin",
+    "VEGETATION/jacaranda_tree/SHARED/geo/jacaranda_tree_T2.bin",
+    "VEGETATION/jacaranda_tree/SHARED/tex/2K/"
+   ],
+   "taille_geometrie_Mo": 64.6,
+   "taille_textures_disque_Mo": 19.8,
+   "distances_LOD_m": [
+    73.3,
+    195.4
+   ],
+   "mesure_proche_sans_ombres": {
+    "draw_calls": 4,
+    "primitives": 899847
+   },
+   "mesure_proche_avec_ombres": {
+    "draw_calls": 14,
+    "primitives": 2699545
+   },
+   "mesure_eloigne": {
+    "draw_calls": 4,
+    "primitives": 21249
+   },
+   "mem_textures_Godot_MB_mesure": 149.9,
+   "silhouette_face_vs_PC2K": 1.0,
+   "statut": "VALIDÉ PC (rendu logiciel, hors FPS)"
+  },
+  {
+   "arbre": "jacaranda_tree",
+   "version": "PC_1K",
+   "plateforme": "PC",
+   "profil": "1K",
+   "textures": "1K",
+   "paliers_LOD": "T0+T1+T2",
+   "triangles_par_LOD": [
+    997830,
+    182111,
+    56585
+   ],
+   "materiaux_apres_fusion": 3,
+   "scene": "VEGETATION/jacaranda_tree/PC_1K/jacaranda_tree_PC_1K.tscn",
+   "gltf": [
+    "VEGETATION/jacaranda_tree/PC_1K/jacaranda_tree_T0.gltf",
+    "VEGETATION/jacaranda_tree/PC_1K/jacaranda_tree_T1.gltf",
+    "VEGETATION/jacaranda_tree/PC_1K/jacaranda_tree_T2.gltf"
+   ],
+   "dependances": [
+    "VEGETATION/jacaranda_tree/SHARED/geo/jacaranda_tree_T0.bin",
+    "VEGETATION/jacaranda_tree/SHARED/geo/jacaranda_tree_T1.bin",
+    "VEGETATION/jacaranda_tree/SHARED/geo/jacaranda_tree_T2.bin",
+    "VEGETATION/jacaranda_tree/SHARED/tex/1K/"
+   ],
+   "taille_geometrie_Mo": 64.6,
+   "taille_textures_disque_Mo": 5.8,
+   "distances_LOD_m": [
+    73.3,
+    195.4
+   ],
+   "mesure_proche_sans_ombres": {
+    "draw_calls": 4,
+    "primitives": 899847
+   },
+   "mesure_proche_avec_ombres": {
+    "draw_calls": 14,
+    "primitives": 2699545
+   },
+   "mesure_eloigne": {
+    "draw_calls": 4,
+    "primitives": 21249
+   },
+   "mem_textures_Godot_MB_mesure": 41.9,
+   "silhouette_face_vs_PC2K": 1.0,
+   "statut": "VALIDÉ PC (rendu logiciel, hors FPS)"
+  },
+  {
+   "arbre": "jacaranda_tree",
+   "version": "PC_LIGHT",
+   "plateforme": "PC",
+   "profil": "LIGHT",
+   "textures": "512",
+   "paliers_LOD": "T1+T2+T3",
+   "triangles_par_LOD": [
+    182111,
+    56585,
+    14314
+   ],
+   "materiaux_apres_fusion": 3,
+   "scene": "VEGETATION/jacaranda_tree/PC_LIGHT/jacaranda_tree_PC_LIGHT.tscn",
+   "gltf": [
+    "VEGETATION/jacaranda_tree/PC_LIGHT/jacaranda_tree_T1.gltf",
+    "VEGETATION/jacaranda_tree/PC_LIGHT/jacaranda_tree_T2.gltf",
+    "VEGETATION/jacaranda_tree/PC_LIGHT/jacaranda_tree_T3.gltf"
+   ],
+   "dependances": [
+    "VEGETATION/jacaranda_tree/SHARED/geo/jacaranda_tree_T1.bin",
+    "VEGETATION/jacaranda_tree/SHARED/geo/jacaranda_tree_T2.bin",
+    "VEGETATION/jacaranda_tree/SHARED/geo/jacaranda_tree_T3.bin",
+    "VEGETATION/jacaranda_tree/SHARED/tex/512/"
+   ],
+   "taille_geometrie_Mo": 12.0,
+   "taille_textures_disque_Mo": 0.7,
+   "distances_LOD_m": [
+    51.3,
+    122.1
+   ],
+   "mesure_proche_sans_ombres": {
+    "draw_calls": 7,
+    "primitives": 215892
+   },
+   "mesure_proche_avec_ombres": {
+    "draw_calls": 17,
+    "primitives": 534510
+   },
+   "mesure_eloigne": {
+    "draw_calls": 4,
+    "primitives": 10247
+   },
+   "mem_textures_Godot_MB_mesure": 14.9,
+   "silhouette_face_vs_PC2K": 0.631,
+   "statut": "VALIDÉ PC (rendu logiciel, hors FPS)"
+  },
+  {
+   "arbre": "jacaranda_tree",
+   "version": "ANDROID_2K",
+   "plateforme": "ANDROID",
+   "profil": "2K",
+   "textures": "2K",
+   "paliers_LOD": "T1+T2+T3",
+   "triangles_par_LOD": [
+    182111,
+    56585,
+    14314
+   ],
+   "materiaux_apres_fusion": 3,
+   "scene": "VEGETATION/jacaranda_tree/ANDROID_2K/jacaranda_tree_ANDROID_2K.tscn",
+   "gltf": [
+    "VEGETATION/jacaranda_tree/ANDROID_2K/jacaranda_tree_T1.gltf",
+    "VEGETATION/jacaranda_tree/ANDROID_2K/jacaranda_tree_T2.gltf",
+    "VEGETATION/jacaranda_tree/ANDROID_2K/jacaranda_tree_T3.gltf"
+   ],
+   "dependances": [
+    "VEGETATION/jacaranda_tree/SHARED/geo/jacaranda_tree_T1.bin",
+    "VEGETATION/jacaranda_tree/SHARED/geo/jacaranda_tree_T2.bin",
+    "VEGETATION/jacaranda_tree/SHARED/geo/jacaranda_tree_T3.bin",
+    "VEGETATION/jacaranda_tree/SHARED/tex/2K/"
+   ],
+   "taille_geometrie_Mo": 12.0,
+   "taille_textures_disque_Mo": 19.8,
+   "distances_LOD_m": [
+    73.3,
+    195.4
+   ],
+   "mesure_proche_sans_ombres": {
+    "draw_calls": 4,
+    "primitives": 159307
+   },
+   "mesure_proche_avec_ombres": {
+    "draw_calls": 14,
+    "primitives": 477925
+   },
+   "mesure_eloigne": {
+    "draw_calls": 4,
+    "primitives": 6387
+   },
+   "mem_textures_Godot_MB_mesure": 149.9,
+   "silhouette_face_vs_PC2K": 0.522,
+   "statut": "À TESTER SUR APPAREIL (LOD0 182 k triangles, silhouette 0.52)"
+  },
+  {
+   "arbre": "jacaranda_tree",
+   "version": "ANDROID_1K",
+   "plateforme": "ANDROID",
+   "profil": "1K",
+   "textures": "1K",
+   "paliers_LOD": "T1+T2+T3",
+   "triangles_par_LOD": [
+    182111,
+    56585,
+    14314
+   ],
+   "materiaux_apres_fusion": 3,
+   "scene": "VEGETATION/jacaranda_tree/ANDROID_1K/jacaranda_tree_ANDROID_1K.tscn",
+   "gltf": [
+    "VEGETATION/jacaranda_tree/ANDROID_1K/jacaranda_tree_T1.gltf",
+    "VEGETATION/jacaranda_tree/ANDROID_1K/jacaranda_tree_T2.gltf",
+    "VEGETATION/jacaranda_tree/ANDROID_1K/jacaranda_tree_T3.gltf"
+   ],
+   "dependances": [
+    "VEGETATION/jacaranda_tree/SHARED/geo/jacaranda_tree_T1.bin",
+    "VEGETATION/jacaranda_tree/SHARED/geo/jacaranda_tree_T2.bin",
+    "VEGETATION/jacaranda_tree/SHARED/geo/jacaranda_tree_T3.bin",
+    "VEGETATION/jacaranda_tree/SHARED/tex/1K/"
+   ],
+   "taille_geometrie_Mo": 12.0,
+   "taille_textures_disque_Mo": 5.8,
+   "distances_LOD_m": [
+    73.3,
+    195.4
+   ],
+   "mesure_proche_sans_ombres": {
+    "draw_calls": 4,
+    "primitives": 159307
+   },
+   "mesure_proche_avec_ombres": {
+    "draw_calls": 14,
+    "primitives": 477925
+   },
+   "mesure_eloigne": {
+    "draw_calls": 4,
+    "primitives": 6387
+   },
+   "mem_textures_Godot_MB_mesure": 41.9,
+   "silhouette_face_vs_PC2K": 0.522,
+   "statut": "À TESTER SUR APPAREIL (LOD0 182 k triangles, silhouette 0.52)"
+  },
+  {
+   "arbre": "jacaranda_tree",
+   "version": "ANDROID_LIGHT",
+   "plateforme": "ANDROID",
+   "profil": "LIGHT",
+   "textures": "512",
+   "paliers_LOD": "T1+T2+T3",
+   "triangles_par_LOD": [
+    182111,
+    56585,
+    14314
+   ],
+   "materiaux_apres_fusion": 3,
+   "scene": "VEGETATION/jacaranda_tree/ANDROID_LIGHT/jacaranda_tree_ANDROID_LIGHT.tscn",
+   "gltf": [
+    "VEGETATION/jacaranda_tree/ANDROID_LIGHT/jacaranda_tree_T1.gltf",
+    "VEGETATION/jacaranda_tree/ANDROID_LIGHT/jacaranda_tree_T2.gltf",
+    "VEGETATION/jacaranda_tree/ANDROID_LIGHT/jacaranda_tree_T3.gltf"
+   ],
+   "dependances": [
+    "VEGETATION/jacaranda_tree/SHARED/geo/jacaranda_tree_T1.bin",
+    "VEGETATION/jacaranda_tree/SHARED/geo/jacaranda_tree_T2.bin",
+    "VEGETATION/jacaranda_tree/SHARED/geo/jacaranda_tree_T3.bin",
+    "VEGETATION/jacaranda_tree/SHARED/tex/512/"
+   ],
+   "taille_geometrie_Mo": 12.0,
+   "taille_textures_disque_Mo": 0.7,
+   "distances_LOD_m": [
+    51.3,
+    122.1
+   ],
+   "mesure_proche_sans_ombres": {
+    "draw_calls": 7,
+    "primitives": 215892
+   },
+   "mesure_proche_avec_ombres": {
+    "draw_calls": 11,
+    "primitives": 215900
+   },
+   "mesure_eloigne": {
+    "draw_calls": 4,
+    "primitives": 10247
+   },
+   "mem_textures_Godot_MB_mesure": 14.9,
+   "silhouette_face_vs_PC2K": 0.631,
+   "statut": "À TESTER SUR APPAREIL (LOD0 182 k triangles, silhouette 0.63)"
+  }
+ ]
+}
