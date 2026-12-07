@@ -20,11 +20,26 @@ func _go() -> void:
 	var res_att := {"PC_2K": 2048, "PC_1K": 1024, "PC_LIGHT": 512, "ANDROID_2K": 2048, "ANDROID_1K": 1024, "ANDROID_LIGHT": 512}
 	for arbre in OS.get_environment("ARBRES").split(","):
 		for p in res_att:
-			var n := VegProfils.instancier(arbre, p); chk(n != null, "instancier %s %s" % [arbre, p])
-			if n == null: continue
+			var n := VegProfils.instancier(arbre, p)
+			var exclu: bool = (arbre == "jacaranda_tree" and p.begins_with("ANDROID"))
+			chk((n == null) == exclu, "instancier %s %s : %s" % [arbre, p, "refus attendu (exclusion)" if exclu else "autorise"])
+			chk(VegProfils.autorise(arbre, p) == (not exclu), "autorise(%s,%s)" % [arbre, p])
+			if n == null: print("OK  %-14s %-14s EXCLU (refus)" % [arbre, p]); continue
 			root.add_child(n); await process_frame
 			var r := VegProfils.resolution_textures(n); chk(r == res_att[p], "%s %s : textures %d px (attendu %d)" % [arbre, p, r, res_att[p]])
 			var nlod := n.find_children("LOD*", "Node3D", false, false).size(); print("OK  %-14s %-14s LOD=%d textures=%d px" % [arbre, p, nlod, r]); n.queue_free(); await process_frame
+	# 3b) liste des arbres autorises par plateforme
+	chk("jacaranda_tree" in VegProfils.arbres_autorises("PC_2K"), "jacaranda autorise en PC_2K")
+	chk(not ("jacaranda_tree" in VegProfils.arbres_autorises("ANDROID_1K")), "jacaranda exclu en ANDROID_1K")
+	chk(VegProfils.arbres_autorises("ANDROID_LIGHT").size() == 6, "6 arbres autorises en ANDROID_LIGHT (obtenu %d)" % VegProfils.arbres_autorises("ANDROID_LIGHT").size())
+	# 3c) bascule PC -> Android : le jacaranda doit disparaitre de la scene, les autres arbres changent de profil
+	VegProfils.definir_plateforme("PC"); VegProfils.definir_qualite("Ultra"); VegProfils.definir_profil_manuel("")
+	var j := VegProfils.instancier("jacaranda_tree"); var s4 := VegProfils.instancier("shrub_04"); root.add_child(j); root.add_child(s4); await process_frame
+	VegProfils.definir_plateforme("ANDROID"); var cc := VegProfils.rafraichir(self); await process_frame; await process_frame
+	var rest := get_nodes_in_group(VegProfils.GROUPE).filter(func(x): return not x.is_queued_for_deletion())
+	chk(rest.size() == 1 and rest[0].get_meta("veg_arbre_id") == "shrub_04" and rest[0].get_meta("veg_profil") == "ANDROID_2K", "bascule PC->Android : jacaranda retire, shrub_04 en ANDROID_2K (restants=%d, remplaces=%d)" % [rest.size(), cc])
+	for x in rest: x.queue_free()
+	await process_frame; VegProfils.definir_plateforme("")
 	# 4) rafraichissement a chaud : l'arbre garde sa position, change de profil
 	var arbre0 := OS.get_environment("ARBRES").split(",")[0]
 	VegProfils.definir_plateforme("PC"); VegProfils.definir_qualite("Ultra"); var a := VegProfils.instancier(arbre0); a.position = Vector3(5, 0, 7); root.add_child(a); await process_frame

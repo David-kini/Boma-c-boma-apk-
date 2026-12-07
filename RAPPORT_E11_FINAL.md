@@ -5,7 +5,7 @@ Aucune intégration dans la ville principale, branche principale intacte. Rendu 
 ## 1. Ce qui a été testé, vérifié, ou reste à tester
 
 **Testé réellement dans Godot (exécution du moteur, résultats exacts)**
-- Sélecteur de profil : 43 contrôles, 0 échec. Les 8 couples plateforme/qualité donnent le bon profil, le choix manuel est prioritaire, le changement de profil à chaud garde la position de l'arbre, la distance LOD et les ombres se règlent sans changer les textures.
+- Sélecteur de profil : 56 contrôles, 0 échec (dont l'exclusion du jacaranda sur Android). Les 8 couples plateforme/qualité donnent le bon profil, le choix manuel est prioritaire, le changement de profil à chaud garde la position de l'arbre, la distance LOD et les ombres se règlent sans changer les textures.
 - Ressources de chaque profil : la largeur réelle des textures lue dans Godot est 2048 (2K), 1024 (1K), 512 (LIGHT) pour les 6 profils (testé sur shrub_04 et shrub_02 ; les 7 arbres × 6 profils se chargent sans erreur au rendu).
 - Compteurs de rendu Godot : draw calls, primitives, objets, mémoire vidéo/textures. Ces nombres ne dépendent pas de la vitesse du processeur.
 
@@ -48,7 +48,7 @@ Aucune intégration dans la ville principale, branche principale intacte. Rendu 
 
 Pachira et shrub_02 : l'original (T0) remplace T1 en LOD0 sur Android 2K/1K et sur les deux profils LIGHT. Géométrie et textures sont partagées entre profils (aucun fichier dupliqué).
 
-**Sélecteur** : `VEGETATION/veg_profils.gd` + `veg_profils.json`. `VegProfils.definir_qualite("Élevé")` choisit le profil automatiquement ; `definir_profil_manuel("PC_1K")` le force ; `instancier(id)` crée l'arbre ; `rafraichir(get_tree())` remplace tous les arbres à chaud. Correspondance : PC Ultra/Élevé → PC 2K, Moyen → PC 1K, Faible → PC LIGHT ; Android Ultra → 2K, Élevé/Moyen → 1K, Faible → LIGHT.
+**Sélecteur** : `VEGETATION/veg_profils.gd` + `veg_profils.json`. `VegProfils.definir_qualite("Élevé")` choisit le profil automatiquement ; `definir_profil_manuel("PC_1K")` le force ; `instancier(id)` crée l'arbre ; `rafraichir(get_tree())` remplace tous les arbres à chaud. **Exclusion** : `veg_profils.json` contient une liste `exclusions` ; le jacaranda est interdit dans ANDROID_2K / ANDROID_1K / ANDROID_LIGHT tant qu'il n'est pas validé sur appareil (`instancier` renvoie `null`, `autorise()` et `arbres_autorises()` permettent de le savoir, `rafraichir` retire l'arbre en cas de bascule vers Android). Correspondance : PC Ultra/Élevé → PC 2K, Moyen → PC 1K, Faible → PC LIGHT ; Android Ultra → 2K, Élevé/Moyen → 1K, Faible → LIGHT.
 
 ## 4. Synthèse par arbre (triangles réels lus dans les glTF)
 | Arbre | Original (tris) | PC 2K LOD0/1/2 | Android 1K LOD0/1/2 | Android LIGHT LOD0/1/2 | Draw calls proche PC / Android | Décision |

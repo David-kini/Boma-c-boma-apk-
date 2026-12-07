@@ -1,17 +1,74 @@
 {
   "version": 1,
-  "qualites": ["Ultra", "Élevé", "Moyen", "Faible"],
+  "qualites": [
+    "Ultra",
+    "Élevé",
+    "Moyen",
+    "Faible"
+  ],
   "correspondance": {
-    "PC":      {"Ultra": "PC_2K",      "Élevé": "PC_2K",      "Moyen": "PC_1K",      "Faible": "PC_LIGHT"},
-    "ANDROID": {"Ultra": "ANDROID_2K", "Élevé": "ANDROID_1K", "Moyen": "ANDROID_1K", "Faible": "ANDROID_LIGHT"}
+    "PC": {
+      "Ultra": "PC_2K",
+      "Élevé": "PC_2K",
+      "Moyen": "PC_1K",
+      "Faible": "PC_LIGHT"
+    },
+    "ANDROID": {
+      "Ultra": "ANDROID_2K",
+      "Élevé": "ANDROID_1K",
+      "Moyen": "ANDROID_1K",
+      "Faible": "ANDROID_LIGHT"
+    }
   },
   "profils": {
-    "PC_2K":         {"textures": "2K",  "ombres": true,  "echelle_distance_lod": 1.0},
-    "PC_1K":         {"textures": "1K",  "ombres": true,  "echelle_distance_lod": 1.0},
-    "PC_LIGHT":      {"textures": "512", "ombres": true,  "echelle_distance_lod": 1.0},
-    "ANDROID_2K":    {"textures": "2K",  "ombres": true,  "echelle_distance_lod": 1.0},
-    "ANDROID_1K":    {"textures": "1K",  "ombres": true,  "echelle_distance_lod": 1.0},
-    "ANDROID_LIGHT": {"textures": "512", "ombres": false, "echelle_distance_lod": 0.8}
+    "PC_2K": {
+      "textures": "2K",
+      "ombres": true,
+      "echelle_distance_lod": 1.0
+    },
+    "PC_1K": {
+      "textures": "1K",
+      "ombres": true,
+      "echelle_distance_lod": 1.0
+    },
+    "PC_LIGHT": {
+      "textures": "512",
+      "ombres": true,
+      "echelle_distance_lod": 1.0
+    },
+    "ANDROID_2K": {
+      "textures": "2K",
+      "ombres": true,
+      "echelle_distance_lod": 1.0
+    },
+    "ANDROID_1K": {
+      "textures": "1K",
+      "ombres": true,
+      "echelle_distance_lod": 1.0
+    },
+    "ANDROID_LIGHT": {
+      "textures": "512",
+      "ombres": false,
+      "echelle_distance_lod": 0.8
+    }
   },
-  "arbres": ["jacaranda_tree", "searsia_burchellii", "searsia_lucida", "pachira_aquatica_01", "shrub_01", "shrub_02", "shrub_04"]
+  "arbres": [
+    "jacaranda_tree",
+    "searsia_burchellii",
+    "searsia_lucida",
+    "pachira_aquatica_01",
+    "shrub_01",
+    "shrub_02",
+    "shrub_04"
+  ],
+  "exclusions": {
+    "jacaranda_tree": [
+      "ANDROID_2K",
+      "ANDROID_1K",
+      "ANDROID_LIGHT"
+    ]
+  },
+  "exclusions_motif": {
+    "jacaranda_tree": "LOD0 de 182 k triangles et silhouette a 0,52 de PC 2K : non valide sur Android (aucun appareil teste)"
+  }
 }

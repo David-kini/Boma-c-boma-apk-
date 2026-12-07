@@ -38,7 +38,17 @@ static func est_manuel() -> bool: return _manuel != ""
 static func chemin_scene(arbre: String, profil: String = "") -> String:
 	var p := profil if profil != "" else profil_actif()
 	return "res://VEGETATION/%s/%s/%s_%s.tscn" % [arbre, p, arbre, p]
+## Exclusions : un arbre peut etre interdit dans certains profils (cle "exclusions" de veg_profils.json). Ex. jacaranda interdit sur Android tant qu'il n'est pas valide sur appareil.
+static func autorise(arbre: String, profil: String = "") -> bool:
+	var p := profil if profil != "" else profil_actif()
+	var ex: Dictionary = _charger().get("exclusions", {})
+	return not (ex.has(arbre) and p in ex[arbre])
+static func arbres_autorises(profil: String = "") -> Array:
+	return _charger()["arbres"].filter(func(a): return autorise(a, profil))
 static func instancier(arbre: String, profil: String = "") -> Node3D:
+	if not autorise(arbre, profil):
+		push_warning("VegProfils : %s est exclu du profil %s (voir veg_profils.json)" % [arbre, profil if profil != "" else profil_actif()])
+		return null
 	var ps := load(chemin_scene(arbre, profil)) as PackedScene
 	if ps == null: return null
 	var n := ps.instantiate() as Node3D
@@ -57,7 +67,8 @@ static func rafraichir(arbre_scene: SceneTree) -> int:
 		var nd := n as Node3D
 		if nd == null or nd.get_meta("veg_profil", "") == cible: continue
 		var neuf := instancier(str(nd.get_meta("veg_arbre_id")), cible)
-		if neuf == null: continue
+		if neuf == null:   # arbre exclu du nouveau profil : on le retire de la scene plutot que de garder une version non autorisee
+			nd.queue_free(); cpt += 1; continue
 		neuf.transform = nd.transform; var parent := nd.get_parent(); var idx := nd.get_index()
 		parent.add_child(neuf); parent.move_child(neuf, idx); nd.queue_free(); cpt += 1
 	return cpt
