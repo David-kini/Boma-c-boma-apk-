@@ -1,0 +1,330 @@
+{
+ "arbre": "searsia_lucida",
+ "decision_finale": "ACCEPTÉ PC + ANDROID",
+ "facteur_principal": "Triangles : 377 k",
+ "facteur_secondaire": "Draw calls : 21 surfaces d'origine (22 draw calls en PC T0, 2 dès T1)",
+ "corrections": "Fusion des matériaux ; fond noir de l'atlas corrigé.",
+ "problemes_restants": "PC T0 garde 22 draw calls (structure d'origine conservée) ; Android 1K à 0,92 de silhouette.",
+ "diagnostic_initial": {
+  "triangles": 377192,
+  "sommets": 463538,
+  "meshes": 7,
+  "primitives_surfaces": 21,
+  "materiaux": 3,
+  "modes_alpha": [
+   "BLEND",
+   "OPAQUE"
+  ],
+  "triangles_par_classe": {
+   "feuillage": 105492,
+   "brindilles": 23834,
+   "bois_tronc": 247866
+  },
+  "triangles_en_materiau_alpha": 129326,
+  "aire_feuillage_m2": 17.2,
+  "nb_textures": 3,
+  "textures": {
+   "searsia_lucida_nor_gl_1k.jpg": [
+    1024,
+    1024
+   ],
+   "searsia_lucida_diff_1k.jpg": [
+    1024,
+    1024
+   ],
+   "searsia_lucida_arm_1k.jpg": [
+    1024,
+    1024
+   ]
+  },
+  "memoire_textures_MB_non_compressee": 16.7,
+  "memoire_textures_MB_compressee_8bpp": 4.2,
+  "memoire_geometrie_MB_estimee": 19.4,
+  "surfaces_projetant_ombres": 21,
+  "draw_calls_estimes_sans_LOD": 21
+ },
+ "versions": [
+  {
+   "arbre": "searsia_lucida",
+   "version": "PC_2K",
+   "plateforme": "PC",
+   "profil": "2K",
+   "textures": "2K",
+   "paliers_LOD": "T0+T1+T2",
+   "triangles_par_LOD": [
+    119904,
+    50096,
+    20321
+   ],
+   "materiaux_apres_fusion": 1,
+   "scene": "VEGETATION/searsia_lucida/PC_2K/searsia_lucida_PC_2K.tscn",
+   "gltf": [
+    "VEGETATION/searsia_lucida/PC_2K/searsia_lucida_T0.gltf",
+    "VEGETATION/searsia_lucida/PC_2K/searsia_lucida_T1.gltf",
+    "VEGETATION/searsia_lucida/PC_2K/searsia_lucida_T2.gltf"
+   ],
+   "dependances": [
+    "VEGETATION/searsia_lucida/SHARED/geo/searsia_lucida_T0.bin",
+    "VEGETATION/searsia_lucida/SHARED/geo/searsia_lucida_T1.bin",
+    "VEGETATION/searsia_lucida/SHARED/geo/searsia_lucida_T2.bin",
+    "VEGETATION/searsia_lucida/SHARED/tex/2K/"
+   ],
+   "taille_geometrie_Mo": 9.3,
+   "taille_textures_disque_Mo": 6.1,
+   "distances_LOD_m": [
+    14.3,
+    40.0
+   ],
+   "mesure_proche_sans_ombres": {
+    "draw_calls": 22,
+    "primitives": 119906
+   },
+   "mesure_proche_avec_ombres": {
+    "draw_calls": 47,
+    "primitives": 239818
+   },
+   "mesure_eloigne": {
+    "draw_calls": 2,
+    "primitives": 9988
+   },
+   "mem_textures_Godot_MB_mesure": 53.9,
+   "silhouette_face_vs_PC2K": 1.0,
+   "statut": "VALIDÉ PC (rendu logiciel, hors FPS)"
+  },
+  {
+   "arbre": "searsia_lucida",
+   "version": "PC_1K",
+   "plateforme": "PC",
+   "profil": "1K",
+   "textures": "1K",
+   "paliers_LOD": "T0+T1+T2",
+   "triangles_par_LOD": [
+    119904,
+    50096,
+    20321
+   ],
+   "materiaux_apres_fusion": 1,
+   "scene": "VEGETATION/searsia_lucida/PC_1K/searsia_lucida_PC_1K.tscn",
+   "gltf": [
+    "VEGETATION/searsia_lucida/PC_1K/searsia_lucida_T0.gltf",
+    "VEGETATION/searsia_lucida/PC_1K/searsia_lucida_T1.gltf",
+    "VEGETATION/searsia_lucida/PC_1K/searsia_lucida_T2.gltf"
+   ],
+   "dependances": [
+    "VEGETATION/searsia_lucida/SHARED/geo/searsia_lucida_T0.bin",
+    "VEGETATION/searsia_lucida/SHARED/geo/searsia_lucida_T1.bin",
+    "VEGETATION/searsia_lucida/SHARED/geo/searsia_lucida_T2.bin",
+    "VEGETATION/searsia_lucida/SHARED/tex/1K/"
+   ],
+   "taille_geometrie_Mo": 9.3,
+   "taille_textures_disque_Mo": 1.7,
+   "distances_LOD_m": [
+    14.3,
+    40.0
+   ],
+   "mesure_proche_sans_ombres": {
+    "draw_calls": 22,
+    "primitives": 119906
+   },
+   "mesure_proche_avec_ombres": {
+    "draw_calls": 47,
+    "primitives": 239818
+   },
+   "mesure_eloigne": {
+    "draw_calls": 2,
+    "primitives": 9988
+   },
+   "mem_textures_Godot_MB_mesure": 17.9,
+   "silhouette_face_vs_PC2K": 1.0,
+   "statut": "VALIDÉ PC (rendu logiciel, hors FPS)"
+  },
+  {
+   "arbre": "searsia_lucida",
+   "version": "PC_LIGHT",
+   "plateforme": "PC",
+   "profil": "LIGHT",
+   "textures": "512",
+   "paliers_LOD": "T1+T2+T3",
+   "triangles_par_LOD": [
+    50096,
+    20321,
+    7432
+   ],
+   "materiaux_apres_fusion": 1,
+   "scene": "VEGETATION/searsia_lucida/PC_LIGHT/searsia_lucida_PC_LIGHT.tscn",
+   "gltf": [
+    "VEGETATION/searsia_lucida/PC_LIGHT/searsia_lucida_T1.gltf",
+    "VEGETATION/searsia_lucida/PC_LIGHT/searsia_lucida_T2.gltf",
+    "VEGETATION/searsia_lucida/PC_LIGHT/searsia_lucida_T3.gltf"
+   ],
+   "dependances": [
+    "VEGETATION/searsia_lucida/SHARED/geo/searsia_lucida_T1.bin",
+    "VEGETATION/searsia_lucida/SHARED/geo/searsia_lucida_T2.bin",
+    "VEGETATION/searsia_lucida/SHARED/geo/searsia_lucida_T3.bin",
+    "VEGETATION/searsia_lucida/SHARED/tex/512/"
+   ],
+   "taille_geometrie_Mo": 3.8,
+   "taille_textures_disque_Mo": 0.2,
+   "distances_LOD_m": [
+    10.0,
+    25.0
+   ],
+   "mesure_proche_sans_ombres": {
+    "draw_calls": 3,
+    "primitives": 70419
+   },
+   "mesure_proche_avec_ombres": {
+    "draw_calls": 8,
+    "primitives": 120523
+   },
+   "mesure_eloigne": {
+    "draw_calls": 2,
+    "primitives": 7434
+   },
+   "mem_textures_Godot_MB_mesure": 8.9,
+   "silhouette_face_vs_PC2K": 1.074,
+   "statut": "VALIDÉ PC (rendu logiciel, hors FPS)"
+  },
+  {
+   "arbre": "searsia_lucida",
+   "version": "ANDROID_2K",
+   "plateforme": "ANDROID",
+   "profil": "2K",
+   "textures": "2K",
+   "paliers_LOD": "T1+T2+T3",
+   "triangles_par_LOD": [
+    50096,
+    20321,
+    7432
+   ],
+   "materiaux_apres_fusion": 1,
+   "scene": "VEGETATION/searsia_lucida/ANDROID_2K/searsia_lucida_ANDROID_2K.tscn",
+   "gltf": [
+    "VEGETATION/searsia_lucida/ANDROID_2K/searsia_lucida_T1.gltf",
+    "VEGETATION/searsia_lucida/ANDROID_2K/searsia_lucida_T2.gltf",
+    "VEGETATION/searsia_lucida/ANDROID_2K/searsia_lucida_T3.gltf"
+   ],
+   "dependances": [
+    "VEGETATION/searsia_lucida/SHARED/geo/searsia_lucida_T1.bin",
+    "VEGETATION/searsia_lucida/SHARED/geo/searsia_lucida_T2.bin",
+    "VEGETATION/searsia_lucida/SHARED/geo/searsia_lucida_T3.bin",
+    "VEGETATION/searsia_lucida/SHARED/tex/2K/"
+   ],
+   "taille_geometrie_Mo": 3.8,
+   "taille_textures_disque_Mo": 6.1,
+   "distances_LOD_m": [
+    14.3,
+    40.0
+   ],
+   "mesure_proche_sans_ombres": {
+    "draw_calls": 2,
+    "primitives": 50098
+   },
+   "mesure_proche_avec_ombres": {
+    "draw_calls": 7,
+    "primitives": 100202
+   },
+   "mesure_eloigne": {
+    "draw_calls": 2,
+    "primitives": 2394
+   },
+   "mem_textures_Godot_MB_mesure": 53.9,
+   "silhouette_face_vs_PC2K": 0.916,
+   "statut": "VALIDÉ sur critères mesurés, à tester sur appareil"
+  },
+  {
+   "arbre": "searsia_lucida",
+   "version": "ANDROID_1K",
+   "plateforme": "ANDROID",
+   "profil": "1K",
+   "textures": "1K",
+   "paliers_LOD": "T1+T2+T3",
+   "triangles_par_LOD": [
+    50096,
+    20321,
+    7432
+   ],
+   "materiaux_apres_fusion": 1,
+   "scene": "VEGETATION/searsia_lucida/ANDROID_1K/searsia_lucida_ANDROID_1K.tscn",
+   "gltf": [
+    "VEGETATION/searsia_lucida/ANDROID_1K/searsia_lucida_T1.gltf",
+    "VEGETATION/searsia_lucida/ANDROID_1K/searsia_lucida_T2.gltf",
+    "VEGETATION/searsia_lucida/ANDROID_1K/searsia_lucida_T3.gltf"
+   ],
+   "dependances": [
+    "VEGETATION/searsia_lucida/SHARED/geo/searsia_lucida_T1.bin",
+    "VEGETATION/searsia_lucida/SHARED/geo/searsia_lucida_T2.bin",
+    "VEGETATION/searsia_lucida/SHARED/geo/searsia_lucida_T3.bin",
+    "VEGETATION/searsia_lucida/SHARED/tex/1K/"
+   ],
+   "taille_geometrie_Mo": 3.8,
+   "taille_textures_disque_Mo": 1.7,
+   "distances_LOD_m": [
+    14.3,
+    40.0
+   ],
+   "mesure_proche_sans_ombres": {
+    "draw_calls": 2,
+    "primitives": 50098
+   },
+   "mesure_proche_avec_ombres": {
+    "draw_calls": 7,
+    "primitives": 100202
+   },
+   "mesure_eloigne": {
+    "draw_calls": 2,
+    "primitives": 2394
+   },
+   "mem_textures_Godot_MB_mesure": 17.9,
+   "silhouette_face_vs_PC2K": 0.916,
+   "statut": "VALIDÉ sur critères mesurés, à tester sur appareil"
+  },
+  {
+   "arbre": "searsia_lucida",
+   "version": "ANDROID_LIGHT",
+   "plateforme": "ANDROID",
+   "profil": "LIGHT",
+   "textures": "512",
+   "paliers_LOD": "T1+T2+T3",
+   "triangles_par_LOD": [
+    50096,
+    20321,
+    7432
+   ],
+   "materiaux_apres_fusion": 1,
+   "scene": "VEGETATION/searsia_lucida/ANDROID_LIGHT/searsia_lucida_ANDROID_LIGHT.tscn",
+   "gltf": [
+    "VEGETATION/searsia_lucida/ANDROID_LIGHT/searsia_lucida_T1.gltf",
+    "VEGETATION/searsia_lucida/ANDROID_LIGHT/searsia_lucida_T2.gltf",
+    "VEGETATION/searsia_lucida/ANDROID_LIGHT/searsia_lucida_T3.gltf"
+   ],
+   "dependances": [
+    "VEGETATION/searsia_lucida/SHARED/geo/searsia_lucida_T1.bin",
+    "VEGETATION/searsia_lucida/SHARED/geo/searsia_lucida_T2.bin",
+    "VEGETATION/searsia_lucida/SHARED/geo/searsia_lucida_T3.bin",
+    "VEGETATION/searsia_lucida/SHARED/tex/512/"
+   ],
+   "taille_geometrie_Mo": 3.8,
+   "taille_textures_disque_Mo": 0.2,
+   "distances_LOD_m": [
+    10.0,
+    25.0
+   ],
+   "mesure_proche_sans_ombres": {
+    "draw_calls": 3,
+    "primitives": 70419
+   },
+   "mesure_proche_avec_ombres": {
+    "draw_calls": 7,
+    "primitives": 70427
+   },
+   "mesure_eloigne": {
+    "draw_calls": 2,
+    "primitives": 7434
+   },
+   "mem_textures_Godot_MB_mesure": 8.9,
+   "silhouette_face_vs_PC2K": 1.074,
+   "statut": "VALIDÉ sur critères mesurés, à tester sur appareil"
+  }
+ ]
+}
