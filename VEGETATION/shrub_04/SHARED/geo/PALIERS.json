@@ -1,0 +1,34 @@
+{
+ "T0": {
+  "cible": 27327,
+  "triangles": 27327,
+  "sommets": 18285,
+  "primitives": 1,
+  "lambda": 1.0,
+  "bin_Mo": 0.91
+ },
+ "T1": {
+  "cible": 13000,
+  "triangles": 12267,
+  "sommets": 8279,
+  "primitives": 1,
+  "lambda": 0.4757,
+  "bin_Mo": 0.41
+ },
+ "T2": {
+  "cible": 5000,
+  "triangles": 5279,
+  "sommets": 3581,
+  "primitives": 1,
+  "lambda": 0.183,
+  "bin_Mo": 0.18
+ },
+ "T3": {
+  "cible": 2000,
+  "triangles": 1529,
+  "sommets": 1106,
+  "primitives": 1,
+  "lambda": 0.0732,
+  "bin_Mo": 0.05
+ }
+}
