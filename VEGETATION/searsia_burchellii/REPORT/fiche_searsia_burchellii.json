@@ -1,0 +1,330 @@
+{
+ "arbre": "searsia_burchellii",
+ "decision_finale": "ACCEPTÉ PC + ANDROID",
+ "facteur_principal": "Triangles : 616 k répartis sur 9 surfaces, dont 61 812 feuilles de 2 triangles",
+ "facteur_secondaire": "Draw calls : 9 surfaces d'origine (10 draw calls en PC T0, 2 dès T1)",
+ "corrections": "Fusion des matériaux identiques ; fond noir de l'atlas corrigé ; plafond d'agrandissement 2× en T1.",
+ "problemes_restants": "Aucun défaut visuel relevé ; LIGHT à 1,11 de la surface de PC 2K en vue de face (feuilles de T1 un peu plus grandes).",
+ "diagnostic_initial": {
+  "triangles": 616336,
+  "sommets": 831714,
+  "meshes": 3,
+  "primitives_surfaces": 9,
+  "materiaux": 3,
+  "modes_alpha": [
+   "BLEND",
+   "OPAQUE"
+  ],
+  "triangles_par_classe": {
+   "feuillage": 212610,
+   "brindilles": 84418,
+   "bois_tronc": 319308
+  },
+  "triangles_en_materiau_alpha": 297028,
+  "aire_feuillage_m2": 148.5,
+  "nb_textures": 3,
+  "textures": {
+   "searsia_burchellii_nor_gl_1k.jpg": [
+    1024,
+    1024
+   ],
+   "searsia_burchellii_diff_1k.jpg": [
+    1024,
+    1024
+   ],
+   "searsia_burchellii_arm_1k.jpg": [
+    1024,
+    1024
+   ]
+  },
+  "memoire_textures_MB_non_compressee": 16.7,
+  "memoire_textures_MB_compressee_8bpp": 4.2,
+  "memoire_geometrie_MB_estimee": 34.0,
+  "surfaces_projetant_ombres": 9,
+  "draw_calls_estimes_sans_LOD": 9
+ },
+ "versions": [
+  {
+   "arbre": "searsia_burchellii",
+   "version": "PC_2K",
+   "plateforme": "PC",
+   "profil": "2K",
+   "textures": "2K",
+   "paliers_LOD": "T0+T1+T2",
+   "triangles_par_LOD": [
+    147916,
+    59797,
+    25230
+   ],
+   "materiaux_apres_fusion": 1,
+   "scene": "VEGETATION/searsia_burchellii/PC_2K/searsia_burchellii_PC_2K.tscn",
+   "gltf": [
+    "VEGETATION/searsia_burchellii/PC_2K/searsia_burchellii_T0.gltf",
+    "VEGETATION/searsia_burchellii/PC_2K/searsia_burchellii_T1.gltf",
+    "VEGETATION/searsia_burchellii/PC_2K/searsia_burchellii_T2.gltf"
+   ],
+   "dependances": [
+    "VEGETATION/searsia_burchellii/SHARED/geo/searsia_burchellii_T0.bin",
+    "VEGETATION/searsia_burchellii/SHARED/geo/searsia_burchellii_T1.bin",
+    "VEGETATION/searsia_burchellii/SHARED/geo/searsia_burchellii_T2.bin",
+    "VEGETATION/searsia_burchellii/SHARED/tex/2K/"
+   ],
+   "taille_geometrie_Mo": 11.7,
+   "taille_textures_disque_Mo": 4.6,
+   "distances_LOD_m": [
+    25.1,
+    66.9
+   ],
+   "mesure_proche_sans_ombres": {
+    "draw_calls": 10,
+    "primitives": 147918
+   },
+   "mesure_proche_avec_ombres": {
+    "draw_calls": 23,
+    "primitives": 295842
+   },
+   "mesure_eloigne": {
+    "draw_calls": 2,
+    "primitives": 11038
+   },
+   "mem_textures_Godot_MB_mesure": 53.9,
+   "silhouette_face_vs_PC2K": 1.0,
+   "statut": "VALIDÉ PC (rendu logiciel, hors FPS)"
+  },
+  {
+   "arbre": "searsia_burchellii",
+   "version": "PC_1K",
+   "plateforme": "PC",
+   "profil": "1K",
+   "textures": "1K",
+   "paliers_LOD": "T0+T1+T2",
+   "triangles_par_LOD": [
+    147916,
+    59797,
+    25230
+   ],
+   "materiaux_apres_fusion": 1,
+   "scene": "VEGETATION/searsia_burchellii/PC_1K/searsia_burchellii_PC_1K.tscn",
+   "gltf": [
+    "VEGETATION/searsia_burchellii/PC_1K/searsia_burchellii_T0.gltf",
+    "VEGETATION/searsia_burchellii/PC_1K/searsia_burchellii_T1.gltf",
+    "VEGETATION/searsia_burchellii/PC_1K/searsia_burchellii_T2.gltf"
+   ],
+   "dependances": [
+    "VEGETATION/searsia_burchellii/SHARED/geo/searsia_burchellii_T0.bin",
+    "VEGETATION/searsia_burchellii/SHARED/geo/searsia_burchellii_T1.bin",
+    "VEGETATION/searsia_burchellii/SHARED/geo/searsia_burchellii_T2.bin",
+    "VEGETATION/searsia_burchellii/SHARED/tex/1K/"
+   ],
+   "taille_geometrie_Mo": 11.7,
+   "taille_textures_disque_Mo": 1.2,
+   "distances_LOD_m": [
+    25.1,
+    66.9
+   ],
+   "mesure_proche_sans_ombres": {
+    "draw_calls": 10,
+    "primitives": 147918
+   },
+   "mesure_proche_avec_ombres": {
+    "draw_calls": 23,
+    "primitives": 295842
+   },
+   "mesure_eloigne": {
+    "draw_calls": 2,
+    "primitives": 11038
+   },
+   "mem_textures_Godot_MB_mesure": 17.9,
+   "silhouette_face_vs_PC2K": 1.0,
+   "statut": "VALIDÉ PC (rendu logiciel, hors FPS)"
+  },
+  {
+   "arbre": "searsia_burchellii",
+   "version": "PC_LIGHT",
+   "plateforme": "PC",
+   "profil": "LIGHT",
+   "textures": "512",
+   "paliers_LOD": "T1+T2+T3",
+   "triangles_par_LOD": [
+    59797,
+    25230,
+    9340
+   ],
+   "materiaux_apres_fusion": 1,
+   "scene": "VEGETATION/searsia_burchellii/PC_LIGHT/searsia_burchellii_PC_LIGHT.tscn",
+   "gltf": [
+    "VEGETATION/searsia_burchellii/PC_LIGHT/searsia_burchellii_T1.gltf",
+    "VEGETATION/searsia_burchellii/PC_LIGHT/searsia_burchellii_T2.gltf",
+    "VEGETATION/searsia_burchellii/PC_LIGHT/searsia_burchellii_T3.gltf"
+   ],
+   "dependances": [
+    "VEGETATION/searsia_burchellii/SHARED/geo/searsia_burchellii_T1.bin",
+    "VEGETATION/searsia_burchellii/SHARED/geo/searsia_burchellii_T2.bin",
+    "VEGETATION/searsia_burchellii/SHARED/geo/searsia_burchellii_T3.bin",
+    "VEGETATION/searsia_burchellii/SHARED/tex/512/"
+   ],
+   "taille_geometrie_Mo": 4.6,
+   "taille_textures_disque_Mo": 0.2,
+   "distances_LOD_m": [
+    17.6,
+    41.8
+   ],
+   "mesure_proche_sans_ombres": {
+    "draw_calls": 3,
+    "primitives": 85029
+   },
+   "mesure_proche_avec_ombres": {
+    "draw_calls": 8,
+    "primitives": 144834
+   },
+   "mesure_eloigne": {
+    "draw_calls": 2,
+    "primitives": 9342
+   },
+   "mem_textures_Godot_MB_mesure": 8.9,
+   "silhouette_face_vs_PC2K": 1.114,
+   "statut": "VALIDÉ PC (rendu logiciel, hors FPS)"
+  },
+  {
+   "arbre": "searsia_burchellii",
+   "version": "ANDROID_2K",
+   "plateforme": "ANDROID",
+   "profil": "2K",
+   "textures": "2K",
+   "paliers_LOD": "T1+T2+T3",
+   "triangles_par_LOD": [
+    59797,
+    25230,
+    9340
+   ],
+   "materiaux_apres_fusion": 1,
+   "scene": "VEGETATION/searsia_burchellii/ANDROID_2K/searsia_burchellii_ANDROID_2K.tscn",
+   "gltf": [
+    "VEGETATION/searsia_burchellii/ANDROID_2K/searsia_burchellii_T1.gltf",
+    "VEGETATION/searsia_burchellii/ANDROID_2K/searsia_burchellii_T2.gltf",
+    "VEGETATION/searsia_burchellii/ANDROID_2K/searsia_burchellii_T3.gltf"
+   ],
+   "dependances": [
+    "VEGETATION/searsia_burchellii/SHARED/geo/searsia_burchellii_T1.bin",
+    "VEGETATION/searsia_burchellii/SHARED/geo/searsia_burchellii_T2.bin",
+    "VEGETATION/searsia_burchellii/SHARED/geo/searsia_burchellii_T3.bin",
+    "VEGETATION/searsia_burchellii/SHARED/tex/2K/"
+   ],
+   "taille_geometrie_Mo": 4.6,
+   "taille_textures_disque_Mo": 4.6,
+   "distances_LOD_m": [
+    25.1,
+    66.9
+   ],
+   "mesure_proche_sans_ombres": {
+    "draw_calls": 2,
+    "primitives": 59799
+   },
+   "mesure_proche_avec_ombres": {
+    "draw_calls": 7,
+    "primitives": 119604
+   },
+   "mesure_eloigne": {
+    "draw_calls": 2,
+    "primitives": 9342
+   },
+   "mem_textures_Godot_MB_mesure": 53.9,
+   "silhouette_face_vs_PC2K": 1.016,
+   "statut": "VALIDÉ sur critères mesurés, à tester sur appareil"
+  },
+  {
+   "arbre": "searsia_burchellii",
+   "version": "ANDROID_1K",
+   "plateforme": "ANDROID",
+   "profil": "1K",
+   "textures": "1K",
+   "paliers_LOD": "T1+T2+T3",
+   "triangles_par_LOD": [
+    59797,
+    25230,
+    9340
+   ],
+   "materiaux_apres_fusion": 1,
+   "scene": "VEGETATION/searsia_burchellii/ANDROID_1K/searsia_burchellii_ANDROID_1K.tscn",
+   "gltf": [
+    "VEGETATION/searsia_burchellii/ANDROID_1K/searsia_burchellii_T1.gltf",
+    "VEGETATION/searsia_burchellii/ANDROID_1K/searsia_burchellii_T2.gltf",
+    "VEGETATION/searsia_burchellii/ANDROID_1K/searsia_burchellii_T3.gltf"
+   ],
+   "dependances": [
+    "VEGETATION/searsia_burchellii/SHARED/geo/searsia_burchellii_T1.bin",
+    "VEGETATION/searsia_burchellii/SHARED/geo/searsia_burchellii_T2.bin",
+    "VEGETATION/searsia_burchellii/SHARED/geo/searsia_burchellii_T3.bin",
+    "VEGETATION/searsia_burchellii/SHARED/tex/1K/"
+   ],
+   "taille_geometrie_Mo": 4.6,
+   "taille_textures_disque_Mo": 1.2,
+   "distances_LOD_m": [
+    25.1,
+    66.9
+   ],
+   "mesure_proche_sans_ombres": {
+    "draw_calls": 2,
+    "primitives": 59799
+   },
+   "mesure_proche_avec_ombres": {
+    "draw_calls": 7,
+    "primitives": 119604
+   },
+   "mesure_eloigne": {
+    "draw_calls": 2,
+    "primitives": 9342
+   },
+   "mem_textures_Godot_MB_mesure": 17.9,
+   "silhouette_face_vs_PC2K": 1.016,
+   "statut": "VALIDÉ sur critères mesurés, à tester sur appareil"
+  },
+  {
+   "arbre": "searsia_burchellii",
+   "version": "ANDROID_LIGHT",
+   "plateforme": "ANDROID",
+   "profil": "LIGHT",
+   "textures": "512",
+   "paliers_LOD": "T1+T2+T3",
+   "triangles_par_LOD": [
+    59797,
+    25230,
+    9340
+   ],
+   "materiaux_apres_fusion": 1,
+   "scene": "VEGETATION/searsia_burchellii/ANDROID_LIGHT/searsia_burchellii_ANDROID_LIGHT.tscn",
+   "gltf": [
+    "VEGETATION/searsia_burchellii/ANDROID_LIGHT/searsia_burchellii_T1.gltf",
+    "VEGETATION/searsia_burchellii/ANDROID_LIGHT/searsia_burchellii_T2.gltf",
+    "VEGETATION/searsia_burchellii/ANDROID_LIGHT/searsia_burchellii_T3.gltf"
+   ],
+   "dependances": [
+    "VEGETATION/searsia_burchellii/SHARED/geo/searsia_burchellii_T1.bin",
+    "VEGETATION/searsia_burchellii/SHARED/geo/searsia_burchellii_T2.bin",
+    "VEGETATION/searsia_burchellii/SHARED/geo/searsia_burchellii_T3.bin",
+    "VEGETATION/searsia_burchellii/SHARED/tex/512/"
+   ],
+   "taille_geometrie_Mo": 4.6,
+   "taille_textures_disque_Mo": 0.2,
+   "distances_LOD_m": [
+    17.6,
+    41.8
+   ],
+   "mesure_proche_sans_ombres": {
+    "draw_calls": 3,
+    "primitives": 85029
+   },
+   "mesure_proche_avec_ombres": {
+    "draw_calls": 7,
+    "primitives": 85037
+   },
+   "mesure_eloigne": {
+    "draw_calls": 2,
+    "primitives": 9342
+   },
+   "mem_textures_Godot_MB_mesure": 8.9,
+   "silhouette_face_vs_PC2K": 1.114,
+   "statut": "VALIDÉ sur critères mesurés, à tester sur appareil"
+  }
+ ]
+}
