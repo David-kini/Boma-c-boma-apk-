@@ -1,0 +1,58 @@
+{
+ "jacaranda_tree": {
+  "PC_2K": 1.0,
+  "PC_1K": 1.0,
+  "PC_LIGHT": 0.631,
+  "ANDROID_2K": 0.522,
+  "ANDROID_1K": 0.522,
+  "ANDROID_LIGHT": 0.631
+ },
+ "searsia_burchellii": {
+  "PC_2K": 1.0,
+  "PC_1K": 1.0,
+  "PC_LIGHT": 1.114,
+  "ANDROID_2K": 1.016,
+  "ANDROID_1K": 1.016,
+  "ANDROID_LIGHT": 1.114
+ },
+ "searsia_lucida": {
+  "PC_2K": 1.0,
+  "PC_1K": 1.0,
+  "PC_LIGHT": 1.074,
+  "ANDROID_2K": 0.916,
+  "ANDROID_1K": 0.916,
+  "ANDROID_LIGHT": 1.074
+ },
+ "pachira_aquatica_01": {
+  "PC_2K": 1.0,
+  "PC_1K": 0.999,
+  "PC_LIGHT": 1.003,
+  "ANDROID_2K": 1.0,
+  "ANDROID_1K": 0.999,
+  "ANDROID_LIGHT": 1.003
+ },
+ "shrub_01": {
+  "PC_2K": 1.0,
+  "PC_1K": 1.0,
+  "PC_LIGHT": 0.909,
+  "ANDROID_2K": 0.909,
+  "ANDROID_1K": 0.909,
+  "ANDROID_LIGHT": 0.909
+ },
+ "shrub_02": {
+  "PC_2K": 1.0,
+  "PC_1K": 1.0,
+  "PC_LIGHT": 1.038,
+  "ANDROID_2K": 1.0,
+  "ANDROID_1K": 1.0,
+  "ANDROID_LIGHT": 1.038
+ },
+ "shrub_04": {
+  "PC_2K": 1.0,
+  "PC_1K": 1.001,
+  "PC_LIGHT": 0.941,
+  "ANDROID_2K": 0.941,
+  "ANDROID_1K": 0.941,
+  "ANDROID_LIGHT": 0.941
+ }
+}

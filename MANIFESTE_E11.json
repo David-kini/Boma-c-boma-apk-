@@ -1,0 +1,1976 @@
+[
+ {
+  "arbre": "jacaranda_tree",
+  "version": "PC_2K",
+  "plateforme": "PC",
+  "profil": "2K",
+  "textures": "2K",
+  "paliers_LOD": "T0+T1+T2",
+  "triangles_par_LOD": [
+   997830,
+   182111,
+   56585
+  ],
+  "materiaux_apres_fusion": 3,
+  "scene": "VEGETATION/jacaranda_tree/PC_2K/jacaranda_tree_PC_2K.tscn",
+  "gltf": [
+   "VEGETATION/jacaranda_tree/PC_2K/jacaranda_tree_T0.gltf",
+   "VEGETATION/jacaranda_tree/PC_2K/jacaranda_tree_T1.gltf",
+   "VEGETATION/jacaranda_tree/PC_2K/jacaranda_tree_T2.gltf"
+  ],
+  "dependances": [
+   "VEGETATION/jacaranda_tree/SHARED/geo/jacaranda_tree_T0.bin",
+   "VEGETATION/jacaranda_tree/SHARED/geo/jacaranda_tree_T1.bin",
+   "VEGETATION/jacaranda_tree/SHARED/geo/jacaranda_tree_T2.bin",
+   "VEGETATION/jacaranda_tree/SHARED/tex/2K/"
+  ],
+  "taille_geometrie_Mo": 64.6,
+  "taille_textures_disque_Mo": 19.8,
+  "distances_LOD_m": [
+   73.3,
+   195.4
+  ],
+  "mesure_proche_sans_ombres": {
+   "draw_calls": 4,
+   "primitives": 899847
+  },
+  "mesure_proche_avec_ombres": {
+   "draw_calls": 14,
+   "primitives": 2699545
+  },
+  "mesure_eloigne": {
+   "draw_calls": 4,
+   "primitives": 21249
+  },
+  "mem_textures_Godot_MB_mesure": 149.9,
+  "silhouette_face_vs_PC2K": 1.0,
+  "statut": "VALIDÉ PC (rendu logiciel, hors FPS)"
+ },
+ {
+  "arbre": "jacaranda_tree",
+  "version": "PC_1K",
+  "plateforme": "PC",
+  "profil": "1K",
+  "textures": "1K",
+  "paliers_LOD": "T0+T1+T2",
+  "triangles_par_LOD": [
+   997830,
+   182111,
+   56585
+  ],
+  "materiaux_apres_fusion": 3,
+  "scene": "VEGETATION/jacaranda_tree/PC_1K/jacaranda_tree_PC_1K.tscn",
+  "gltf": [
+   "VEGETATION/jacaranda_tree/PC_1K/jacaranda_tree_T0.gltf",
+   "VEGETATION/jacaranda_tree/PC_1K/jacaranda_tree_T1.gltf",
+   "VEGETATION/jacaranda_tree/PC_1K/jacaranda_tree_T2.gltf"
+  ],
+  "dependances": [
+   "VEGETATION/jacaranda_tree/SHARED/geo/jacaranda_tree_T0.bin",
+   "VEGETATION/jacaranda_tree/SHARED/geo/jacaranda_tree_T1.bin",
+   "VEGETATION/jacaranda_tree/SHARED/geo/jacaranda_tree_T2.bin",
+   "VEGETATION/jacaranda_tree/SHARED/tex/1K/"
+  ],
+  "taille_geometrie_Mo": 64.6,
+  "taille_textures_disque_Mo": 5.8,
+  "distances_LOD_m": [
+   73.3,
+   195.4
+  ],
+  "mesure_proche_sans_ombres": {
+   "draw_calls": 4,
+   "primitives": 899847
+  },
+  "mesure_proche_avec_ombres": {
+   "draw_calls": 14,
+   "primitives": 2699545
+  },
+  "mesure_eloigne": {
+   "draw_calls": 4,
+   "primitives": 21249
+  },
+  "mem_textures_Godot_MB_mesure": 41.9,
+  "silhouette_face_vs_PC2K": 1.0,
+  "statut": "VALIDÉ PC (rendu logiciel, hors FPS)"
+ },
+ {
+  "arbre": "jacaranda_tree",
+  "version": "PC_LIGHT",
+  "plateforme": "PC",
+  "profil": "LIGHT",
+  "textures": "512",
+  "paliers_LOD": "T1+T2+T3",
+  "triangles_par_LOD": [
+   182111,
+   56585,
+   14314
+  ],
+  "materiaux_apres_fusion": 3,
+  "scene": "VEGETATION/jacaranda_tree/PC_LIGHT/jacaranda_tree_PC_LIGHT.tscn",
+  "gltf": [
+   "VEGETATION/jacaranda_tree/PC_LIGHT/jacaranda_tree_T1.gltf",
+   "VEGETATION/jacaranda_tree/PC_LIGHT/jacaranda_tree_T2.gltf",
+   "VEGETATION/jacaranda_tree/PC_LIGHT/jacaranda_tree_T3.gltf"
+  ],
+  "dependances": [
+   "VEGETATION/jacaranda_tree/SHARED/geo/jacaranda_tree_T1.bin",
+   "VEGETATION/jacaranda_tree/SHARED/geo/jacaranda_tree_T2.bin",
+   "VEGETATION/jacaranda_tree/SHARED/geo/jacaranda_tree_T3.bin",
+   "VEGETATION/jacaranda_tree/SHARED/tex/512/"
+  ],
+  "taille_geometrie_Mo": 12.0,
+  "taille_textures_disque_Mo": 0.7,
+  "distances_LOD_m": [
+   51.3,
+   122.1
+  ],
+  "mesure_proche_sans_ombres": {
+   "draw_calls": 7,
+   "primitives": 215892
+  },
+  "mesure_proche_avec_ombres": {
+   "draw_calls": 17,
+   "primitives": 534510
+  },
+  "mesure_eloigne": {
+   "draw_calls": 4,
+   "primitives": 10247
+  },
+  "mem_textures_Godot_MB_mesure": 14.9,
+  "silhouette_face_vs_PC2K": 0.631,
+  "statut": "VALIDÉ PC (rendu logiciel, hors FPS)"
+ },
+ {
+  "arbre": "jacaranda_tree",
+  "version": "ANDROID_2K",
+  "plateforme": "ANDROID",
+  "profil": "2K",
+  "textures": "2K",
+  "paliers_LOD": "T1+T2+T3",
+  "triangles_par_LOD": [
+   182111,
+   56585,
+   14314
+  ],
+  "materiaux_apres_fusion": 3,
+  "scene": "VEGETATION/jacaranda_tree/ANDROID_2K/jacaranda_tree_ANDROID_2K.tscn",
+  "gltf": [
+   "VEGETATION/jacaranda_tree/ANDROID_2K/jacaranda_tree_T1.gltf",
+   "VEGETATION/jacaranda_tree/ANDROID_2K/jacaranda_tree_T2.gltf",
+   "VEGETATION/jacaranda_tree/ANDROID_2K/jacaranda_tree_T3.gltf"
+  ],
+  "dependances": [
+   "VEGETATION/jacaranda_tree/SHARED/geo/jacaranda_tree_T1.bin",
+   "VEGETATION/jacaranda_tree/SHARED/geo/jacaranda_tree_T2.bin",
+   "VEGETATION/jacaranda_tree/SHARED/geo/jacaranda_tree_T3.bin",
+   "VEGETATION/jacaranda_tree/SHARED/tex/2K/"
+  ],
+  "taille_geometrie_Mo": 12.0,
+  "taille_textures_disque_Mo": 19.8,
+  "distances_LOD_m": [
+   73.3,
+   195.4
+  ],
+  "mesure_proche_sans_ombres": {
+   "draw_calls": 4,
+   "primitives": 159307
+  },
+  "mesure_proche_avec_ombres": {
+   "draw_calls": 14,
+   "primitives": 477925
+  },
+  "mesure_eloigne": {
+   "draw_calls": 4,
+   "primitives": 6387
+  },
+  "mem_textures_Godot_MB_mesure": 149.9,
+  "silhouette_face_vs_PC2K": 0.522,
+  "statut": "À TESTER SUR APPAREIL (LOD0 182 k triangles, silhouette 0.52)"
+ },
+ {
+  "arbre": "jacaranda_tree",
+  "version": "ANDROID_1K",
+  "plateforme": "ANDROID",
+  "profil": "1K",
+  "textures": "1K",
+  "paliers_LOD": "T1+T2+T3",
+  "triangles_par_LOD": [
+   182111,
+   56585,
+   14314
+  ],
+  "materiaux_apres_fusion": 3,
+  "scene": "VEGETATION/jacaranda_tree/ANDROID_1K/jacaranda_tree_ANDROID_1K.tscn",
+  "gltf": [
+   "VEGETATION/jacaranda_tree/ANDROID_1K/jacaranda_tree_T1.gltf",
+   "VEGETATION/jacaranda_tree/ANDROID_1K/jacaranda_tree_T2.gltf",
+   "VEGETATION/jacaranda_tree/ANDROID_1K/jacaranda_tree_T3.gltf"
+  ],
+  "dependances": [
+   "VEGETATION/jacaranda_tree/SHARED/geo/jacaranda_tree_T1.bin",
+   "VEGETATION/jacaranda_tree/SHARED/geo/jacaranda_tree_T2.bin",
+   "VEGETATION/jacaranda_tree/SHARED/geo/jacaranda_tree_T3.bin",
+   "VEGETATION/jacaranda_tree/SHARED/tex/1K/"
+  ],
+  "taille_geometrie_Mo": 12.0,
+  "taille_textures_disque_Mo": 5.8,
+  "distances_LOD_m": [
+   73.3,
+   195.4
+  ],
+  "mesure_proche_sans_ombres": {
+   "draw_calls": 4,
+   "primitives": 159307
+  },
+  "mesure_proche_avec_ombres": {
+   "draw_calls": 14,
+   "primitives": 477925
+  },
+  "mesure_eloigne": {
+   "draw_calls": 4,
+   "primitives": 6387
+  },
+  "mem_textures_Godot_MB_mesure": 41.9,
+  "silhouette_face_vs_PC2K": 0.522,
+  "statut": "À TESTER SUR APPAREIL (LOD0 182 k triangles, silhouette 0.52)"
+ },
+ {
+  "arbre": "jacaranda_tree",
+  "version": "ANDROID_LIGHT",
+  "plateforme": "ANDROID",
+  "profil": "LIGHT",
+  "textures": "512",
+  "paliers_LOD": "T1+T2+T3",
+  "triangles_par_LOD": [
+   182111,
+   56585,
+   14314
+  ],
+  "materiaux_apres_fusion": 3,
+  "scene": "VEGETATION/jacaranda_tree/ANDROID_LIGHT/jacaranda_tree_ANDROID_LIGHT.tscn",
+  "gltf": [
+   "VEGETATION/jacaranda_tree/ANDROID_LIGHT/jacaranda_tree_T1.gltf",
+   "VEGETATION/jacaranda_tree/ANDROID_LIGHT/jacaranda_tree_T2.gltf",
+   "VEGETATION/jacaranda_tree/ANDROID_LIGHT/jacaranda_tree_T3.gltf"
+  ],
+  "dependances": [
+   "VEGETATION/jacaranda_tree/SHARED/geo/jacaranda_tree_T1.bin",
+   "VEGETATION/jacaranda_tree/SHARED/geo/jacaranda_tree_T2.bin",
+   "VEGETATION/jacaranda_tree/SHARED/geo/jacaranda_tree_T3.bin",
+   "VEGETATION/jacaranda_tree/SHARED/tex/512/"
+  ],
+  "taille_geometrie_Mo": 12.0,
+  "taille_textures_disque_Mo": 0.7,
+  "distances_LOD_m": [
+   51.3,
+   122.1
+  ],
+  "mesure_proche_sans_ombres": {
+   "draw_calls": 7,
+   "primitives": 215892
+  },
+  "mesure_proche_avec_ombres": {
+   "draw_calls": 11,
+   "primitives": 215900
+  },
+  "mesure_eloigne": {
+   "draw_calls": 4,
+   "primitives": 10247
+  },
+  "mem_textures_Godot_MB_mesure": 14.9,
+  "silhouette_face_vs_PC2K": 0.631,
+  "statut": "À TESTER SUR APPAREIL (LOD0 182 k triangles, silhouette 0.63)"
+ },
+ {
+  "arbre": "searsia_burchellii",
+  "version": "PC_2K",
+  "plateforme": "PC",
+  "profil": "2K",
+  "textures": "2K",
+  "paliers_LOD": "T0+T1+T2",
+  "triangles_par_LOD": [
+   147916,
+   59797,
+   25230
+  ],
+  "materiaux_apres_fusion": 1,
+  "scene": "VEGETATION/searsia_burchellii/PC_2K/searsia_burchellii_PC_2K.tscn",
+  "gltf": [
+   "VEGETATION/searsia_burchellii/PC_2K/searsia_burchellii_T0.gltf",
+   "VEGETATION/searsia_burchellii/PC_2K/searsia_burchellii_T1.gltf",
+   "VEGETATION/searsia_burchellii/PC_2K/searsia_burchellii_T2.gltf"
+  ],
+  "dependances": [
+   "VEGETATION/searsia_burchellii/SHARED/geo/searsia_burchellii_T0.bin",
+   "VEGETATION/searsia_burchellii/SHARED/geo/searsia_burchellii_T1.bin",
+   "VEGETATION/searsia_burchellii/SHARED/geo/searsia_burchellii_T2.bin",
+   "VEGETATION/searsia_burchellii/SHARED/tex/2K/"
+  ],
+  "taille_geometrie_Mo": 11.7,
+  "taille_textures_disque_Mo": 4.6,
+  "distances_LOD_m": [
+   25.1,
+   66.9
+  ],
+  "mesure_proche_sans_ombres": {
+   "draw_calls": 10,
+   "primitives": 147918
+  },
+  "mesure_proche_avec_ombres": {
+   "draw_calls": 23,
+   "primitives": 295842
+  },
+  "mesure_eloigne": {
+   "draw_calls": 2,
+   "primitives": 11038
+  },
+  "mem_textures_Godot_MB_mesure": 53.9,
+  "silhouette_face_vs_PC2K": 1.0,
+  "statut": "VALIDÉ PC (rendu logiciel, hors FPS)"
+ },
+ {
+  "arbre": "searsia_burchellii",
+  "version": "PC_1K",
+  "plateforme": "PC",
+  "profil": "1K",
+  "textures": "1K",
+  "paliers_LOD": "T0+T1+T2",
+  "triangles_par_LOD": [
+   147916,
+   59797,
+   25230
+  ],
+  "materiaux_apres_fusion": 1,
+  "scene": "VEGETATION/searsia_burchellii/PC_1K/searsia_burchellii_PC_1K.tscn",
+  "gltf": [
+   "VEGETATION/searsia_burchellii/PC_1K/searsia_burchellii_T0.gltf",
+   "VEGETATION/searsia_burchellii/PC_1K/searsia_burchellii_T1.gltf",
+   "VEGETATION/searsia_burchellii/PC_1K/searsia_burchellii_T2.gltf"
+  ],
+  "dependances": [
+   "VEGETATION/searsia_burchellii/SHARED/geo/searsia_burchellii_T0.bin",
+   "VEGETATION/searsia_burchellii/SHARED/geo/searsia_burchellii_T1.bin",
+   "VEGETATION/searsia_burchellii/SHARED/geo/searsia_burchellii_T2.bin",
+   "VEGETATION/searsia_burchellii/SHARED/tex/1K/"
+  ],
+  "taille_geometrie_Mo": 11.7,
+  "taille_textures_disque_Mo": 1.2,
+  "distances_LOD_m": [
+   25.1,
+   66.9
+  ],
+  "mesure_proche_sans_ombres": {
+   "draw_calls": 10,
+   "primitives": 147918
+  },
+  "mesure_proche_avec_ombres": {
+   "draw_calls": 23,
+   "primitives": 295842
+  },
+  "mesure_eloigne": {
+   "draw_calls": 2,
+   "primitives": 11038
+  },
+  "mem_textures_Godot_MB_mesure": 17.9,
+  "silhouette_face_vs_PC2K": 1.0,
+  "statut": "VALIDÉ PC (rendu logiciel, hors FPS)"
+ },
+ {
+  "arbre": "searsia_burchellii",
+  "version": "PC_LIGHT",
+  "plateforme": "PC",
+  "profil": "LIGHT",
+  "textures": "512",
+  "paliers_LOD": "T1+T2+T3",
+  "triangles_par_LOD": [
+   59797,
+   25230,
+   9340
+  ],
+  "materiaux_apres_fusion": 1,
+  "scene": "VEGETATION/searsia_burchellii/PC_LIGHT/searsia_burchellii_PC_LIGHT.tscn",
+  "gltf": [
+   "VEGETATION/searsia_burchellii/PC_LIGHT/searsia_burchellii_T1.gltf",
+   "VEGETATION/searsia_burchellii/PC_LIGHT/searsia_burchellii_T2.gltf",
+   "VEGETATION/searsia_burchellii/PC_LIGHT/searsia_burchellii_T3.gltf"
+  ],
+  "dependances": [
+   "VEGETATION/searsia_burchellii/SHARED/geo/searsia_burchellii_T1.bin",
+   "VEGETATION/searsia_burchellii/SHARED/geo/searsia_burchellii_T2.bin",
+   "VEGETATION/searsia_burchellii/SHARED/geo/searsia_burchellii_T3.bin",
+   "VEGETATION/searsia_burchellii/SHARED/tex/512/"
+  ],
+  "taille_geometrie_Mo": 4.6,
+  "taille_textures_disque_Mo": 0.2,
+  "distances_LOD_m": [
+   17.6,
+   41.8
+  ],
+  "mesure_proche_sans_ombres": {
+   "draw_calls": 3,
+   "primitives": 85029
+  },
+  "mesure_proche_avec_ombres": {
+   "draw_calls": 8,
+   "primitives": 144834
+  },
+  "mesure_eloigne": {
+   "draw_calls": 2,
+   "primitives": 9342
+  },
+  "mem_textures_Godot_MB_mesure": 8.9,
+  "silhouette_face_vs_PC2K": 1.114,
+  "statut": "VALIDÉ PC (rendu logiciel, hors FPS)"
+ },
+ {
+  "arbre": "searsia_burchellii",
+  "version": "ANDROID_2K",
+  "plateforme": "ANDROID",
+  "profil": "2K",
+  "textures": "2K",
+  "paliers_LOD": "T1+T2+T3",
+  "triangles_par_LOD": [
+   59797,
+   25230,
+   9340
+  ],
+  "materiaux_apres_fusion": 1,
+  "scene": "VEGETATION/searsia_burchellii/ANDROID_2K/searsia_burchellii_ANDROID_2K.tscn",
+  "gltf": [
+   "VEGETATION/searsia_burchellii/ANDROID_2K/searsia_burchellii_T1.gltf",
+   "VEGETATION/searsia_burchellii/ANDROID_2K/searsia_burchellii_T2.gltf",
+   "VEGETATION/searsia_burchellii/ANDROID_2K/searsia_burchellii_T3.gltf"
+  ],
+  "dependances": [
+   "VEGETATION/searsia_burchellii/SHARED/geo/searsia_burchellii_T1.bin",
+   "VEGETATION/searsia_burchellii/SHARED/geo/searsia_burchellii_T2.bin",
+   "VEGETATION/searsia_burchellii/SHARED/geo/searsia_burchellii_T3.bin",
+   "VEGETATION/searsia_burchellii/SHARED/tex/2K/"
+  ],
+  "taille_geometrie_Mo": 4.6,
+  "taille_textures_disque_Mo": 4.6,
+  "distances_LOD_m": [
+   25.1,
+   66.9
+  ],
+  "mesure_proche_sans_ombres": {
+   "draw_calls": 2,
+   "primitives": 59799
+  },
+  "mesure_proche_avec_ombres": {
+   "draw_calls": 7,
+   "primitives": 119604
+  },
+  "mesure_eloigne": {
+   "draw_calls": 2,
+   "primitives": 9342
+  },
+  "mem_textures_Godot_MB_mesure": 53.9,
+  "silhouette_face_vs_PC2K": 1.016,
+  "statut": "VALIDÉ sur critères mesurés, à tester sur appareil"
+ },
+ {
+  "arbre": "searsia_burchellii",
+  "version": "ANDROID_1K",
+  "plateforme": "ANDROID",
+  "profil": "1K",
+  "textures": "1K",
+  "paliers_LOD": "T1+T2+T3",
+  "triangles_par_LOD": [
+   59797,
+   25230,
+   9340
+  ],
+  "materiaux_apres_fusion": 1,
+  "scene": "VEGETATION/searsia_burchellii/ANDROID_1K/searsia_burchellii_ANDROID_1K.tscn",
+  "gltf": [
+   "VEGETATION/searsia_burchellii/ANDROID_1K/searsia_burchellii_T1.gltf",
+   "VEGETATION/searsia_burchellii/ANDROID_1K/searsia_burchellii_T2.gltf",
+   "VEGETATION/searsia_burchellii/ANDROID_1K/searsia_burchellii_T3.gltf"
+  ],
+  "dependances": [
+   "VEGETATION/searsia_burchellii/SHARED/geo/searsia_burchellii_T1.bin",
+   "VEGETATION/searsia_burchellii/SHARED/geo/searsia_burchellii_T2.bin",
+   "VEGETATION/searsia_burchellii/SHARED/geo/searsia_burchellii_T3.bin",
+   "VEGETATION/searsia_burchellii/SHARED/tex/1K/"
+  ],
+  "taille_geometrie_Mo": 4.6,
+  "taille_textures_disque_Mo": 1.2,
+  "distances_LOD_m": [
+   25.1,
+   66.9
+  ],
+  "mesure_proche_sans_ombres": {
+   "draw_calls": 2,
+   "primitives": 59799
+  },
+  "mesure_proche_avec_ombres": {
+   "draw_calls": 7,
+   "primitives": 119604
+  },
+  "mesure_eloigne": {
+   "draw_calls": 2,
+   "primitives": 9342
+  },
+  "mem_textures_Godot_MB_mesure": 17.9,
+  "silhouette_face_vs_PC2K": 1.016,
+  "statut": "VALIDÉ sur critères mesurés, à tester sur appareil"
+ },
+ {
+  "arbre": "searsia_burchellii",
+  "version": "ANDROID_LIGHT",
+  "plateforme": "ANDROID",
+  "profil": "LIGHT",
+  "textures": "512",
+  "paliers_LOD": "T1+T2+T3",
+  "triangles_par_LOD": [
+   59797,
+   25230,
+   9340
+  ],
+  "materiaux_apres_fusion": 1,
+  "scene": "VEGETATION/searsia_burchellii/ANDROID_LIGHT/searsia_burchellii_ANDROID_LIGHT.tscn",
+  "gltf": [
+   "VEGETATION/searsia_burchellii/ANDROID_LIGHT/searsia_burchellii_T1.gltf",
+   "VEGETATION/searsia_burchellii/ANDROID_LIGHT/searsia_burchellii_T2.gltf",
+   "VEGETATION/searsia_burchellii/ANDROID_LIGHT/searsia_burchellii_T3.gltf"
+  ],
+  "dependances": [
+   "VEGETATION/searsia_burchellii/SHARED/geo/searsia_burchellii_T1.bin",
+   "VEGETATION/searsia_burchellii/SHARED/geo/searsia_burchellii_T2.bin",
+   "VEGETATION/searsia_burchellii/SHARED/geo/searsia_burchellii_T3.bin",
+   "VEGETATION/searsia_burchellii/SHARED/tex/512/"
+  ],
+  "taille_geometrie_Mo": 4.6,
+  "taille_textures_disque_Mo": 0.2,
+  "distances_LOD_m": [
+   17.6,
+   41.8
+  ],
+  "mesure_proche_sans_ombres": {
+   "draw_calls": 3,
+   "primitives": 85029
+  },
+  "mesure_proche_avec_ombres": {
+   "draw_calls": 7,
+   "primitives": 85037
+  },
+  "mesure_eloigne": {
+   "draw_calls": 2,
+   "primitives": 9342
+  },
+  "mem_textures_Godot_MB_mesure": 8.9,
+  "silhouette_face_vs_PC2K": 1.114,
+  "statut": "VALIDÉ sur critères mesurés, à tester sur appareil"
+ },
+ {
+  "arbre": "searsia_lucida",
+  "version": "PC_2K",
+  "plateforme": "PC",
+  "profil": "2K",
+  "textures": "2K",
+  "paliers_LOD": "T0+T1+T2",
+  "triangles_par_LOD": [
+   119904,
+   50096,
+   20321
+  ],
+  "materiaux_apres_fusion": 1,
+  "scene": "VEGETATION/searsia_lucida/PC_2K/searsia_lucida_PC_2K.tscn",
+  "gltf": [
+   "VEGETATION/searsia_lucida/PC_2K/searsia_lucida_T0.gltf",
+   "VEGETATION/searsia_lucida/PC_2K/searsia_lucida_T1.gltf",
+   "VEGETATION/searsia_lucida/PC_2K/searsia_lucida_T2.gltf"
+  ],
+  "dependances": [
+   "VEGETATION/searsia_lucida/SHARED/geo/searsia_lucida_T0.bin",
+   "VEGETATION/searsia_lucida/SHARED/geo/searsia_lucida_T1.bin",
+   "VEGETATION/searsia_lucida/SHARED/geo/searsia_lucida_T2.bin",
+   "VEGETATION/searsia_lucida/SHARED/tex/2K/"
+  ],
+  "taille_geometrie_Mo": 9.3,
+  "taille_textures_disque_Mo": 6.1,
+  "distances_LOD_m": [
+   14.3,
+   40.0
+  ],
+  "mesure_proche_sans_ombres": {
+   "draw_calls": 22,
+   "primitives": 119906
+  },
+  "mesure_proche_avec_ombres": {
+   "draw_calls": 47,
+   "primitives": 239818
+  },
+  "mesure_eloigne": {
+   "draw_calls": 2,
+   "primitives": 9988
+  },
+  "mem_textures_Godot_MB_mesure": 53.9,
+  "silhouette_face_vs_PC2K": 1.0,
+  "statut": "VALIDÉ PC (rendu logiciel, hors FPS)"
+ },
+ {
+  "arbre": "searsia_lucida",
+  "version": "PC_1K",
+  "plateforme": "PC",
+  "profil": "1K",
+  "textures": "1K",
+  "paliers_LOD": "T0+T1+T2",
+  "triangles_par_LOD": [
+   119904,
+   50096,
+   20321
+  ],
+  "materiaux_apres_fusion": 1,
+  "scene": "VEGETATION/searsia_lucida/PC_1K/searsia_lucida_PC_1K.tscn",
+  "gltf": [
+   "VEGETATION/searsia_lucida/PC_1K/searsia_lucida_T0.gltf",
+   "VEGETATION/searsia_lucida/PC_1K/searsia_lucida_T1.gltf",
+   "VEGETATION/searsia_lucida/PC_1K/searsia_lucida_T2.gltf"
+  ],
+  "dependances": [
+   "VEGETATION/searsia_lucida/SHARED/geo/searsia_lucida_T0.bin",
+   "VEGETATION/searsia_lucida/SHARED/geo/searsia_lucida_T1.bin",
+   "VEGETATION/searsia_lucida/SHARED/geo/searsia_lucida_T2.bin",
+   "VEGETATION/searsia_lucida/SHARED/tex/1K/"
+  ],
+  "taille_geometrie_Mo": 9.3,
+  "taille_textures_disque_Mo": 1.7,
+  "distances_LOD_m": [
+   14.3,
+   40.0
+  ],
+  "mesure_proche_sans_ombres": {
+   "draw_calls": 22,
+   "primitives": 119906
+  },
+  "mesure_proche_avec_ombres": {
+   "draw_calls": 47,
+   "primitives": 239818
+  },
+  "mesure_eloigne": {
+   "draw_calls": 2,
+   "primitives": 9988
+  },
+  "mem_textures_Godot_MB_mesure": 17.9,
+  "silhouette_face_vs_PC2K": 1.0,
+  "statut": "VALIDÉ PC (rendu logiciel, hors FPS)"
+ },
+ {
+  "arbre": "searsia_lucida",
+  "version": "PC_LIGHT",
+  "plateforme": "PC",
+  "profil": "LIGHT",
+  "textures": "512",
+  "paliers_LOD": "T1+T2+T3",
+  "triangles_par_LOD": [
+   50096,
+   20321,
+   7432
+  ],
+  "materiaux_apres_fusion": 1,
+  "scene": "VEGETATION/searsia_lucida/PC_LIGHT/searsia_lucida_PC_LIGHT.tscn",
+  "gltf": [
+   "VEGETATION/searsia_lucida/PC_LIGHT/searsia_lucida_T1.gltf",
+   "VEGETATION/searsia_lucida/PC_LIGHT/searsia_lucida_T2.gltf",
+   "VEGETATION/searsia_lucida/PC_LIGHT/searsia_lucida_T3.gltf"
+  ],
+  "dependances": [
+   "VEGETATION/searsia_lucida/SHARED/geo/searsia_lucida_T1.bin",
+   "VEGETATION/searsia_lucida/SHARED/geo/searsia_lucida_T2.bin",
+   "VEGETATION/searsia_lucida/SHARED/geo/searsia_lucida_T3.bin",
+   "VEGETATION/searsia_lucida/SHARED/tex/512/"
+  ],
+  "taille_geometrie_Mo": 3.8,
+  "taille_textures_disque_Mo": 0.2,
+  "distances_LOD_m": [
+   10.0,
+   25.0
+  ],
+  "mesure_proche_sans_ombres": {
+   "draw_calls": 3,
+   "primitives": 70419
+  },
+  "mesure_proche_avec_ombres": {
+   "draw_calls": 8,
+   "primitives": 120523
+  },
+  "mesure_eloigne": {
+   "draw_calls": 2,
+   "primitives": 7434
+  },
+  "mem_textures_Godot_MB_mesure": 8.9,
+  "silhouette_face_vs_PC2K": 1.074,
+  "statut": "VALIDÉ PC (rendu logiciel, hors FPS)"
+ },
+ {
+  "arbre": "searsia_lucida",
+  "version": "ANDROID_2K",
+  "plateforme": "ANDROID",
+  "profil": "2K",
+  "textures": "2K",
+  "paliers_LOD": "T1+T2+T3",
+  "triangles_par_LOD": [
+   50096,
+   20321,
+   7432
+  ],
+  "materiaux_apres_fusion": 1,
+  "scene": "VEGETATION/searsia_lucida/ANDROID_2K/searsia_lucida_ANDROID_2K.tscn",
+  "gltf": [
+   "VEGETATION/searsia_lucida/ANDROID_2K/searsia_lucida_T1.gltf",
+   "VEGETATION/searsia_lucida/ANDROID_2K/searsia_lucida_T2.gltf",
+   "VEGETATION/searsia_lucida/ANDROID_2K/searsia_lucida_T3.gltf"
+  ],
+  "dependances": [
+   "VEGETATION/searsia_lucida/SHARED/geo/searsia_lucida_T1.bin",
+   "VEGETATION/searsia_lucida/SHARED/geo/searsia_lucida_T2.bin",
+   "VEGETATION/searsia_lucida/SHARED/geo/searsia_lucida_T3.bin",
+   "VEGETATION/searsia_lucida/SHARED/tex/2K/"
+  ],
+  "taille_geometrie_Mo": 3.8,
+  "taille_textures_disque_Mo": 6.1,
+  "distances_LOD_m": [
+   14.3,
+   40.0
+  ],
+  "mesure_proche_sans_ombres": {
+   "draw_calls": 2,
+   "primitives": 50098
+  },
+  "mesure_proche_avec_ombres": {
+   "draw_calls": 7,
+   "primitives": 100202
+  },
+  "mesure_eloigne": {
+   "draw_calls": 2,
+   "primitives": 2394
+  },
+  "mem_textures_Godot_MB_mesure": 53.9,
+  "silhouette_face_vs_PC2K": 0.916,
+  "statut": "VALIDÉ sur critères mesurés, à tester sur appareil"
+ },
+ {
+  "arbre": "searsia_lucida",
+  "version": "ANDROID_1K",
+  "plateforme": "ANDROID",
+  "profil": "1K",
+  "textures": "1K",
+  "paliers_LOD": "T1+T2+T3",
+  "triangles_par_LOD": [
+   50096,
+   20321,
+   7432
+  ],
+  "materiaux_apres_fusion": 1,
+  "scene": "VEGETATION/searsia_lucida/ANDROID_1K/searsia_lucida_ANDROID_1K.tscn",
+  "gltf": [
+   "VEGETATION/searsia_lucida/ANDROID_1K/searsia_lucida_T1.gltf",
+   "VEGETATION/searsia_lucida/ANDROID_1K/searsia_lucida_T2.gltf",
+   "VEGETATION/searsia_lucida/ANDROID_1K/searsia_lucida_T3.gltf"
+  ],
+  "dependances": [
+   "VEGETATION/searsia_lucida/SHARED/geo/searsia_lucida_T1.bin",
+   "VEGETATION/searsia_lucida/SHARED/geo/searsia_lucida_T2.bin",
+   "VEGETATION/searsia_lucida/SHARED/geo/searsia_lucida_T3.bin",
+   "VEGETATION/searsia_lucida/SHARED/tex/1K/"
+  ],
+  "taille_geometrie_Mo": 3.8,
+  "taille_textures_disque_Mo": 1.7,
+  "distances_LOD_m": [
+   14.3,
+   40.0
+  ],
+  "mesure_proche_sans_ombres": {
+   "draw_calls": 2,
+   "primitives": 50098
+  },
+  "mesure_proche_avec_ombres": {
+   "draw_calls": 7,
+   "primitives": 100202
+  },
+  "mesure_eloigne": {
+   "draw_calls": 2,
+   "primitives": 2394
+  },
+  "mem_textures_Godot_MB_mesure": 17.9,
+  "silhouette_face_vs_PC2K": 0.916,
+  "statut": "VALIDÉ sur critères mesurés, à tester sur appareil"
+ },
+ {
+  "arbre": "searsia_lucida",
+  "version": "ANDROID_LIGHT",
+  "plateforme": "ANDROID",
+  "profil": "LIGHT",
+  "textures": "512",
+  "paliers_LOD": "T1+T2+T3",
+  "triangles_par_LOD": [
+   50096,
+   20321,
+   7432
+  ],
+  "materiaux_apres_fusion": 1,
+  "scene": "VEGETATION/searsia_lucida/ANDROID_LIGHT/searsia_lucida_ANDROID_LIGHT.tscn",
+  "gltf": [
+   "VEGETATION/searsia_lucida/ANDROID_LIGHT/searsia_lucida_T1.gltf",
+   "VEGETATION/searsia_lucida/ANDROID_LIGHT/searsia_lucida_T2.gltf",
+   "VEGETATION/searsia_lucida/ANDROID_LIGHT/searsia_lucida_T3.gltf"
+  ],
+  "dependances": [
+   "VEGETATION/searsia_lucida/SHARED/geo/searsia_lucida_T1.bin",
+   "VEGETATION/searsia_lucida/SHARED/geo/searsia_lucida_T2.bin",
+   "VEGETATION/searsia_lucida/SHARED/geo/searsia_lucida_T3.bin",
+   "VEGETATION/searsia_lucida/SHARED/tex/512/"
+  ],
+  "taille_geometrie_Mo": 3.8,
+  "taille_textures_disque_Mo": 0.2,
+  "distances_LOD_m": [
+   10.0,
+   25.0
+  ],
+  "mesure_proche_sans_ombres": {
+   "draw_calls": 3,
+   "primitives": 70419
+  },
+  "mesure_proche_avec_ombres": {
+   "draw_calls": 7,
+   "primitives": 70427
+  },
+  "mesure_eloigne": {
+   "draw_calls": 2,
+   "primitives": 7434
+  },
+  "mem_textures_Godot_MB_mesure": 8.9,
+  "silhouette_face_vs_PC2K": 1.074,
+  "statut": "VALIDÉ sur critères mesurés, à tester sur appareil"
+ },
+ {
+  "arbre": "pachira_aquatica_01",
+  "version": "PC_2K",
+  "plateforme": "PC",
+  "profil": "2K",
+  "textures": "2K",
+  "paliers_LOD": "T0+T1+T2",
+  "triangles_par_LOD": [
+   76914,
+   38484,
+   20559
+  ],
+  "materiaux_apres_fusion": 2,
+  "scene": "VEGETATION/pachira_aquatica_01/PC_2K/pachira_aquatica_01_PC_2K.tscn",
+  "gltf": [
+   "VEGETATION/pachira_aquatica_01/PC_2K/pachira_aquatica_01_T0.gltf",
+   "VEGETATION/pachira_aquatica_01/PC_2K/pachira_aquatica_01_T1.gltf",
+   "VEGETATION/pachira_aquatica_01/PC_2K/pachira_aquatica_01_T2.gltf"
+  ],
+  "dependances": [
+   "VEGETATION/pachira_aquatica_01/SHARED/geo/pachira_aquatica_01_T0.bin",
+   "VEGETATION/pachira_aquatica_01/SHARED/geo/pachira_aquatica_01_T1.bin",
+   "VEGETATION/pachira_aquatica_01/SHARED/geo/pachira_aquatica_01_T2.bin",
+   "VEGETATION/pachira_aquatica_01/SHARED/tex/2K/"
+  ],
+  "taille_geometrie_Mo": 4.2,
+  "taille_textures_disque_Mo": 9.8,
+  "distances_LOD_m": [
+   20.6,
+   55.0
+  ],
+  "mesure_proche_sans_ombres": {
+   "draw_calls": 9,
+   "primitives": 31446
+  },
+  "mesure_proche_avec_ombres": {
+   "draw_calls": 21,
+   "primitives": 62898
+  },
+  "mesure_eloigne": {
+   "draw_calls": 3,
+   "primitives": 7421
+  },
+  "mem_textures_Godot_MB_mesure": 101.9,
+  "silhouette_face_vs_PC2K": 1.0,
+  "statut": "VALIDÉ PC (rendu logiciel, hors FPS)"
+ },
+ {
+  "arbre": "pachira_aquatica_01",
+  "version": "PC_1K",
+  "plateforme": "PC",
+  "profil": "1K",
+  "textures": "1K",
+  "paliers_LOD": "T0+T1+T2",
+  "triangles_par_LOD": [
+   76914,
+   38484,
+   20559
+  ],
+  "materiaux_apres_fusion": 2,
+  "scene": "VEGETATION/pachira_aquatica_01/PC_1K/pachira_aquatica_01_PC_1K.tscn",
+  "gltf": [
+   "VEGETATION/pachira_aquatica_01/PC_1K/pachira_aquatica_01_T0.gltf",
+   "VEGETATION/pachira_aquatica_01/PC_1K/pachira_aquatica_01_T1.gltf",
+   "VEGETATION/pachira_aquatica_01/PC_1K/pachira_aquatica_01_T2.gltf"
+  ],
+  "dependances": [
+   "VEGETATION/pachira_aquatica_01/SHARED/geo/pachira_aquatica_01_T0.bin",
+   "VEGETATION/pachira_aquatica_01/SHARED/geo/pachira_aquatica_01_T1.bin",
+   "VEGETATION/pachira_aquatica_01/SHARED/geo/pachira_aquatica_01_T2.bin",
+   "VEGETATION/pachira_aquatica_01/SHARED/tex/1K/"
+  ],
+  "taille_geometrie_Mo": 4.2,
+  "taille_textures_disque_Mo": 2.9,
+  "distances_LOD_m": [
+   20.6,
+   55.0
+  ],
+  "mesure_proche_sans_ombres": {
+   "draw_calls": 9,
+   "primitives": 31446
+  },
+  "mesure_proche_avec_ombres": {
+   "draw_calls": 21,
+   "primitives": 62898
+  },
+  "mesure_eloigne": {
+   "draw_calls": 3,
+   "primitives": 7421
+  },
+  "mem_textures_Godot_MB_mesure": 29.9,
+  "silhouette_face_vs_PC2K": 0.999,
+  "statut": "VALIDÉ PC (rendu logiciel, hors FPS)"
+ },
+ {
+  "arbre": "pachira_aquatica_01",
+  "version": "PC_LIGHT",
+  "plateforme": "PC",
+  "profil": "LIGHT",
+  "textures": "512",
+  "paliers_LOD": "T0+T2+T3",
+  "triangles_par_LOD": [
+   76914,
+   20559,
+   8967
+  ],
+  "materiaux_apres_fusion": 2,
+  "scene": "VEGETATION/pachira_aquatica_01/PC_LIGHT/pachira_aquatica_01_PC_LIGHT.tscn",
+  "gltf": [
+   "VEGETATION/pachira_aquatica_01/PC_LIGHT/pachira_aquatica_01_T0.gltf",
+   "VEGETATION/pachira_aquatica_01/PC_LIGHT/pachira_aquatica_01_T2.gltf",
+   "VEGETATION/pachira_aquatica_01/PC_LIGHT/pachira_aquatica_01_T3.gltf"
+  ],
+  "dependances": [
+   "VEGETATION/pachira_aquatica_01/SHARED/geo/pachira_aquatica_01_T0.bin",
+   "VEGETATION/pachira_aquatica_01/SHARED/geo/pachira_aquatica_01_T2.bin",
+   "VEGETATION/pachira_aquatica_01/SHARED/geo/pachira_aquatica_01_T3.bin",
+   "VEGETATION/pachira_aquatica_01/SHARED/tex/512/"
+  ],
+  "taille_geometrie_Mo": 3.3,
+  "taille_textures_disque_Mo": 0.3,
+  "distances_LOD_m": [
+   14.4,
+   34.4
+  ],
+  "mesure_proche_sans_ombres": {
+   "draw_calls": 11,
+   "primitives": 39819
+  },
+  "mesure_proche_avec_ombres": {
+   "draw_calls": 23,
+   "primitives": 71271
+  },
+  "mesure_eloigne": {
+   "draw_calls": 3,
+   "primitives": 3267
+  },
+  "mem_textures_Godot_MB_mesure": 11.9,
+  "silhouette_face_vs_PC2K": 1.003,
+  "statut": "VALIDÉ PC (rendu logiciel, hors FPS)"
+ },
+ {
+  "arbre": "pachira_aquatica_01",
+  "version": "ANDROID_2K",
+  "plateforme": "ANDROID",
+  "profil": "2K",
+  "textures": "2K",
+  "paliers_LOD": "T0+T2+T3",
+  "triangles_par_LOD": [
+   76914,
+   20559,
+   8967
+  ],
+  "materiaux_apres_fusion": 2,
+  "scene": "VEGETATION/pachira_aquatica_01/ANDROID_2K/pachira_aquatica_01_ANDROID_2K.tscn",
+  "gltf": [
+   "VEGETATION/pachira_aquatica_01/ANDROID_2K/pachira_aquatica_01_T0.gltf",
+   "VEGETATION/pachira_aquatica_01/ANDROID_2K/pachira_aquatica_01_T2.gltf",
+   "VEGETATION/pachira_aquatica_01/ANDROID_2K/pachira_aquatica_01_T3.gltf"
+  ],
+  "dependances": [
+   "VEGETATION/pachira_aquatica_01/SHARED/geo/pachira_aquatica_01_T0.bin",
+   "VEGETATION/pachira_aquatica_01/SHARED/geo/pachira_aquatica_01_T2.bin",
+   "VEGETATION/pachira_aquatica_01/SHARED/geo/pachira_aquatica_01_T3.bin",
+   "VEGETATION/pachira_aquatica_01/SHARED/tex/2K/"
+  ],
+  "taille_geometrie_Mo": 3.3,
+  "taille_textures_disque_Mo": 9.8,
+  "distances_LOD_m": [
+   20.6,
+   55.0
+  ],
+  "mesure_proche_sans_ombres": {
+   "draw_calls": 9,
+   "primitives": 31446
+  },
+  "mesure_proche_avec_ombres": {
+   "draw_calls": 21,
+   "primitives": 62898
+  },
+  "mesure_eloigne": {
+   "draw_calls": 3,
+   "primitives": 2658
+  },
+  "mem_textures_Godot_MB_mesure": 101.9,
+  "silhouette_face_vs_PC2K": 1.0,
+  "statut": "VALIDÉ sur critères mesurés, à tester sur appareil"
+ },
+ {
+  "arbre": "pachira_aquatica_01",
+  "version": "ANDROID_1K",
+  "plateforme": "ANDROID",
+  "profil": "1K",
+  "textures": "1K",
+  "paliers_LOD": "T0+T2+T3",
+  "triangles_par_LOD": [
+   76914,
+   20559,
+   8967
+  ],
+  "materiaux_apres_fusion": 2,
+  "scene": "VEGETATION/pachira_aquatica_01/ANDROID_1K/pachira_aquatica_01_ANDROID_1K.tscn",
+  "gltf": [
+   "VEGETATION/pachira_aquatica_01/ANDROID_1K/pachira_aquatica_01_T0.gltf",
+   "VEGETATION/pachira_aquatica_01/ANDROID_1K/pachira_aquatica_01_T2.gltf",
+   "VEGETATION/pachira_aquatica_01/ANDROID_1K/pachira_aquatica_01_T3.gltf"
+  ],
+  "dependances": [
+   "VEGETATION/pachira_aquatica_01/SHARED/geo/pachira_aquatica_01_T0.bin",
+   "VEGETATION/pachira_aquatica_01/SHARED/geo/pachira_aquatica_01_T2.bin",
+   "VEGETATION/pachira_aquatica_01/SHARED/geo/pachira_aquatica_01_T3.bin",
+   "VEGETATION/pachira_aquatica_01/SHARED/tex/1K/"
+  ],
+  "taille_geometrie_Mo": 3.3,
+  "taille_textures_disque_Mo": 2.9,
+  "distances_LOD_m": [
+   20.6,
+   55.0
+  ],
+  "mesure_proche_sans_ombres": {
+   "draw_calls": 9,
+   "primitives": 31446
+  },
+  "mesure_proche_avec_ombres": {
+   "draw_calls": 21,
+   "primitives": 62898
+  },
+  "mesure_eloigne": {
+   "draw_calls": 3,
+   "primitives": 2658
+  },
+  "mem_textures_Godot_MB_mesure": 29.9,
+  "silhouette_face_vs_PC2K": 0.999,
+  "statut": "VALIDÉ sur critères mesurés, à tester sur appareil"
+ },
+ {
+  "arbre": "pachira_aquatica_01",
+  "version": "ANDROID_LIGHT",
+  "plateforme": "ANDROID",
+  "profil": "LIGHT",
+  "textures": "512",
+  "paliers_LOD": "T0+T2+T3",
+  "triangles_par_LOD": [
+   76914,
+   20559,
+   8967
+  ],
+  "materiaux_apres_fusion": 2,
+  "scene": "VEGETATION/pachira_aquatica_01/ANDROID_LIGHT/pachira_aquatica_01_ANDROID_LIGHT.tscn",
+  "gltf": [
+   "VEGETATION/pachira_aquatica_01/ANDROID_LIGHT/pachira_aquatica_01_T0.gltf",
+   "VEGETATION/pachira_aquatica_01/ANDROID_LIGHT/pachira_aquatica_01_T2.gltf",
+   "VEGETATION/pachira_aquatica_01/ANDROID_LIGHT/pachira_aquatica_01_T3.gltf"
+  ],
+  "dependances": [
+   "VEGETATION/pachira_aquatica_01/SHARED/geo/pachira_aquatica_01_T0.bin",
+   "VEGETATION/pachira_aquatica_01/SHARED/geo/pachira_aquatica_01_T2.bin",
+   "VEGETATION/pachira_aquatica_01/SHARED/geo/pachira_aquatica_01_T3.bin",
+   "VEGETATION/pachira_aquatica_01/SHARED/tex/512/"
+  ],
+  "taille_geometrie_Mo": 3.3,
+  "taille_textures_disque_Mo": 0.3,
+  "distances_LOD_m": [
+   14.4,
+   34.4
+  ],
+  "mesure_proche_sans_ombres": {
+   "draw_calls": 11,
+   "primitives": 39819
+  },
+  "mesure_proche_avec_ombres": {
+   "draw_calls": 15,
+   "primitives": 39827
+  },
+  "mesure_eloigne": {
+   "draw_calls": 3,
+   "primitives": 3267
+  },
+  "mem_textures_Godot_MB_mesure": 11.9,
+  "silhouette_face_vs_PC2K": 1.003,
+  "statut": "VALIDÉ sur critères mesurés, à tester sur appareil"
+ },
+ {
+  "arbre": "shrub_01",
+  "version": "PC_2K",
+  "plateforme": "PC",
+  "profil": "2K",
+  "textures": "2K",
+  "paliers_LOD": "T0+T1+T2",
+  "triangles_par_LOD": [
+   52146,
+   19843,
+   9599
+  ],
+  "materiaux_apres_fusion": 1,
+  "scene": "VEGETATION/shrub_01/PC_2K/shrub_01_PC_2K.tscn",
+  "gltf": [
+   "VEGETATION/shrub_01/PC_2K/shrub_01_T0.gltf",
+   "VEGETATION/shrub_01/PC_2K/shrub_01_T1.gltf",
+   "VEGETATION/shrub_01/PC_2K/shrub_01_T2.gltf"
+  ],
+  "dependances": [
+   "VEGETATION/shrub_01/SHARED/geo/shrub_01_T0.bin",
+   "VEGETATION/shrub_01/SHARED/geo/shrub_01_T1.bin",
+   "VEGETATION/shrub_01/SHARED/geo/shrub_01_T2.bin",
+   "VEGETATION/shrub_01/SHARED/tex/2K/"
+  ],
+  "taille_geometrie_Mo": 2.6,
+  "taille_textures_disque_Mo": 5.3,
+  "distances_LOD_m": [
+   12.0,
+   40.0
+  ],
+  "mesure_proche_sans_ombres": {
+   "draw_calls": 2,
+   "primitives": 26074
+  },
+  "mesure_proche_avec_ombres": {
+   "draw_calls": 7,
+   "primitives": 52154
+  },
+  "mesure_eloigne": {
+   "draw_calls": 2,
+   "primitives": 1635
+  },
+  "mem_textures_Godot_MB_mesure": 53.9,
+  "silhouette_face_vs_PC2K": 1.0,
+  "statut": "VALIDÉ PC (rendu logiciel, hors FPS)"
+ },
+ {
+  "arbre": "shrub_01",
+  "version": "PC_1K",
+  "plateforme": "PC",
+  "profil": "1K",
+  "textures": "1K",
+  "paliers_LOD": "T0+T1+T2",
+  "triangles_par_LOD": [
+   52146,
+   19843,
+   9599
+  ],
+  "materiaux_apres_fusion": 1,
+  "scene": "VEGETATION/shrub_01/PC_1K/shrub_01_PC_1K.tscn",
+  "gltf": [
+   "VEGETATION/shrub_01/PC_1K/shrub_01_T0.gltf",
+   "VEGETATION/shrub_01/PC_1K/shrub_01_T1.gltf",
+   "VEGETATION/shrub_01/PC_1K/shrub_01_T2.gltf"
+  ],
+  "dependances": [
+   "VEGETATION/shrub_01/SHARED/geo/shrub_01_T0.bin",
+   "VEGETATION/shrub_01/SHARED/geo/shrub_01_T1.bin",
+   "VEGETATION/shrub_01/SHARED/geo/shrub_01_T2.bin",
+   "VEGETATION/shrub_01/SHARED/tex/1K/"
+  ],
+  "taille_geometrie_Mo": 2.6,
+  "taille_textures_disque_Mo": 1.6,
+  "distances_LOD_m": [
+   12.0,
+   40.0
+  ],
+  "mesure_proche_sans_ombres": {
+   "draw_calls": 2,
+   "primitives": 26074
+  },
+  "mesure_proche_avec_ombres": {
+   "draw_calls": 7,
+   "primitives": 52154
+  },
+  "mesure_eloigne": {
+   "draw_calls": 2,
+   "primitives": 1635
+  },
+  "mem_textures_Godot_MB_mesure": 17.9,
+  "silhouette_face_vs_PC2K": 1.0,
+  "statut": "VALIDÉ PC (rendu logiciel, hors FPS)"
+ },
+ {
+  "arbre": "shrub_01",
+  "version": "PC_LIGHT",
+  "plateforme": "PC",
+  "profil": "LIGHT",
+  "textures": "512",
+  "paliers_LOD": "T1+T2+T3",
+  "triangles_par_LOD": [
+   19843,
+   9599,
+   3069
+  ],
+  "materiaux_apres_fusion": 1,
+  "scene": "VEGETATION/shrub_01/PC_LIGHT/shrub_01_PC_LIGHT.tscn",
+  "gltf": [
+   "VEGETATION/shrub_01/PC_LIGHT/shrub_01_T1.gltf",
+   "VEGETATION/shrub_01/PC_LIGHT/shrub_01_T2.gltf",
+   "VEGETATION/shrub_01/PC_LIGHT/shrub_01_T3.gltf"
+  ],
+  "dependances": [
+   "VEGETATION/shrub_01/SHARED/geo/shrub_01_T1.bin",
+   "VEGETATION/shrub_01/SHARED/geo/shrub_01_T2.bin",
+   "VEGETATION/shrub_01/SHARED/geo/shrub_01_T3.bin",
+   "VEGETATION/shrub_01/SHARED/tex/512/"
+  ],
+  "taille_geometrie_Mo": 1.0,
+  "taille_textures_disque_Mo": 0.2,
+  "distances_LOD_m": [
+   8.0,
+   25.0
+  ],
+  "mesure_proche_sans_ombres": {
+   "draw_calls": 2,
+   "primitives": 9923
+  },
+  "mesure_proche_avec_ombres": {
+   "draw_calls": 7,
+   "primitives": 19852
+  },
+  "mesure_eloigne": {
+   "draw_calls": 2,
+   "primitives": 1535
+  },
+  "mem_textures_Godot_MB_mesure": 8.9,
+  "silhouette_face_vs_PC2K": 0.909,
+  "statut": "VALIDÉ PC (rendu logiciel, hors FPS)"
+ },
+ {
+  "arbre": "shrub_01",
+  "version": "ANDROID_2K",
+  "plateforme": "ANDROID",
+  "profil": "2K",
+  "textures": "2K",
+  "paliers_LOD": "T1+T2+T3",
+  "triangles_par_LOD": [
+   19843,
+   9599,
+   3069
+  ],
+  "materiaux_apres_fusion": 1,
+  "scene": "VEGETATION/shrub_01/ANDROID_2K/shrub_01_ANDROID_2K.tscn",
+  "gltf": [
+   "VEGETATION/shrub_01/ANDROID_2K/shrub_01_T1.gltf",
+   "VEGETATION/shrub_01/ANDROID_2K/shrub_01_T2.gltf",
+   "VEGETATION/shrub_01/ANDROID_2K/shrub_01_T3.gltf"
+  ],
+  "dependances": [
+   "VEGETATION/shrub_01/SHARED/geo/shrub_01_T1.bin",
+   "VEGETATION/shrub_01/SHARED/geo/shrub_01_T2.bin",
+   "VEGETATION/shrub_01/SHARED/geo/shrub_01_T3.bin",
+   "VEGETATION/shrub_01/SHARED/tex/2K/"
+  ],
+  "taille_geometrie_Mo": 1.0,
+  "taille_textures_disque_Mo": 5.3,
+  "distances_LOD_m": [
+   12.0,
+   40.0
+  ],
+  "mesure_proche_sans_ombres": {
+   "draw_calls": 2,
+   "primitives": 9923
+  },
+  "mesure_proche_avec_ombres": {
+   "draw_calls": 7,
+   "primitives": 19852
+  },
+  "mesure_eloigne": {
+   "draw_calls": 2,
+   "primitives": 765
+  },
+  "mem_textures_Godot_MB_mesure": 53.9,
+  "silhouette_face_vs_PC2K": 0.909,
+  "statut": "VALIDÉ sur critères mesurés, à tester sur appareil"
+ },
+ {
+  "arbre": "shrub_01",
+  "version": "ANDROID_1K",
+  "plateforme": "ANDROID",
+  "profil": "1K",
+  "textures": "1K",
+  "paliers_LOD": "T1+T2+T3",
+  "triangles_par_LOD": [
+   19843,
+   9599,
+   3069
+  ],
+  "materiaux_apres_fusion": 1,
+  "scene": "VEGETATION/shrub_01/ANDROID_1K/shrub_01_ANDROID_1K.tscn",
+  "gltf": [
+   "VEGETATION/shrub_01/ANDROID_1K/shrub_01_T1.gltf",
+   "VEGETATION/shrub_01/ANDROID_1K/shrub_01_T2.gltf",
+   "VEGETATION/shrub_01/ANDROID_1K/shrub_01_T3.gltf"
+  ],
+  "dependances": [
+   "VEGETATION/shrub_01/SHARED/geo/shrub_01_T1.bin",
+   "VEGETATION/shrub_01/SHARED/geo/shrub_01_T2.bin",
+   "VEGETATION/shrub_01/SHARED/geo/shrub_01_T3.bin",
+   "VEGETATION/shrub_01/SHARED/tex/1K/"
+  ],
+  "taille_geometrie_Mo": 1.0,
+  "taille_textures_disque_Mo": 1.6,
+  "distances_LOD_m": [
+   12.0,
+   40.0
+  ],
+  "mesure_proche_sans_ombres": {
+   "draw_calls": 2,
+   "primitives": 9923
+  },
+  "mesure_proche_avec_ombres": {
+   "draw_calls": 7,
+   "primitives": 19852
+  },
+  "mesure_eloigne": {
+   "draw_calls": 2,
+   "primitives": 765
+  },
+  "mem_textures_Godot_MB_mesure": 17.9,
+  "silhouette_face_vs_PC2K": 0.909,
+  "statut": "VALIDÉ sur critères mesurés, à tester sur appareil"
+ },
+ {
+  "arbre": "shrub_01",
+  "version": "ANDROID_LIGHT",
+  "plateforme": "ANDROID",
+  "profil": "LIGHT",
+  "textures": "512",
+  "paliers_LOD": "T1+T2+T3",
+  "triangles_par_LOD": [
+   19843,
+   9599,
+   3069
+  ],
+  "materiaux_apres_fusion": 1,
+  "scene": "VEGETATION/shrub_01/ANDROID_LIGHT/shrub_01_ANDROID_LIGHT.tscn",
+  "gltf": [
+   "VEGETATION/shrub_01/ANDROID_LIGHT/shrub_01_T1.gltf",
+   "VEGETATION/shrub_01/ANDROID_LIGHT/shrub_01_T2.gltf",
+   "VEGETATION/shrub_01/ANDROID_LIGHT/shrub_01_T3.gltf"
+  ],
+  "dependances": [
+   "VEGETATION/shrub_01/SHARED/geo/shrub_01_T1.bin",
+   "VEGETATION/shrub_01/SHARED/geo/shrub_01_T2.bin",
+   "VEGETATION/shrub_01/SHARED/geo/shrub_01_T3.bin",
+   "VEGETATION/shrub_01/SHARED/tex/512/"
+  ],
+  "taille_geometrie_Mo": 1.0,
+  "taille_textures_disque_Mo": 0.2,
+  "distances_LOD_m": [
+   8.0,
+   25.0
+  ],
+  "mesure_proche_sans_ombres": {
+   "draw_calls": 2,
+   "primitives": 9923
+  },
+  "mesure_proche_avec_ombres": {
+   "draw_calls": 6,
+   "primitives": 9931
+  },
+  "mesure_eloigne": {
+   "draw_calls": 2,
+   "primitives": 1535
+  },
+  "mem_textures_Godot_MB_mesure": 8.9,
+  "silhouette_face_vs_PC2K": 0.909,
+  "statut": "VALIDÉ sur critères mesurés, à tester sur appareil"
+ },
+ {
+  "arbre": "shrub_02",
+  "version": "PC_2K",
+  "plateforme": "PC",
+  "profil": "2K",
+  "textures": "2K",
+  "paliers_LOD": "T0+T1+T2",
+  "triangles_par_LOD": [
+   27254,
+   13302,
+   7000
+  ],
+  "materiaux_apres_fusion": 1,
+  "scene": "VEGETATION/shrub_02/PC_2K/shrub_02_PC_2K.tscn",
+  "gltf": [
+   "VEGETATION/shrub_02/PC_2K/shrub_02_T0.gltf",
+   "VEGETATION/shrub_02/PC_2K/shrub_02_T1.gltf",
+   "VEGETATION/shrub_02/PC_2K/shrub_02_T2.gltf"
+  ],
+  "dependances": [
+   "VEGETATION/shrub_02/SHARED/geo/shrub_02_T0.bin",
+   "VEGETATION/shrub_02/SHARED/geo/shrub_02_T1.bin",
+   "VEGETATION/shrub_02/SHARED/geo/shrub_02_T2.bin",
+   "VEGETATION/shrub_02/SHARED/tex/2K/"
+  ],
+  "taille_geometrie_Mo": 1.5,
+  "taille_textures_disque_Mo": 3.8,
+  "distances_LOD_m": [
+   19.7,
+   52.6
+  ],
+  "mesure_proche_sans_ombres": {
+   "draw_calls": 5,
+   "primitives": 13626
+  },
+  "mesure_proche_avec_ombres": {
+   "draw_calls": 13,
+   "primitives": 27258
+  },
+  "mesure_eloigne": {
+   "draw_calls": 2,
+   "primitives": 3502
+  },
+  "mem_textures_Godot_MB_mesure": 53.9,
+  "silhouette_face_vs_PC2K": 1.0,
+  "statut": "VALIDÉ PC (rendu logiciel, hors FPS)"
+ },
+ {
+  "arbre": "shrub_02",
+  "version": "PC_1K",
+  "plateforme": "PC",
+  "profil": "1K",
+  "textures": "1K",
+  "paliers_LOD": "T0+T1+T2",
+  "triangles_par_LOD": [
+   27254,
+   13302,
+   7000
+  ],
+  "materiaux_apres_fusion": 1,
+  "scene": "VEGETATION/shrub_02/PC_1K/shrub_02_PC_1K.tscn",
+  "gltf": [
+   "VEGETATION/shrub_02/PC_1K/shrub_02_T0.gltf",
+   "VEGETATION/shrub_02/PC_1K/shrub_02_T1.gltf",
+   "VEGETATION/shrub_02/PC_1K/shrub_02_T2.gltf"
+  ],
+  "dependances": [
+   "VEGETATION/shrub_02/SHARED/geo/shrub_02_T0.bin",
+   "VEGETATION/shrub_02/SHARED/geo/shrub_02_T1.bin",
+   "VEGETATION/shrub_02/SHARED/geo/shrub_02_T2.bin",
+   "VEGETATION/shrub_02/SHARED/tex/1K/"
+  ],
+  "taille_geometrie_Mo": 1.5,
+  "taille_textures_disque_Mo": 1.1,
+  "distances_LOD_m": [
+   19.7,
+   52.6
+  ],
+  "mesure_proche_sans_ombres": {
+   "draw_calls": 5,
+   "primitives": 13626
+  },
+  "mesure_proche_avec_ombres": {
+   "draw_calls": 13,
+   "primitives": 27258
+  },
+  "mesure_eloigne": {
+   "draw_calls": 2,
+   "primitives": 3502
+  },
+  "mem_textures_Godot_MB_mesure": 17.9,
+  "silhouette_face_vs_PC2K": 1.0,
+  "statut": "VALIDÉ PC (rendu logiciel, hors FPS)"
+ },
+ {
+  "arbre": "shrub_02",
+  "version": "PC_LIGHT",
+  "plateforme": "PC",
+  "profil": "LIGHT",
+  "textures": "512",
+  "paliers_LOD": "T0+T2+T3",
+  "triangles_par_LOD": [
+   27254,
+   7000,
+   2262
+  ],
+  "materiaux_apres_fusion": 1,
+  "scene": "VEGETATION/shrub_02/PC_LIGHT/shrub_02_PC_LIGHT.tscn",
+  "gltf": [
+   "VEGETATION/shrub_02/PC_LIGHT/shrub_02_T0.gltf",
+   "VEGETATION/shrub_02/PC_LIGHT/shrub_02_T2.gltf",
+   "VEGETATION/shrub_02/PC_LIGHT/shrub_02_T3.gltf"
+  ],
+  "dependances": [
+   "VEGETATION/shrub_02/SHARED/geo/shrub_02_T0.bin",
+   "VEGETATION/shrub_02/SHARED/geo/shrub_02_T2.bin",
+   "VEGETATION/shrub_02/SHARED/geo/shrub_02_T3.bin",
+   "VEGETATION/shrub_02/SHARED/tex/512/"
+  ],
+  "taille_geometrie_Mo": 1.2,
+  "taille_textures_disque_Mo": 0.1,
+  "distances_LOD_m": [
+   13.8,
+   32.9
+  ],
+  "mesure_proche_sans_ombres": {
+   "draw_calls": 6,
+   "primitives": 17126
+  },
+  "mesure_proche_avec_ombres": {
+   "draw_calls": 14,
+   "primitives": 30758
+  },
+  "mesure_eloigne": {
+   "draw_calls": 2,
+   "primitives": 1132
+  },
+  "mem_textures_Godot_MB_mesure": 8.9,
+  "silhouette_face_vs_PC2K": 1.038,
+  "statut": "VALIDÉ PC (rendu logiciel, hors FPS)"
+ },
+ {
+  "arbre": "shrub_02",
+  "version": "ANDROID_2K",
+  "plateforme": "ANDROID",
+  "profil": "2K",
+  "textures": "2K",
+  "paliers_LOD": "T0+T2+T3",
+  "triangles_par_LOD": [
+   27254,
+   7000,
+   2262
+  ],
+  "materiaux_apres_fusion": 1,
+  "scene": "VEGETATION/shrub_02/ANDROID_2K/shrub_02_ANDROID_2K.tscn",
+  "gltf": [
+   "VEGETATION/shrub_02/ANDROID_2K/shrub_02_T0.gltf",
+   "VEGETATION/shrub_02/ANDROID_2K/shrub_02_T2.gltf",
+   "VEGETATION/shrub_02/ANDROID_2K/shrub_02_T3.gltf"
+  ],
+  "dependances": [
+   "VEGETATION/shrub_02/SHARED/geo/shrub_02_T0.bin",
+   "VEGETATION/shrub_02/SHARED/geo/shrub_02_T2.bin",
+   "VEGETATION/shrub_02/SHARED/geo/shrub_02_T3.bin",
+   "VEGETATION/shrub_02/SHARED/tex/2K/"
+  ],
+  "taille_geometrie_Mo": 1.2,
+  "taille_textures_disque_Mo": 3.8,
+  "distances_LOD_m": [
+   19.7,
+   52.6
+  ],
+  "mesure_proche_sans_ombres": {
+   "draw_calls": 5,
+   "primitives": 13626
+  },
+  "mesure_proche_avec_ombres": {
+   "draw_calls": 13,
+   "primitives": 27258
+  },
+  "mesure_eloigne": {
+   "draw_calls": 2,
+   "primitives": 1132
+  },
+  "mem_textures_Godot_MB_mesure": 53.9,
+  "silhouette_face_vs_PC2K": 1.0,
+  "statut": "VALIDÉ sur critères mesurés, à tester sur appareil"
+ },
+ {
+  "arbre": "shrub_02",
+  "version": "ANDROID_1K",
+  "plateforme": "ANDROID",
+  "profil": "1K",
+  "textures": "1K",
+  "paliers_LOD": "T0+T2+T3",
+  "triangles_par_LOD": [
+   27254,
+   7000,
+   2262
+  ],
+  "materiaux_apres_fusion": 1,
+  "scene": "VEGETATION/shrub_02/ANDROID_1K/shrub_02_ANDROID_1K.tscn",
+  "gltf": [
+   "VEGETATION/shrub_02/ANDROID_1K/shrub_02_T0.gltf",
+   "VEGETATION/shrub_02/ANDROID_1K/shrub_02_T2.gltf",
+   "VEGETATION/shrub_02/ANDROID_1K/shrub_02_T3.gltf"
+  ],
+  "dependances": [
+   "VEGETATION/shrub_02/SHARED/geo/shrub_02_T0.bin",
+   "VEGETATION/shrub_02/SHARED/geo/shrub_02_T2.bin",
+   "VEGETATION/shrub_02/SHARED/geo/shrub_02_T3.bin",
+   "VEGETATION/shrub_02/SHARED/tex/1K/"
+  ],
+  "taille_geometrie_Mo": 1.2,
+  "taille_textures_disque_Mo": 1.1,
+  "distances_LOD_m": [
+   19.7,
+   52.6
+  ],
+  "mesure_proche_sans_ombres": {
+   "draw_calls": 5,
+   "primitives": 13626
+  },
+  "mesure_proche_avec_ombres": {
+   "draw_calls": 13,
+   "primitives": 27258
+  },
+  "mesure_eloigne": {
+   "draw_calls": 2,
+   "primitives": 1132
+  },
+  "mem_textures_Godot_MB_mesure": 17.9,
+  "silhouette_face_vs_PC2K": 1.0,
+  "statut": "VALIDÉ sur critères mesurés, à tester sur appareil"
+ },
+ {
+  "arbre": "shrub_02",
+  "version": "ANDROID_LIGHT",
+  "plateforme": "ANDROID",
+  "profil": "LIGHT",
+  "textures": "512",
+  "paliers_LOD": "T0+T2+T3",
+  "triangles_par_LOD": [
+   27254,
+   7000,
+   2262
+  ],
+  "materiaux_apres_fusion": 1,
+  "scene": "VEGETATION/shrub_02/ANDROID_LIGHT/shrub_02_ANDROID_LIGHT.tscn",
+  "gltf": [
+   "VEGETATION/shrub_02/ANDROID_LIGHT/shrub_02_T0.gltf",
+   "VEGETATION/shrub_02/ANDROID_LIGHT/shrub_02_T2.gltf",
+   "VEGETATION/shrub_02/ANDROID_LIGHT/shrub_02_T3.gltf"
+  ],
+  "dependances": [
+   "VEGETATION/shrub_02/SHARED/geo/shrub_02_T0.bin",
+   "VEGETATION/shrub_02/SHARED/geo/shrub_02_T2.bin",
+   "VEGETATION/shrub_02/SHARED/geo/shrub_02_T3.bin",
+   "VEGETATION/shrub_02/SHARED/tex/512/"
+  ],
+  "taille_geometrie_Mo": 1.2,
+  "taille_textures_disque_Mo": 0.1,
+  "distances_LOD_m": [
+   13.8,
+   32.9
+  ],
+  "mesure_proche_sans_ombres": {
+   "draw_calls": 6,
+   "primitives": 17126
+  },
+  "mesure_proche_avec_ombres": {
+   "draw_calls": 10,
+   "primitives": 17134
+  },
+  "mesure_eloigne": {
+   "draw_calls": 2,
+   "primitives": 1132
+  },
+  "mem_textures_Godot_MB_mesure": 8.9,
+  "silhouette_face_vs_PC2K": 1.038,
+  "statut": "VALIDÉ sur critères mesurés, à tester sur appareil"
+ },
+ {
+  "arbre": "shrub_04",
+  "version": "PC_2K",
+  "plateforme": "PC",
+  "profil": "2K",
+  "textures": "2K",
+  "paliers_LOD": "T0+T1+T2",
+  "triangles_par_LOD": [
+   27327,
+   12267,
+   5279
+  ],
+  "materiaux_apres_fusion": 1,
+  "scene": "VEGETATION/shrub_04/PC_2K/shrub_04_PC_2K.tscn",
+  "gltf": [
+   "VEGETATION/shrub_04/PC_2K/shrub_04_T0.gltf",
+   "VEGETATION/shrub_04/PC_2K/shrub_04_T1.gltf",
+   "VEGETATION/shrub_04/PC_2K/shrub_04_T2.gltf"
+  ],
+  "dependances": [
+   "VEGETATION/shrub_04/SHARED/geo/shrub_04_T0.bin",
+   "VEGETATION/shrub_04/SHARED/geo/shrub_04_T1.bin",
+   "VEGETATION/shrub_04/SHARED/geo/shrub_04_T2.bin",
+   "VEGETATION/shrub_04/SHARED/tex/2K/"
+  ],
+  "taille_geometrie_Mo": 1.4,
+  "taille_textures_disque_Mo": 3.5,
+  "distances_LOD_m": [
+   12.0,
+   40.0
+  ],
+  "mesure_proche_sans_ombres": {
+   "draw_calls": 2,
+   "primitives": 27329
+  },
+  "mesure_proche_avec_ombres": {
+   "draw_calls": 7,
+   "primitives": 54664
+  },
+  "mesure_eloigne": {
+   "draw_calls": 2,
+   "primitives": 2641
+  },
+  "mem_textures_Godot_MB_mesure": 53.9,
+  "silhouette_face_vs_PC2K": 1.0,
+  "statut": "VALIDÉ PC (rendu logiciel, hors FPS)"
+ },
+ {
+  "arbre": "shrub_04",
+  "version": "PC_1K",
+  "plateforme": "PC",
+  "profil": "1K",
+  "textures": "1K",
+  "paliers_LOD": "T0+T1+T2",
+  "triangles_par_LOD": [
+   27327,
+   12267,
+   5279
+  ],
+  "materiaux_apres_fusion": 1,
+  "scene": "VEGETATION/shrub_04/PC_1K/shrub_04_PC_1K.tscn",
+  "gltf": [
+   "VEGETATION/shrub_04/PC_1K/shrub_04_T0.gltf",
+   "VEGETATION/shrub_04/PC_1K/shrub_04_T1.gltf",
+   "VEGETATION/shrub_04/PC_1K/shrub_04_T2.gltf"
+  ],
+  "dependances": [
+   "VEGETATION/shrub_04/SHARED/geo/shrub_04_T0.bin",
+   "VEGETATION/shrub_04/SHARED/geo/shrub_04_T1.bin",
+   "VEGETATION/shrub_04/SHARED/geo/shrub_04_T2.bin",
+   "VEGETATION/shrub_04/SHARED/tex/1K/"
+  ],
+  "taille_geometrie_Mo": 1.4,
+  "taille_textures_disque_Mo": 1.1,
+  "distances_LOD_m": [
+   12.0,
+   40.0
+  ],
+  "mesure_proche_sans_ombres": {
+   "draw_calls": 2,
+   "primitives": 27329
+  },
+  "mesure_proche_avec_ombres": {
+   "draw_calls": 7,
+   "primitives": 54664
+  },
+  "mesure_eloigne": {
+   "draw_calls": 2,
+   "primitives": 2641
+  },
+  "mem_textures_Godot_MB_mesure": 17.9,
+  "silhouette_face_vs_PC2K": 1.001,
+  "statut": "VALIDÉ PC (rendu logiciel, hors FPS)"
+ },
+ {
+  "arbre": "shrub_04",
+  "version": "PC_LIGHT",
+  "plateforme": "PC",
+  "profil": "LIGHT",
+  "textures": "512",
+  "paliers_LOD": "T1+T2+T3",
+  "triangles_par_LOD": [
+   12267,
+   5279,
+   1529
+  ],
+  "materiaux_apres_fusion": 1,
+  "scene": "VEGETATION/shrub_04/PC_LIGHT/shrub_04_PC_LIGHT.tscn",
+  "gltf": [
+   "VEGETATION/shrub_04/PC_LIGHT/shrub_04_T1.gltf",
+   "VEGETATION/shrub_04/PC_LIGHT/shrub_04_T2.gltf",
+   "VEGETATION/shrub_04/PC_LIGHT/shrub_04_T3.gltf"
+  ],
+  "dependances": [
+   "VEGETATION/shrub_04/SHARED/geo/shrub_04_T1.bin",
+   "VEGETATION/shrub_04/SHARED/geo/shrub_04_T2.bin",
+   "VEGETATION/shrub_04/SHARED/geo/shrub_04_T3.bin",
+   "VEGETATION/shrub_04/SHARED/tex/512/"
+  ],
+  "taille_geometrie_Mo": 0.6,
+  "taille_textures_disque_Mo": 0.1,
+  "distances_LOD_m": [
+   8.0,
+   25.0
+  ],
+  "mesure_proche_sans_ombres": {
+   "draw_calls": 2,
+   "primitives": 12269
+  },
+  "mesure_proche_avec_ombres": {
+   "draw_calls": 7,
+   "primitives": 24544
+  },
+  "mesure_eloigne": {
+   "draw_calls": 2,
+   "primitives": 765
+  },
+  "mem_textures_Godot_MB_mesure": 8.9,
+  "silhouette_face_vs_PC2K": 0.941,
+  "statut": "VALIDÉ PC (rendu logiciel, hors FPS)"
+ },
+ {
+  "arbre": "shrub_04",
+  "version": "ANDROID_2K",
+  "plateforme": "ANDROID",
+  "profil": "2K",
+  "textures": "2K",
+  "paliers_LOD": "T1+T2+T3",
+  "triangles_par_LOD": [
+   12267,
+   5279,
+   1529
+  ],
+  "materiaux_apres_fusion": 1,
+  "scene": "VEGETATION/shrub_04/ANDROID_2K/shrub_04_ANDROID_2K.tscn",
+  "gltf": [
+   "VEGETATION/shrub_04/ANDROID_2K/shrub_04_T1.gltf",
+   "VEGETATION/shrub_04/ANDROID_2K/shrub_04_T2.gltf",
+   "VEGETATION/shrub_04/ANDROID_2K/shrub_04_T3.gltf"
+  ],
+  "dependances": [
+   "VEGETATION/shrub_04/SHARED/geo/shrub_04_T1.bin",
+   "VEGETATION/shrub_04/SHARED/geo/shrub_04_T2.bin",
+   "VEGETATION/shrub_04/SHARED/geo/shrub_04_T3.bin",
+   "VEGETATION/shrub_04/SHARED/tex/2K/"
+  ],
+  "taille_geometrie_Mo": 0.6,
+  "taille_textures_disque_Mo": 3.5,
+  "distances_LOD_m": [
+   12.0,
+   40.0
+  ],
+  "mesure_proche_sans_ombres": {
+   "draw_calls": 2,
+   "primitives": 12269
+  },
+  "mesure_proche_avec_ombres": {
+   "draw_calls": 7,
+   "primitives": 24544
+  },
+  "mesure_eloigne": {
+   "draw_calls": 2,
+   "primitives": 765
+  },
+  "mem_textures_Godot_MB_mesure": 53.9,
+  "silhouette_face_vs_PC2K": 0.941,
+  "statut": "VALIDÉ sur critères mesurés, à tester sur appareil"
+ },
+ {
+  "arbre": "shrub_04",
+  "version": "ANDROID_1K",
+  "plateforme": "ANDROID",
+  "profil": "1K",
+  "textures": "1K",
+  "paliers_LOD": "T1+T2+T3",
+  "triangles_par_LOD": [
+   12267,
+   5279,
+   1529
+  ],
+  "materiaux_apres_fusion": 1,
+  "scene": "VEGETATION/shrub_04/ANDROID_1K/shrub_04_ANDROID_1K.tscn",
+  "gltf": [
+   "VEGETATION/shrub_04/ANDROID_1K/shrub_04_T1.gltf",
+   "VEGETATION/shrub_04/ANDROID_1K/shrub_04_T2.gltf",
+   "VEGETATION/shrub_04/ANDROID_1K/shrub_04_T3.gltf"
+  ],
+  "dependances": [
+   "VEGETATION/shrub_04/SHARED/geo/shrub_04_T1.bin",
+   "VEGETATION/shrub_04/SHARED/geo/shrub_04_T2.bin",
+   "VEGETATION/shrub_04/SHARED/geo/shrub_04_T3.bin",
+   "VEGETATION/shrub_04/SHARED/tex/1K/"
+  ],
+  "taille_geometrie_Mo": 0.6,
+  "taille_textures_disque_Mo": 1.1,
+  "distances_LOD_m": [
+   12.0,
+   40.0
+  ],
+  "mesure_proche_sans_ombres": {
+   "draw_calls": 2,
+   "primitives": 12269
+  },
+  "mesure_proche_avec_ombres": {
+   "draw_calls": 7,
+   "primitives": 24544
+  },
+  "mesure_eloigne": {
+   "draw_calls": 2,
+   "primitives": 765
+  },
+  "mem_textures_Godot_MB_mesure": 17.9,
+  "silhouette_face_vs_PC2K": 0.941,
+  "statut": "VALIDÉ sur critères mesurés, à tester sur appareil"
+ },
+ {
+  "arbre": "shrub_04",
+  "version": "ANDROID_LIGHT",
+  "plateforme": "ANDROID",
+  "profil": "LIGHT",
+  "textures": "512",
+  "paliers_LOD": "T1+T2+T3",
+  "triangles_par_LOD": [
+   12267,
+   5279,
+   1529
+  ],
+  "materiaux_apres_fusion": 1,
+  "scene": "VEGETATION/shrub_04/ANDROID_LIGHT/shrub_04_ANDROID_LIGHT.tscn",
+  "gltf": [
+   "VEGETATION/shrub_04/ANDROID_LIGHT/shrub_04_T1.gltf",
+   "VEGETATION/shrub_04/ANDROID_LIGHT/shrub_04_T2.gltf",
+   "VEGETATION/shrub_04/ANDROID_LIGHT/shrub_04_T3.gltf"
+  ],
+  "dependances": [
+   "VEGETATION/shrub_04/SHARED/geo/shrub_04_T1.bin",
+   "VEGETATION/shrub_04/SHARED/geo/shrub_04_T2.bin",
+   "VEGETATION/shrub_04/SHARED/geo/shrub_04_T3.bin",
+   "VEGETATION/shrub_04/SHARED/tex/512/"
+  ],
+  "taille_geometrie_Mo": 0.6,
+  "taille_textures_disque_Mo": 0.1,
+  "distances_LOD_m": [
+   8.0,
+   25.0
+  ],
+  "mesure_proche_sans_ombres": {
+   "draw_calls": 2,
+   "primitives": 12269
+  },
+  "mesure_proche_avec_ombres": {
+   "draw_calls": 6,
+   "primitives": 12277
+  },
+  "mesure_eloigne": {
+   "draw_calls": 2,
+   "primitives": 765
+  },
+  "mem_textures_Godot_MB_mesure": 8.9,
+  "silhouette_face_vs_PC2K": 0.941,
+  "statut": "VALIDÉ sur critères mesurés, à tester sur appareil"
+ }
+]

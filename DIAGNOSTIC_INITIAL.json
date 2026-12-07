@@ -1,0 +1,300 @@
+{
+ "jacaranda_tree": {
+  "triangles": 3863832,
+  "sommets": 3680496,
+  "meshes": 1,
+  "primitives_surfaces": 3,
+  "materiaux": 3,
+  "modes_alpha": [
+   "BLEND",
+   "OPAQUE"
+  ],
+  "triangles_par_classe": {
+   "feuillage": 2402434,
+   "brindilles": 0,
+   "bois_tronc": 1461398
+  },
+  "triangles_en_materiau_alpha": 2402434,
+  "aire_feuillage_m2": 2448.5,
+  "nb_textures": 9,
+  "textures": {
+   "jacaranda_tree_branches_nor_gl_1k.jpg": [
+    1024,
+    1024
+   ],
+   "jacaranda_tree_branches_diff_1k.jpg": [
+    1024,
+    1024
+   ],
+   "jacaranda_tree_branches_arm_1k.jpg": [
+    1024,
+    1024
+   ],
+   "jacaranda_tree_trunk_nor_gl_1k.jpg": [
+    1024,
+    1024
+   ],
+   "jacaranda_tree_trunk_diff_1k.jpg": [
+    1024,
+    1024
+   ],
+   "jacaranda_tree_trunk_arm_1k.jpg": [
+    1024,
+    1024
+   ],
+   "jacaranda_tree_leaves_nor_gl_1k.jpg": [
+    1024,
+    1024
+   ],
+   "jacaranda_tree_leaves_diff_1k.jpg": [
+    1024,
+    1024
+   ],
+   "jacaranda_tree_leaves_arm_1k.jpg": [
+    1024,
+    1024
+   ]
+  },
+  "memoire_textures_MB_non_compressee": 50.2,
+  "memoire_textures_MB_compressee_8bpp": 12.6,
+  "memoire_geometrie_MB_estimee": 164.1,
+  "surfaces_projetant_ombres": 3,
+  "draw_calls_estimes_sans_LOD": 3
+ },
+ "searsia_burchellii": {
+  "triangles": 616336,
+  "sommets": 831714,
+  "meshes": 3,
+  "primitives_surfaces": 9,
+  "materiaux": 3,
+  "modes_alpha": [
+   "BLEND",
+   "OPAQUE"
+  ],
+  "triangles_par_classe": {
+   "feuillage": 212610,
+   "brindilles": 84418,
+   "bois_tronc": 319308
+  },
+  "triangles_en_materiau_alpha": 297028,
+  "aire_feuillage_m2": 148.5,
+  "nb_textures": 3,
+  "textures": {
+   "searsia_burchellii_nor_gl_1k.jpg": [
+    1024,
+    1024
+   ],
+   "searsia_burchellii_diff_1k.jpg": [
+    1024,
+    1024
+   ],
+   "searsia_burchellii_arm_1k.jpg": [
+    1024,
+    1024
+   ]
+  },
+  "memoire_textures_MB_non_compressee": 16.7,
+  "memoire_textures_MB_compressee_8bpp": 4.2,
+  "memoire_geometrie_MB_estimee": 34.0,
+  "surfaces_projetant_ombres": 9,
+  "draw_calls_estimes_sans_LOD": 9
+ },
+ "searsia_lucida": {
+  "triangles": 377192,
+  "sommets": 463538,
+  "meshes": 7,
+  "primitives_surfaces": 21,
+  "materiaux": 3,
+  "modes_alpha": [
+   "BLEND",
+   "OPAQUE"
+  ],
+  "triangles_par_classe": {
+   "feuillage": 105492,
+   "brindilles": 23834,
+   "bois_tronc": 247866
+  },
+  "triangles_en_materiau_alpha": 129326,
+  "aire_feuillage_m2": 17.2,
+  "nb_textures": 3,
+  "textures": {
+   "searsia_lucida_nor_gl_1k.jpg": [
+    1024,
+    1024
+   ],
+   "searsia_lucida_diff_1k.jpg": [
+    1024,
+    1024
+   ],
+   "searsia_lucida_arm_1k.jpg": [
+    1024,
+    1024
+   ]
+  },
+  "memoire_textures_MB_non_compressee": 16.7,
+  "memoire_textures_MB_compressee_8bpp": 4.2,
+  "memoire_geometrie_MB_estimee": 19.4,
+  "surfaces_projetant_ombres": 21,
+  "draw_calls_estimes_sans_LOD": 21
+ },
+ "pachira_aquatica_01": {
+  "triangles": 76914,
+  "sommets": 49228,
+  "meshes": 8,
+  "primitives_surfaces": 8,
+  "materiaux": 2,
+  "modes_alpha": [
+   "OPAQUE"
+  ],
+  "triangles_par_classe": {
+   "feuillage": 55617,
+   "brindilles": 0,
+   "bois_tronc": 21297
+  },
+  "triangles_en_materiau_alpha": 0,
+  "aire_feuillage_m2": 3.6,
+  "nb_textures": 6,
+  "textures": {
+   "pachira_aquatica_01_bark_nor_gl_1k.jpg": [
+    1024,
+    1024
+   ],
+   "pachira_aquatica_01_bark_diff_1k.jpg": [
+    1024,
+    1024
+   ],
+   "pachira_aquatica_01_bark_arm_1k.jpg": [
+    1024,
+    1024
+   ],
+   "pachira_aquatica_01_leaves_nor_gl_1k.jpg": [
+    1024,
+    1024
+   ],
+   "pachira_aquatica_01_leaves_diff_1k.jpg": [
+    1024,
+    1024
+   ],
+   "pachira_aquatica_01_leaves_arm_1k.jpg": [
+    1024,
+    1024
+   ]
+  },
+  "memoire_textures_MB_non_compressee": 33.5,
+  "memoire_textures_MB_compressee_8bpp": 8.4,
+  "memoire_geometrie_MB_estimee": 2.5,
+  "surfaces_projetant_ombres": 8,
+  "draw_calls_estimes_sans_LOD": 8
+ },
+ "shrub_01": {
+  "triangles": 156012,
+  "sommets": 105235,
+  "meshes": 1,
+  "primitives_surfaces": 1,
+  "materiaux": 1,
+  "modes_alpha": [
+   "MASK"
+  ],
+  "triangles_par_classe": {
+   "feuillage": 156012,
+   "brindilles": 0,
+   "bois_tronc": 0
+  },
+  "triangles_en_materiau_alpha": 156012,
+  "aire_feuillage_m2": 0.4,
+  "nb_textures": 3,
+  "textures": {
+   "shrub_01_nor_gl_1k.jpg": [
+    1024,
+    1024
+   ],
+   "shrub_01_diff_1k.jpg": [
+    1024,
+    1024
+   ],
+   "shrub_01_arm_1k.jpg": [
+    1024,
+    1024
+   ]
+  },
+  "memoire_textures_MB_non_compressee": 16.7,
+  "memoire_textures_MB_compressee_8bpp": 4.2,
+  "memoire_geometrie_MB_estimee": 5.2,
+  "surfaces_projetant_ombres": 1,
+  "draw_calls_estimes_sans_LOD": 1
+ },
+ "shrub_02": {
+  "triangles": 27254,
+  "sommets": 18599,
+  "meshes": 4,
+  "primitives_surfaces": 4,
+  "materiaux": 1,
+  "modes_alpha": [
+   "MASK"
+  ],
+  "triangles_par_classe": {
+   "feuillage": 27254,
+   "brindilles": 0,
+   "bois_tronc": 0
+  },
+  "triangles_en_materiau_alpha": 27254,
+  "aire_feuillage_m2": 2.2,
+  "nb_textures": 3,
+  "textures": {
+   "shrub_02_nor_gl_1k.jpg": [
+    1024,
+    1024
+   ],
+   "shrub_02_diff_1k.jpg": [
+    1024,
+    1024
+   ],
+   "shrub_02_arm_1k.jpg": [
+    1024,
+    1024
+   ]
+  },
+  "memoire_textures_MB_non_compressee": 16.7,
+  "memoire_textures_MB_compressee_8bpp": 4.2,
+  "memoire_geometrie_MB_estimee": 0.9,
+  "surfaces_projetant_ombres": 4,
+  "draw_calls_estimes_sans_LOD": 4
+ },
+ "shrub_04": {
+  "triangles": 27327,
+  "sommets": 18285,
+  "meshes": 1,
+  "primitives_surfaces": 1,
+  "materiaux": 1,
+  "modes_alpha": [
+   "MASK"
+  ],
+  "triangles_par_classe": {
+   "feuillage": 27327,
+   "brindilles": 0,
+   "bois_tronc": 0
+  },
+  "triangles_en_materiau_alpha": 27327,
+  "aire_feuillage_m2": 0.1,
+  "nb_textures": 3,
+  "textures": {
+   "shrub_04_nor_gl_1k.jpg": [
+    1024,
+    1024
+   ],
+   "shrub_04_diff_1k.jpg": [
+    1024,
+    1024
+   ],
+   "shrub_04_arm_1k.jpg": [
+    1024,
+    1024
+   ]
+  },
+  "memoire_textures_MB_non_compressee": 16.7,
+  "memoire_textures_MB_compressee_8bpp": 4.2,
+  "memoire_geometrie_MB_estimee": 0.9,
+  "surfaces_projetant_ombres": 1,
+  "draw_calls_estimes_sans_LOD": 1
+ }
+}
