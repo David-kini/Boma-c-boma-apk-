@@ -1,0 +1,341 @@
+{
+ "arbre": "pachira_aquatica_01",
+ "decision_finale": "ACCEPTÉ PC + ANDROID",
+ "facteur_principal": "Textures : 102 Mo mesurés en 2K pour un modèle de seulement 76 914 triangles",
+ "facteur_secondaire": "Draw calls : 8 surfaces d'origine (9 en PC/Android 2K-1K, 3 dès T2)",
+ "corrections": "LOD0 des versions Android et LIGHT = original (déjà léger) ; T1/T2/T3 fusionnés.",
+ "problemes_restants": "Aucun défaut visuel relevé ; au LOD3 (T3) l'épaisseur tombe à 0,69 m contre 1,00 m (-31 %) et la hauteur à 1,63 m contre 1,90 m (-14 %) : feuilles peu nombreuses, la silhouette change vite avec la distance.",
+ "diagnostic_initial": {
+  "triangles": 76914,
+  "sommets": 49228,
+  "meshes": 8,
+  "primitives_surfaces": 8,
+  "materiaux": 2,
+  "modes_alpha": [
+   "OPAQUE"
+  ],
+  "triangles_par_classe": {
+   "feuillage": 55617,
+   "brindilles": 0,
+   "bois_tronc": 21297
+  },
+  "triangles_en_materiau_alpha": 0,
+  "aire_feuillage_m2": 3.6,
+  "nb_textures": 6,
+  "textures": {
+   "pachira_aquatica_01_bark_nor_gl_1k.jpg": [
+    1024,
+    1024
+   ],
+   "pachira_aquatica_01_bark_diff_1k.jpg": [
+    1024,
+    1024
+   ],
+   "pachira_aquatica_01_bark_arm_1k.jpg": [
+    1024,
+    1024
+   ],
+   "pachira_aquatica_01_leaves_nor_gl_1k.jpg": [
+    1024,
+    1024
+   ],
+   "pachira_aquatica_01_leaves_diff_1k.jpg": [
+    1024,
+    1024
+   ],
+   "pachira_aquatica_01_leaves_arm_1k.jpg": [
+    1024,
+    1024
+   ]
+  },
+  "memoire_textures_MB_non_compressee": 33.5,
+  "memoire_textures_MB_compressee_8bpp": 8.4,
+  "memoire_geometrie_MB_estimee": 2.5,
+  "surfaces_projetant_ombres": 8,
+  "draw_calls_estimes_sans_LOD": 8
+ },
+ "versions": [
+  {
+   "arbre": "pachira_aquatica_01",
+   "version": "PC_2K",
+   "plateforme": "PC",
+   "profil": "2K",
+   "textures": "2K",
+   "paliers_LOD": "T0+T1+T2",
+   "triangles_par_LOD": [
+    76914,
+    38484,
+    20559
+   ],
+   "materiaux_apres_fusion": 2,
+   "scene": "VEGETATION/pachira_aquatica_01/PC_2K/pachira_aquatica_01_PC_2K.tscn",
+   "gltf": [
+    "VEGETATION/pachira_aquatica_01/PC_2K/pachira_aquatica_01_T0.gltf",
+    "VEGETATION/pachira_aquatica_01/PC_2K/pachira_aquatica_01_T1.gltf",
+    "VEGETATION/pachira_aquatica_01/PC_2K/pachira_aquatica_01_T2.gltf"
+   ],
+   "dependances": [
+    "VEGETATION/pachira_aquatica_01/SHARED/geo/pachira_aquatica_01_T0.bin",
+    "VEGETATION/pachira_aquatica_01/SHARED/geo/pachira_aquatica_01_T1.bin",
+    "VEGETATION/pachira_aquatica_01/SHARED/geo/pachira_aquatica_01_T2.bin",
+    "VEGETATION/pachira_aquatica_01/SHARED/tex/2K/"
+   ],
+   "taille_geometrie_Mo": 4.2,
+   "taille_textures_disque_Mo": 9.8,
+   "distances_LOD_m": [
+    20.6,
+    55.0
+   ],
+   "mesure_proche_sans_ombres": {
+    "draw_calls": 9,
+    "primitives": 31446
+   },
+   "mesure_proche_avec_ombres": {
+    "draw_calls": 21,
+    "primitives": 62898
+   },
+   "mesure_eloigne": {
+    "draw_calls": 3,
+    "primitives": 7421
+   },
+   "mem_textures_Godot_MB_mesure": 101.9,
+   "silhouette_face_vs_PC2K": 1.0,
+   "statut": "VALIDÉ PC (rendu logiciel, hors FPS)"
+  },
+  {
+   "arbre": "pachira_aquatica_01",
+   "version": "PC_1K",
+   "plateforme": "PC",
+   "profil": "1K",
+   "textures": "1K",
+   "paliers_LOD": "T0+T1+T2",
+   "triangles_par_LOD": [
+    76914,
+    38484,
+    20559
+   ],
+   "materiaux_apres_fusion": 2,
+   "scene": "VEGETATION/pachira_aquatica_01/PC_1K/pachira_aquatica_01_PC_1K.tscn",
+   "gltf": [
+    "VEGETATION/pachira_aquatica_01/PC_1K/pachira_aquatica_01_T0.gltf",
+    "VEGETATION/pachira_aquatica_01/PC_1K/pachira_aquatica_01_T1.gltf",
+    "VEGETATION/pachira_aquatica_01/PC_1K/pachira_aquatica_01_T2.gltf"
+   ],
+   "dependances": [
+    "VEGETATION/pachira_aquatica_01/SHARED/geo/pachira_aquatica_01_T0.bin",
+    "VEGETATION/pachira_aquatica_01/SHARED/geo/pachira_aquatica_01_T1.bin",
+    "VEGETATION/pachira_aquatica_01/SHARED/geo/pachira_aquatica_01_T2.bin",
+    "VEGETATION/pachira_aquatica_01/SHARED/tex/1K/"
+   ],
+   "taille_geometrie_Mo": 4.2,
+   "taille_textures_disque_Mo": 2.9,
+   "distances_LOD_m": [
+    20.6,
+    55.0
+   ],
+   "mesure_proche_sans_ombres": {
+    "draw_calls": 9,
+    "primitives": 31446
+   },
+   "mesure_proche_avec_ombres": {
+    "draw_calls": 21,
+    "primitives": 62898
+   },
+   "mesure_eloigne": {
+    "draw_calls": 3,
+    "primitives": 7421
+   },
+   "mem_textures_Godot_MB_mesure": 29.9,
+   "silhouette_face_vs_PC2K": 0.999,
+   "statut": "VALIDÉ PC (rendu logiciel, hors FPS)"
+  },
+  {
+   "arbre": "pachira_aquatica_01",
+   "version": "PC_LIGHT",
+   "plateforme": "PC",
+   "profil": "LIGHT",
+   "textures": "512",
+   "paliers_LOD": "T0+T2+T3",
+   "triangles_par_LOD": [
+    76914,
+    20559,
+    8967
+   ],
+   "materiaux_apres_fusion": 2,
+   "scene": "VEGETATION/pachira_aquatica_01/PC_LIGHT/pachira_aquatica_01_PC_LIGHT.tscn",
+   "gltf": [
+    "VEGETATION/pachira_aquatica_01/PC_LIGHT/pachira_aquatica_01_T0.gltf",
+    "VEGETATION/pachira_aquatica_01/PC_LIGHT/pachira_aquatica_01_T2.gltf",
+    "VEGETATION/pachira_aquatica_01/PC_LIGHT/pachira_aquatica_01_T3.gltf"
+   ],
+   "dependances": [
+    "VEGETATION/pachira_aquatica_01/SHARED/geo/pachira_aquatica_01_T0.bin",
+    "VEGETATION/pachira_aquatica_01/SHARED/geo/pachira_aquatica_01_T2.bin",
+    "VEGETATION/pachira_aquatica_01/SHARED/geo/pachira_aquatica_01_T3.bin",
+    "VEGETATION/pachira_aquatica_01/SHARED/tex/512/"
+   ],
+   "taille_geometrie_Mo": 3.3,
+   "taille_textures_disque_Mo": 0.3,
+   "distances_LOD_m": [
+    14.4,
+    34.4
+   ],
+   "mesure_proche_sans_ombres": {
+    "draw_calls": 11,
+    "primitives": 39819
+   },
+   "mesure_proche_avec_ombres": {
+    "draw_calls": 23,
+    "primitives": 71271
+   },
+   "mesure_eloigne": {
+    "draw_calls": 3,
+    "primitives": 3267
+   },
+   "mem_textures_Godot_MB_mesure": 11.9,
+   "silhouette_face_vs_PC2K": 1.003,
+   "statut": "VALIDÉ PC (rendu logiciel, hors FPS)"
+  },
+  {
+   "arbre": "pachira_aquatica_01",
+   "version": "ANDROID_2K",
+   "plateforme": "ANDROID",
+   "profil": "2K",
+   "textures": "2K",
+   "paliers_LOD": "T0+T2+T3",
+   "triangles_par_LOD": [
+    76914,
+    20559,
+    8967
+   ],
+   "materiaux_apres_fusion": 2,
+   "scene": "VEGETATION/pachira_aquatica_01/ANDROID_2K/pachira_aquatica_01_ANDROID_2K.tscn",
+   "gltf": [
+    "VEGETATION/pachira_aquatica_01/ANDROID_2K/pachira_aquatica_01_T0.gltf",
+    "VEGETATION/pachira_aquatica_01/ANDROID_2K/pachira_aquatica_01_T2.gltf",
+    "VEGETATION/pachira_aquatica_01/ANDROID_2K/pachira_aquatica_01_T3.gltf"
+   ],
+   "dependances": [
+    "VEGETATION/pachira_aquatica_01/SHARED/geo/pachira_aquatica_01_T0.bin",
+    "VEGETATION/pachira_aquatica_01/SHARED/geo/pachira_aquatica_01_T2.bin",
+    "VEGETATION/pachira_aquatica_01/SHARED/geo/pachira_aquatica_01_T3.bin",
+    "VEGETATION/pachira_aquatica_01/SHARED/tex/2K/"
+   ],
+   "taille_geometrie_Mo": 3.3,
+   "taille_textures_disque_Mo": 9.8,
+   "distances_LOD_m": [
+    20.6,
+    55.0
+   ],
+   "mesure_proche_sans_ombres": {
+    "draw_calls": 9,
+    "primitives": 31446
+   },
+   "mesure_proche_avec_ombres": {
+    "draw_calls": 21,
+    "primitives": 62898
+   },
+   "mesure_eloigne": {
+    "draw_calls": 3,
+    "primitives": 2658
+   },
+   "mem_textures_Godot_MB_mesure": 101.9,
+   "silhouette_face_vs_PC2K": 1.0,
+   "statut": "VALIDÉ sur critères mesurés, à tester sur appareil"
+  },
+  {
+   "arbre": "pachira_aquatica_01",
+   "version": "ANDROID_1K",
+   "plateforme": "ANDROID",
+   "profil": "1K",
+   "textures": "1K",
+   "paliers_LOD": "T0+T2+T3",
+   "triangles_par_LOD": [
+    76914,
+    20559,
+    8967
+   ],
+   "materiaux_apres_fusion": 2,
+   "scene": "VEGETATION/pachira_aquatica_01/ANDROID_1K/pachira_aquatica_01_ANDROID_1K.tscn",
+   "gltf": [
+    "VEGETATION/pachira_aquatica_01/ANDROID_1K/pachira_aquatica_01_T0.gltf",
+    "VEGETATION/pachira_aquatica_01/ANDROID_1K/pachira_aquatica_01_T2.gltf",
+    "VEGETATION/pachira_aquatica_01/ANDROID_1K/pachira_aquatica_01_T3.gltf"
+   ],
+   "dependances": [
+    "VEGETATION/pachira_aquatica_01/SHARED/geo/pachira_aquatica_01_T0.bin",
+    "VEGETATION/pachira_aquatica_01/SHARED/geo/pachira_aquatica_01_T2.bin",
+    "VEGETATION/pachira_aquatica_01/SHARED/geo/pachira_aquatica_01_T3.bin",
+    "VEGETATION/pachira_aquatica_01/SHARED/tex/1K/"
+   ],
+   "taille_geometrie_Mo": 3.3,
+   "taille_textures_disque_Mo": 2.9,
+   "distances_LOD_m": [
+    20.6,
+    55.0
+   ],
+   "mesure_proche_sans_ombres": {
+    "draw_calls": 9,
+    "primitives": 31446
+   },
+   "mesure_proche_avec_ombres": {
+    "draw_calls": 21,
+    "primitives": 62898
+   },
+   "mesure_eloigne": {
+    "draw_calls": 3,
+    "primitives": 2658
+   },
+   "mem_textures_Godot_MB_mesure": 29.9,
+   "silhouette_face_vs_PC2K": 0.999,
+   "statut": "VALIDÉ sur critères mesurés, à tester sur appareil"
+  },
+  {
+   "arbre": "pachira_aquatica_01",
+   "version": "ANDROID_LIGHT",
+   "plateforme": "ANDROID",
+   "profil": "LIGHT",
+   "textures": "512",
+   "paliers_LOD": "T0+T2+T3",
+   "triangles_par_LOD": [
+    76914,
+    20559,
+    8967
+   ],
+   "materiaux_apres_fusion": 2,
+   "scene": "VEGETATION/pachira_aquatica_01/ANDROID_LIGHT/pachira_aquatica_01_ANDROID_LIGHT.tscn",
+   "gltf": [
+    "VEGETATION/pachira_aquatica_01/ANDROID_LIGHT/pachira_aquatica_01_T0.gltf",
+    "VEGETATION/pachira_aquatica_01/ANDROID_LIGHT/pachira_aquatica_01_T2.gltf",
+    "VEGETATION/pachira_aquatica_01/ANDROID_LIGHT/pachira_aquatica_01_T3.gltf"
+   ],
+   "dependances": [
+    "VEGETATION/pachira_aquatica_01/SHARED/geo/pachira_aquatica_01_T0.bin",
+    "VEGETATION/pachira_aquatica_01/SHARED/geo/pachira_aquatica_01_T2.bin",
+    "VEGETATION/pachira_aquatica_01/SHARED/geo/pachira_aquatica_01_T3.bin",
+    "VEGETATION/pachira_aquatica_01/SHARED/tex/512/"
+   ],
+   "taille_geometrie_Mo": 3.3,
+   "taille_textures_disque_Mo": 0.3,
+   "distances_LOD_m": [
+    14.4,
+    34.4
+   ],
+   "mesure_proche_sans_ombres": {
+    "draw_calls": 11,
+    "primitives": 39819
+   },
+   "mesure_proche_avec_ombres": {
+    "draw_calls": 15,
+    "primitives": 39827
+   },
+   "mesure_eloigne": {
+    "draw_calls": 3,
+    "primitives": 3267
+   },
+   "mem_textures_Godot_MB_mesure": 11.9,
+   "silhouette_face_vs_PC2K": 1.003,
+   "statut": "VALIDÉ sur critères mesurés, à tester sur appareil"
+  }
+ ]
+}
