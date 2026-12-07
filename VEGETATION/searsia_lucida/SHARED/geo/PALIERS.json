@@ -17,18 +17,18 @@
  },
  "T2": {
   "cible": 20000,
-  "triangles": 20321,
-  "sommets": 24676,
+  "triangles": 20054,
+  "sommets": 25845,
   "primitives": 1,
-  "lambda": 0.0321,
-  "bin_Mo": 1.03
+  "lambda": 0.1248,
+  "bin_Mo": 1.07
  },
  "T3": {
   "cible": 7000,
-  "triangles": 7432,
-  "sommets": 8742,
+  "triangles": 7004,
+  "sommets": 9142,
   "primitives": 1,
-  "lambda": 0.0092,
-  "bin_Mo": 0.37
+  "lambda": 0.0494,
+  "bin_Mo": 0.38
  }
 }

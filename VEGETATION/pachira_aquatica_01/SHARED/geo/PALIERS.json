@@ -24,11 +24,11 @@
   "bin_Mo": 0.66
  },
  "T3": {
-  "cible": 7000,
-  "triangles": 8967,
-  "sommets": 5554,
+  "cible": 4200,
+  "triangles": 5197,
+  "sommets": 3391,
   "primitives": 2,
-  "lambda": 0.0667,
-  "bin_Mo": 0.29
+  "lambda": 0.0954,
+  "bin_Mo": 0.17
  }
 }
