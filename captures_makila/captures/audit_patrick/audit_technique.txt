@@ -1,0 +1,11 @@
+texture texture_normal image/png [ 2048, 2048 ]
+texture texture_diffuse image/png [ 2048, 2048 ]
+texture texture_metallic-texture_roughness image/png [ 2048, 2048 ]
+materiau model double face true alpha OPAQUE
+os 52
+maillage model sommets 31413 triangles 55578 normales true morphs 0 JOINTS_1 false
+triangles inversés (normale opposée) 9 ; dégénérés 0 ; arêtes de bord 7088 ; arêtes non-manifold 0
+pièces séparées 80 plus grandes 3700,2952,1727,1674,1549,1039,992,959
+sommets par nb d'influences (0..4) 0,6269,12214,2407,10523 ; somme des poids ≠ 1 : 0
+os dominants Head:2786 RightUpLeg:2732 LeftUpLeg:2688 RightLeg:2262 LeftLeg:2232 LeftArm:2230 RightArm:2135 Spine:2000 RightShoulder:1716 LeftShoulder:1680 Hips:1169 LeftFoot:846 RightFoot:842 RightForeArm:839 Neck:803 LeftForeArm:795 Spine1:620 Spine2:376 RightToeBase:321 LeftToeBase:250 LeftHand:180 RightHand:163 LeftHandThumb1:131 RightHandIndex1:99 RightHandThumb1:99 LeftHandIndex1:98 RightHandThumb3:94 LeftHandThumb3:84 LeftHandMiddle1:83 LeftHandThumb2:80 LeftHandRing1:79 RightHandRing1:76 RightHandThumb2:67 RightHandMiddle1:57 RightHandIndex3:54 RightHandPinky1:53 LeftHandIndex2:51 LeftHandMiddle3:49 RightHandPinky3:48 LeftHandIndex3:48 LeftHandPinky1:48 RightHandRing3:45 RightHandRing2:45 RightHandMiddle3:40 LeftHandRing3:39 RightHandIndex2:38 RightHandMiddle2:33 LeftHandMiddle2:31 LeftHandPinky3:28 LeftHandPinky2:22 LeftHandRing2:15 RightHandPinky2:14
+os sans sommet dominant 
