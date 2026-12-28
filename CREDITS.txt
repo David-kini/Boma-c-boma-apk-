@@ -1,0 +1,42 @@
+# Crédits
+
+Les créations de MAKILA appartiennent à David Kini (voir [LICENCE.txt](LICENCE.txt)). Les éléments ci-dessous viennent d'autres auteurs et gardent leur propre licence.
+
+## Crédit obligatoire
+
+- « AK-47 » par Quantek Studio (Sketchfab), licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr), modèle converti et allégé : https://sketchfab.com/3d-models/ak-47-c8af6108004f48f382960373987597ec
+- « UAZ truck » par ANDREO12, publié par farcodev (OpenGameArt), licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr), modèle converti et repeint : https://opengameart.org/content/uaz-truck
+- « Submachine gun (scorpion inspired) » par Kutejnikov (OpenGameArt), licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr), modèle allégé : https://opengameart.org/content/submachine-gun-scorpion-inspired
+- « Various small arms » par Tabasco (OpenGameArt), licence [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/deed.fr) ou CC0, Dragunov allégé : https://opengameart.org/content/various-small-arms-assault-rifles-sniper-pistol
+
+- « Toyota Hilux Low Poly » par sebodeweb (Sketchfab), licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr), modèle allégé et repeint (FARDC et M23) : https://sketchfab.com/3d-models/toyota-hilux-low-poly-87dc5e8d45724fe6b4b68b1f432976fc
+- « Kamaz 5330 » par Brout (Sketchfab), licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr), modèle allégé et repeint : https://sketchfab.com/3d-models/kamaz-5330-e86a62f4b8c84e03b2c6e32c51474bc7
+- « Mi-24 Hind » par Duane's Mind (Sketchfab), licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr), modèle allégé et repeint : https://sketchfab.com/3d-models/mi-24-hind-004d68143e1a4df88e136dbc0a05f181
+- « US Army UH-60M Black Hawk low poly model » par Yi Tsung Lee (Sketchfab), licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr), modèle allégé et repeint : https://sketchfab.com/3d-models/us-army-uh-60m-black-hawk-low-poly-model-854bf0feee5b42dc92ac5329976f7942
+- « PKP_pecheneg » par chipmunkman (Sketchfab), licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr), modèle allégé : https://sketchfab.com/3d-models/pkp-pecheneg-ee7b308b1a7d45479776aa1ca57faf0f
+- « Recon Tank (update) » par Mophs, d'après « Recon Tank » de MNDV.ecb / Eric Buisson (OpenGameArt), licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr), modèle allégé et repeint : https://opengameart.org/content/recon-tank-update
+
+## Domaine public (CC0)
+
+- « Soviet special sniper rifle 3D » par GGBotNet : https://opengameart.org/content/soviet-special-sniper-rifle-3d
+- « Shotgun » par MikeMoon : https://opengameart.org/content/shotgun-1
+- « Pistol » par loafbrr_1 : https://opengameart.org/content/pistol-5
+- « Plastic bomb pack » par Yughues (Nobiax) : https://opengameart.org/content/plastic-bomb-pack
+- « PBR Machete CC0 » par Lucian Pavel (OpenGameArt) : https://opengameart.org/content/pbr-machete-cc0
+- 4x4 militaire par artie31 (OpenGameArt) : https://opengameart.org/content/soviet-military-off-road-vehicle
+- « Medieval Boat » par AnyRPG (OpenGameArt) : https://opengameart.org/content/medieval-boat
+- Textures : Poly Haven, https://polyhaven.com
+- Bruits de pas et véhicules : Kenney, https://kenney.nl
+- Moteurs : domasx2 (OpenGameArt), https://opengameart.org/content/racing-car-engine-sound-loops
+- Cris : HaelDB (OpenGameArt), https://opengameart.org/content/male-gruntyelling-sounds
+
+- Bataille d'ouverture (sacs de sable, herbes dorées, sons d'hélicoptère et de mitrailleuse), sons de l'interface : faits pour MAKILA
+- Prairie au crépuscule (herbe, sol, ciel, vallée, brume) : faite pour MAKILA ; arbres de la vallée calculés à partir de modèles Poly Haven (CC0)
+
+## Autres sources
+
+- Corps et visages de base des soldats FARDC et M23 : Human ZBuilder v1, Tsvetomir Georgiev (TurboSquid), très allégés. Tenues, bérets, casquettes, cagoule, keffiehs, écussons, drapeau, textures et tenue des armes : faits pour MAKILA.
+- Animations : The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.
+- Tirs : « Gunshot » de Universfield et « Machine Gun » de Dragon Studio. Leur licence reste à confirmer.
+
+Le détail des sons est dans le fichier `CREDITS_SONS.txt` du zip. L'origine ou la licence de quelques éléments, dont deux véhicules et certaines voix, reste à confirmer : ils ne sont pas revendiqués par MAKILA.

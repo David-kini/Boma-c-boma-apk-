@@ -1,0 +1,36 @@
+MAKILA : L'Est n'oublie pas
+Copyright (c) 2026 David Kini. Tous droits réservés.
+
+LICENCE PRIVÉE
+
+1. Ce que vous pouvez faire
+   - Télécharger le jeu depuis le site officiel, https://makila-web.vercel.app
+   - L'installer et y jouer gratuitement, pour votre usage personnel.
+   - Partager l'adresse du site, et publier des images ou des vidéos de vos parties.
+
+2. Ce qui est interdit sans l'accord écrit de David Kini
+   - Copier, extraire ou réutiliser les créations du jeu : villes, cartes, décors,
+     personnages, missions, histoire, dialogues, images et interface.
+   - Réutiliser le code et les outils du jeu, en entier ou en partie.
+   - Modifier le jeu ou en créer un autre à partir de ses fichiers.
+   - Vendre le jeu, le republier ou le proposer sur un autre site.
+   Le fait que des fichiers soient visibles ou téléchargeables, par exemple sur
+   GitHub, ne donne aucun autre droit.
+
+3. Ce qui n'appartient pas à David Kini
+   Certains modèles, textures, sons et animations viennent d'autres auteurs. Ils
+   gardent leur propre licence, et la présente licence ne limite pas les droits
+   que celle-ci vous donne. La liste connue est dans le fichier des crédits.
+   Si vous êtes l'auteur d'un élément mal crédité ou absent de cette liste,
+   signalez-le : https://github.com/David-kini/makila-web/issues
+
+4. Garantie
+   Le jeu est une version d'essai, fournie telle quelle, sans garantie.
+
+------------------------------------------------------------------------------
+ENGLISH SUMMARY
+All rights reserved. You may download MAKILA from the official site and play it
+for personal use. Copying, extracting, reusing, modifying, selling or
+redistributing the game, its cities, maps, characters, code or tools is not
+allowed without written permission from David Kini. Third-party assets keep
+their own licences (see the credits file).
